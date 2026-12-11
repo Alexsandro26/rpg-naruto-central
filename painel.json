@@ -1,22 +1,22 @@
 {
   "versao": 1,
-  "turno": "000003",
-  "gerado_em": "2026-12-11T22:24:45Z",
+  "turno": "000004",
+  "gerado_em": "2026-12-11T22:28:34Z",
   "agora": {
     "dia": 1,
     "data": "2000-03-01",
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "08:40",
+    "hora": "08:50",
     "periodo": "manha",
     "clima": "chuva leve",
     "local": {
-      "id": "sala",
-      "nome": "Academia — Sala",
+      "id": "patio",
+      "nome": "Academia — Pátio",
       "imagem": null
     },
-    "cena": "Tetsuya escreve no quadro. Kaori já está sentada na frente; Daigo guardou um lugar ao lado dele; Kazuki olha para você e desvia o rosto."
+    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
   },
   "estado": {
     "chakra": {
