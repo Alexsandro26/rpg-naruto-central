@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central do Arekkusu</title>
+<meta name="claude:search" content="Central do jogador de um RPG solo de ninjas: mostra o dia, a hora, o clima, o local atual, chakra e fôlego, a cena em curso e abas com ficha, pessoas, agenda, caderno e álbum. Visual de painel de jogo com céu ilustrado da vila e cartões de personagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f1ea,#14110f);--card:light-dark(#fff,#1f1a17);--ink:light-dark(#1c1714,#f1ece6);--mut:light-dark(#6b625b,#a99f96);
+--line:light-dark(#e3ddd3,#342c27);--clan:#8e1b2b;--clan2:light-dark(#f7e3e5,#3a1a1f);--chakra:#2f9e8f;--neg:light-dark(#9a3b2a,#e07a62)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shippori Mincho B1",Georgia,serif;line-height:1.08;margin:0}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
+header{background:var(--clan);color:#fff}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+header b{font-family:"Shippori Mincho B1",serif;font-size:20px}
+header small{opacity:.8;font-size:13px}
+nav{background:var(--clan);position:sticky;top:0;z-index:5;border-top:1px solid #ffffff22}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:6px}
+nav button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:transparent;color:#fff;cursor:pointer;font-weight:500}
+nav button[aria-selected=true]{background:#fff;color:var(--clan)}
+nav button:focus-visible,.chip:focus-visible{outline:3px solid #ffd2d8;outline-offset:2px}
+section[hidden]{display:none}
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero svg.sky{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;padding-block:clamp(24px,4vw,48px);min-height:min(56vh,460px);align-items:end}
+.hero h1{font-size:clamp(34px,5vw,52px);text-shadow:0 2px 12px #0006}
+.hero .when{font-size:18px;text-shadow:0 1px 4px #000,0 0 12px #0008}
+.hero .cena{max-width:60ch;margin-top:12px;background:#0006;padding:12px 14px;border-radius:10px;backdrop-filter:blur(2px)}
+.clock{justify-self:end;width:min(100%,240px)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:-28px;position:relative}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.stat span{color:var(--mut);font-size:14px}
+.stat strong{display:block;font-size:30px;line-height:1.1}
+.pips{display:flex;gap:4px;flex-wrap:wrap;margin-top:6px}
+.pips i{width:14px;height:14px;border-radius:50%;background:var(--chakra)}
+.pips i.off{background:var(--line)}
+.pips.f i{border-radius:3px;background:#4a7fc1}
+.grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;padding-block:20px 40px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.box h2{font-size:26px;margin-bottom:8px}
+.lbl{color:var(--mut);font-size:14px;margin:0 0 4px}
+ol.op{padding-left:22px;margin:12px 0 0}ol.op li{margin:6px 0}
+.letter{background:light-dark(#fbf8f1,#241e1a);border:1px dashed var(--line);border-radius:10px;padding:16px;font-family:"Shippori Mincho B1",serif}
+.empty{color:var(--mut)}
+.pg{padding-block:28px 48px}
+.pg>h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
+.sheet{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:20px}
+.av{display:grid;place-items:center;border-radius:50%;font-family:"Shippori Mincho B1",serif;color:#fff;background:var(--clan);overflow:hidden;flex:none}
+.av img{width:100%;height:100%;object-fit:cover}
+.big{width:160px;height:160px;font-size:56px;margin:0 auto 12px}
+.bars{display:grid;gap:10px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2.4em;align-items:center;gap:10px}
+.bar .t{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
+.bar .t b{display:block;height:100%;background:var(--clan);border-radius:6px}
+.bar em{font-style:normal;font-size:13px;color:var(--mut)}
+.bar output{text-align:right;font-weight:700}
+.lv{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.lv strong{font-size:44px;font-family:"Shippori Mincho B1",serif;color:var(--clan)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:500;font-size:14px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
+.chip{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.np{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.np .av{width:48px;height:48px;font-size:18px}
+.np h3{font-size:18px}
+.np p{margin:2px 0 8px;font-size:14px;color:var(--mut)}
+.rel{display:grid;grid-template-columns:4.2em minmax(0,1fr) 2.4em;gap:8px;align-items:center;font-size:13px}
+.rel .t{height:8px;background:var(--line);border-radius:4px;position:relative}
+.rel .t b{position:absolute;top:0;height:100%;border-radius:4px}
+.rel .t:after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
+.rel output{text-align:right;font-weight:700}
+.g-familia{background:#8e1b2b}.g-cla{background:#5a2a6e}.g-turma{background:#2f6f9e}.g-academia{background:#9a6a1a}.g-vila{background:#3c7a4a}
+.soon{border:2px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--mut)}
+.cal li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.cal{list-style:none;padding:0;margin:0}.cal b{color:var(--clan)}
+footer{color:var(--mut);font-size:13px;padding:18px 0 32px}
+@media(max-width:760px){.hero .wrap,.grid2,.sheet{grid-template-columns:minmax(0,1fr)}.clock{justify-self:start;width:170px}.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats .stat:last-child{grid-column:1/-1}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.rain line{stroke:#ffffff66;stroke-width:1.4;animation:fall 0.9s linear infinite}
+@keyframes fall{from{transform:translateY(-40px)}to{transform:translateY(40px)}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><b>Central do Arekkusu</b><small id="upd"></small></div></header>
+<nav><div class="wrap" role="tablist" id="tabs"></div></nav>
+
+<section id="s-inicio">
+ <div class="hero">
+  <svg class="sky" id="sky" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1200 460" aria-hidden="true"></svg>
+  <div class="wrap">
+   <div>
+    <div class="when" id="when"></div>
+    <h1 id="local"></h1>
+    <div class="cena" id="cena"></div>
+   </div>
+   <svg class="clock" id="clock" viewBox="0 0 240 140" role="img" aria-label="Relógio do dia"></svg>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="stats" id="stats"></div>
+  <div class="grid2">
+   <div class="box" id="foco"></div>
+   <div class="box"><p class="lbl">Carta ou bilhete mais recente</p><div id="carta"></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="s-ficha" hidden><div class="wrap pg"><h2>Ficha</h2><div class="sheet" id="sheet"></div></div></section>
+<section id="s-pessoas" hidden><div class="wrap pg"><h2>Pessoas</h2><div class="chips" id="fil"></div><div class="people" id="ppl"></div></div></section>
+<section id="s-agenda" hidden><div class="wrap pg"><h2>Agenda</h2><div class="grid2" id="ag"></div></div></section>
+<section id="s-caderno" hidden><div class="wrap pg"><h2>Caderno</h2><div class="grid2" id="cad"></div></div></section>
+<section id="s-album" hidden><div class="wrap pg"><h2>Álbum</h2><div id="alb"></div></div></section>
+
+<div class="wrap"><footer id="foot"></footer></div>
+
+<script type="application/json" id="painel">{
+  "versao": 1,
+  "turno": "000002",
+  "gerado_em": "2026-12-11T22:23:22Z",
+  "agora": {
+    "dia": 1,
+    "data": "2000-03-01",
+    "data_texto": "1º de março",
+    "ano": 1,
+    "estacao": "primavera",
+    "hora": "08:00",
+    "periodo": "manha",
+    "clima": "chuva leve",
+    "local": {
+      "id": "sala",
+      "nome": "Academia — Sala",
+      "imagem": null
+    },
+    "cena": "Tetsuya escreve no quadro. Kaori já está sentada na frente; Daigo guardou um lugar ao lado dele; Kazuki olha para você e desvia o rosto."
+  },
+  "estado": {
+    "chakra": {
+      "atual": 11,
+      "max": 11
+    },
+    "folego": {
+      "atual": 4,
+      "max": 4
+    },
+    "ferimentos": [],
+    "ryo": 0
+  },
+  "foco": null,
+  "carta": null,
+  "ficha": {
+    "nome": "Arekkusu Akatsurugi",
+    "idade": 11,
+    "aniversario": "23/09",
+    "cla": "Akatsurugi",
+    "vila": "Konoha",
+    "posto": "Aluno da Academia (último ano)",
+    "retrato": null,
+    "nivel_geral": 26,
+    "parametros": [
+      {
+        "id": "ninjutsu",
+        "nome": "Ninjutsu",
+        "valor": 32,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "taijutsu",
+        "nome": "Taijutsu",
+        "valor": 30,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "genjutsu",
+        "nome": "Genjutsu",
+        "valor": 10,
+        "marcas": 0,
+        "destaque": "fraco"
+      },
+      {
+        "id": "inteligencia",
+        "nome": "Inteligência",
+        "valor": 30,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "forca",
+        "nome": "Força",
+        "valor": 18,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "velocidade",
+        "nome": "Velocidade",
+        "valor": 40,
+        "marcas": 0,
+        "destaque": "forte"
+      },
+      {
+        "id": "stamina",
+        "nome": "Stamina",
+        "valor": 25,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "selos_de_mao",
+        "nome": "Selos de mão",
+        "valor": 23,
+        "marcas": 0,
+        "destaque": null
+      }
+    ],
+    "naturezas": [
+      "Fogo"
+    ],
+    "tracos": [
+      "Reservas excepcionais (+4 de chakra)"
+    ],
+    "linhagem": {
+      "nome": "Trama da Existência",
+      "estado": "Adormecida"
+    },
+    "posturas": [],
+    "jutsus": [
+      {
+        "nome": "Henge no Jutsu",
+        "rank": "E",
+        "dominio": 60,
+        "natureza": null
+      },
+      {
+        "nome": "Bunshin no Jutsu",
+        "rank": "E",
+        "dominio": 55,
+        "natureza": null
+      },
+      {
+        "nome": "Kawarimi no Jutsu",
+        "rank": "E",
+        "dominio": 60,
+        "natureza": null
+      },
+      {
+        "nome": "Nawanuke no Jutsu",
+        "rank": "E",
+        "dominio": 50,
+        "natureza": null
+      },
+      {
+        "nome": "Katon — Sopro de Chamas",
+        "rank": "D",
+        "dominio": 35,
+        "natureza": "fogo"
+      },
+      {
+        "nome": "Lâmina Inquebrável",
+        "rank": "D",
+        "dominio": 40,
+        "natureza": null
+      }
+    ],
+    "inventario": []
+  },
+  "pessoas": [
+    {
+      "id": "ren",
+      "nome": "Ren Akatsurugi",
+      "grupo": "familia",
+      "sobre": "Irmão gêmeo.",
+      "vinculo": 85,
+      "sentimento": 85,
+      "retrato": null
+    },
+    {
+      "id": "sayuri",
+      "nome": "Sayuri Akatsurugi",
+      "grupo": "familia",
+      "sobre": "Mãe, nascida Yuki.",
+      "vinculo": 85,
+      "sentimento": 85,
+      "retrato": null
+    },
+    {
+      "id": "kenshin",
+      "nome": "Kenshin Akatsurugi",
+      "grupo": "familia",
+      "sobre": "Pai e líder do clã.",
+      "vinculo": 75,
+      "sentimento": 75,
+      "retrato": null
+    },
+    {
+      "id": "sora",
+      "nome": "Sora Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
+      "vinculo": 50,
+      "sentimento": 50,
+      "retrato": null
+    },
+    {
+      "id": "hayate",
+      "nome": "Hayate Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
+      "vinculo": 35,
+      "sentimento": 35,
+      "retrato": null
+    },
+    {
+      "id": "aoi",
+      "nome": "Aoi Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "takamori",
+      "nome": "Takamori Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Ancião historiador e conselheiro do clã, 67 anos.",
+      "vinculo": 25,
+      "sentimento": 25,
+      "retrato": null
+    },
+    {
+      "id": "daichi",
+      "nome": "Daichi Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "kaede",
+      "nome": "Kaede Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "akane",
+      "nome": "Akane Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Cuida da administração e do comércio do clã.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "daigo",
+      "nome": "Daigo Akimichi",
+      "grupo": "turma",
+      "sobre": "Colega Akimichi, leal, gentil, bem-humorado e humilde.",
+      "vinculo": 55,
+      "sentimento": 55,
+      "retrato": null
+    },
+    {
+      "id": "akira",
+      "nome": "Akira Inuzuka",
+      "grupo": "turma",
+      "sobre": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
+      "vinculo": 50,
+      "sentimento": 50,
+      "retrato": null
+    },
+    {
+      "id": "kaori",
+      "nome": "Kaori Senju",
+      "grupo": "turma",
+      "sobre": "Colega de um ramo menor Senju.",
+      "vinculo": 35,
+      "sentimento": 35,
+      "atracao": 15,
+      "retrato": null
+    },
+    {
+      "id": "airi",
+      "nome": "Airi Yamanaka",
+      "grupo": "turma",
+      "sobre": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
+      "vinculo": 25,
+      "sentimento": 25,
+      "retrato": null
+    },
+    {
+      "id": "shuhei",
+      "nome": "Shūhei Nara",
+      "grupo": "turma",
+      "sobre": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
+      "vinculo": 20,
+      "sentimento": 20,
+      "retrato": null
+    },
+    {
+      "id": "suzune",
+      "nome": "Suzune Aburame",
+      "grupo": "turma",
+      "sobre": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
+      "vinculo": 5,
+      "sentimento": 5,
+      "retrato": null
+    },
+    {
+      "id": "ayaka",
+      "nome": "Ayaka Hyūga",
+      "grupo": "turma",
+      "sobre": "Colega Hyūga do ramo secundário.",
+      "vinculo": -10,
+      "sentimento": -10,
+      "retrato": null
+    },
+    {
+      "id": "kazuki",
+      "nome": "Kazuki Moriyama",
+      "grupo": "turma",
+      "sobre": "Colega cujo pai morreu lutando contra ninjas da Névoa.",
+      "vinculo": -40,
+      "sentimento": -40,
+      "retrato": null
+    },
+    {
+      "id": "tatsuya",
+      "nome": "Tatsuya Ōkubo",
+      "grupo": "turma",
+      "sobre": "Colega, filho de um Chūnin veterano.",
+      "vinculo": -37,
+      "sentimento": -35,
+      "retrato": null
+    },
+    {
+      "id": "goro",
+      "nome": "Gorō Hanabusa",
+      "grupo": "turma",
+      "sobre": "Colega grandalhão que segue Tatsuya em tudo.",
+      "vinculo": -25,
+      "sentimento": -25,
+      "retrato": null
+    },
+    {
+      "id": "emi",
+      "nome": "Emi Saitō",
+      "grupo": "turma",
+      "sobre": "Colega, filha de comerciantes; espalha rumores.",
+      "vinculo": -20,
+      "sentimento": -20,
+      "retrato": null
+    },
+    {
+      "id": "shinji",
+      "nome": "Shinji Kanzaki",
+      "grupo": "turma",
+      "sobre": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
+      "vinculo": 5,
+      "sentimento": 5,
+      "retrato": null
+    },
+    {
+      "id": "haru",
+      "nome": "Haru Kotobuki",
+      "grupo": "turma",
+      "sobre": "Palhaço da turma, gosta de todo mundo.",
+      "vinculo": 10,
+      "sentimento": 10,
+      "retrato": null
+    },
+    {
+      "id": "natsuki",
+      "nome": "Natsuki Arai",
+      "grupo": "turma",
+      "sobre": "Colega tímida, ótima em selos de mão.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "yuna",
+      "nome": "Yūna Ishida",
+      "grupo": "turma",
+      "sobre": "Colega estudiosa, sempre com a mão levantada.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "hinako",
+      "nome": "Hinako Tsuji",
+      "grupo": "turma",
+      "sobre": "Colega órfã de guerra, quieta e observadora; mora no distrito sul.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "tetsuya",
+      "nome": "Tetsuya",
+      "grupo": "academia",
+      "sobre": "Professor titular da turma, Chūnin de 32 anos.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "iruka",
+      "nome": "Iruka Umino",
+      "grupo": "academia",
+      "sobre": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi.",
+      "vinculo": 15,
+      "sentimento": 15,
+      "retrato": null
+    },
+    {
+      "id": "chisato",
+      "nome": "Chisato Senju",
+      "grupo": "academia",
+      "sobre": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos.",
+      "vinculo": 10,
+      "sentimento": 10,
+      "retrato": null
+    },
+    {
+      "id": "hiruzen",
+      "nome": "Hiruzen Sarutobi",
+      "grupo": "vila",
+      "sobre": "Terceiro Hokage.",
+      "vinculo": 60,
+      "sentimento": 60,
+      "retrato": null
+    },
+    {
+      "id": "sasuke",
+      "nome": "Sasuke Uchiha",
+      "grupo": "vila",
+      "sobre": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
+      "vinculo": 45,
+      "sentimento": 45,
+      "retrato": null
+    },
+    {
+      "id": "naruto",
+      "nome": "Naruto Uzumaki",
+      "grupo": "vila",
+      "sobre": "Menino de 7 anos que a vila evita sem explicar por quê.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "itachi",
+      "nome": "Itachi Uchiha",
+      "grupo": "vila",
+      "sobre": "Prodígio Uchiha, capitão ANBU aos 12–13 anos.",
+      "vinculo": 20,
+      "sentimento": 20,
+      "retrato": null
+    },
+    {
+      "id": "mikoto",
+      "nome": "Mikoto Uchiha",
+      "grupo": "vila",
+      "sobre": "Mãe de Itachi e Sasuke, calorosa e cansada.",
+      "vinculo": 20,
+      "sentimento": 20,
+      "retrato": null
+    },
+    {
+      "id": "shisui",
+      "nome": "Shisui Uchiha",
+      "grupo": "vila",
+      "sobre": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade.",
+      "vinculo": 10,
+      "sentimento": 10,
+      "retrato": null
+    },
+    {
+      "id": "masaru",
+      "nome": "Masaru",
+      "grupo": "academia",
+      "sobre": "Sensei de elite da Academia, 42 anos; comando e estratégia.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "renzo",
+      "nome": "Renzō",
+      "grupo": "academia",
+      "sobre": "Espadachim viajante que dá aulas eventuais na Academia, 36 anos.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "izumi",
+      "nome": "Izumi Uchiha",
+      "grupo": "vila",
+      "sobre": "Uchiha da idade de Itachi, de sorriso tímido.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "fugaku",
+      "nome": "Fugaku Uchiha",
+      "grupo": "vila",
+      "sobre": "Líder do clã Uchiha e chefe da Polícia Militar.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "kakashi",
+      "nome": "Kakashi Hatake",
+      "grupo": "vila",
+      "sobre": "ANBU de máscara de cão.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "asuma",
+      "nome": "Asuma Sarutobi",
+      "grupo": "vila",
+      "sobre": "Filho do Hokage, Jōnin que vive em atrito com o pai.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "hana",
+      "nome": "Hana Inuzuka",
+      "grupo": "vila",
+      "sobre": "Prima mais velha de Akira, 13 anos, aprendiz de veterinária ninja.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "danzo",
+      "nome": "Danzō Shimura",
+      "grupo": "vila",
+      "sobre": "Ancião do conselho, enfaixado e de bengala.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "teuchi",
+      "nome": "Teuchi",
+      "grupo": "vila",
+      "sobre": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    }
+  ],
+  "agenda": {
+    "hoje": [
+      "Início do ano letivo da Academia"
+    ],
+    "proximos_7_dias": [],
+    "missoes": [],
+    "publico": [
+      [
+        "01/03",
+        "Início do ano letivo da Academia"
+      ],
+      [
+        "21/03",
+        "Celebração da chegada dos Akatsurugi a Konoha"
+      ],
+      [
+        "28/03",
+        "Aniversário de Sakura"
+      ],
+      [
+        "03/04",
+        "Hanami"
+      ],
+      [
+        "26/05",
+        "Aniversário de Iruka"
+      ],
+      [
+        "09/06",
+        "Aniversário de Itachi"
+      ],
+      [
+        "26/06",
+        "Prova prática de meio de ano da Academia"
+      ],
+      [
+        "07/07",
+        "Tanabata"
+      ],
+      [
+        "23/07",
+        "Aniversário de Sasuke"
+      ],
+      [
+        "28/07",
+        "Festival de verão com fogos"
+      ],
+      [
+        "13/08",
+        "Obon"
+      ],
+      [
+        "15/09",
+        "Aniversário de Kakashi"
+      ],
+      [
+        "22/09",
+        "Aniversário de Shikamaru"
+      ],
+      [
+        "23/09",
+        "Aniversário de Arekkusu, Ren e Ino"
+      ],
+      [
+        "10/10",
+        "Aniversário de Naruto e luto pela Kyūbi"
+      ],
+      [
+        "18/10",
+        "Aniversário de Asuma"
+      ],
+      [
+        "15/11",
+        "Tsukimi e colheita de outono"
+      ],
+      [
+        "27/12",
+        "Aniversário de Hinata"
+      ],
+      [
+        "31/12",
+        "Véspera de Ano Novo"
+      ],
+      [
+        "01/01",
+        "Ano Novo"
+      ],
+      [
+        "19/01",
+        "Aniversário de Gaara (Suna)"
+      ],
+      [
+        "08/02",
+        "Aniversário do Terceiro Hokage"
+      ],
+      [
+        "20/02",
+        "Exames finais da Academia"
+      ]
+    ],
+    "resumo_semana": null
+  },
+  "caderno": {
+    "pistas": [],
+    "frases": [],
+    "reputacao": [
+      {
+        "grupo": "Hokage e conselho",
+        "valor": 5
+      },
+      {
+        "grupo": "Academia",
+        "valor": 11
+      },
+      {
+        "grupo": "Clã Uchiha",
+        "valor": -10
+      },
+      {
+        "grupo": "Anciãos Akatsurugi",
+        "valor": 20
+      },
+      {
+        "grupo": "Kiri",
+        "valor": null
+      }
+    ]
+  },
+  "album": {
+    "capas": [],
+    "momentos": [],
+    "conquistas": []
+  }
+}
+</script>
+<script>
+{
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const TABS=[['inicio','Agora'],['ficha','Ficha'],['pessoas','Pessoas'],['agenda','Agenda'],['caderno','Caderno'],['album','Álbum']];
+const GRUPOS=[['todos','Todos'],['familia','Família'],['cla','Clã'],['turma','Turma'],['academia','Academia'],['vila','Vila']];
+const PER={manha:'Manhã',tarde:'Tarde',noite:'Noite',madrugada:'Madrugada'};
+let P=null,filtro='todos';
+try{filtro=localStorage.getItem('central-filtro')||'todos'}catch(e){}
+
+const ini=n=>esc(String(n).split(/\s+/).map(w=>w[0]).slice(0,2).join(''));
+const av=(p,cls)=>`<div class="av ${cls||''} g-${esc(p.grupo||'familia')}">${p.retrato?`<img src="${esc(p.retrato)}" alt="${esc(p.nome)}">`:ini(p.nome)}</div>`;
+const hm=h=>{const[a,b]=String(h).split(':').map(Number);return a+(b||0)/60};
+
+function sky(a){
+ const h=hm(a.hora),night=h<5||h>=19.5,dusk=h>=17&&h<19.5,dawn=h>=5&&h<7;
+ const top=night?'#0e1630':dusk?'#4a2a5e':dawn?'#3d4f7a':'#3f7fb8',bot=night?'#2a2f55':dusk?'#e0875a':dawn?'#e7a47a':'#b9d8ee';
+ const rain=/chuva/.test(a.clima||''),cloud=rain||/nublado|fina/.test(a.clima||'');
+ const sx=night?900:Math.max(80,Math.min(1100,(h-6)/12*1100)),sy=night?90:260-Math.sin(Math.PI*Math.max(0,Math.min(1,(h-6)/12)))*200;
+ let s=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bot}"/></linearGradient><linearGradient id="sh" x1="0" y1="0" x2="0" y2="1"><stop offset=".15" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient></defs>
+ <rect width="1200" height="460" fill="url(#g)"/>`;
+ if(!cloud)s+=night?`<circle cx="${sx}" cy="${sy}" r="34" fill="#f3efe0"/><circle cx="${sx+14}" cy="${sy-8}" r="30" fill="${top}"/>`:`<circle cx="${sx}" cy="${sy}" r="40" fill="#fff4cf" opacity=".95"/>`;
+ if(cloud)s+=`<g fill="${night?'#3a3f63':'#e8edf2'}" opacity=".85"><ellipse cx="250" cy="90" rx="190" ry="44"/><ellipse cx="420" cy="70" rx="150" ry="40"/><ellipse cx="820" cy="100" rx="230" ry="50"/><ellipse cx="1040" cy="70" rx="160" ry="38"/></g>`;
+ const far=night?'#20264a':'#6d8fa8',mid=night?'#171b38':'#4c6b5a',near=night?'#0b0e20':'#2b3b2f';
+ s+=`<path d="M0 300 Q150 250 300 280 T600 270 T900 260 T1200 280 V460 H0Z" fill="${far}" opacity=".7"/>
+ <path d="M620 300 Q700 170 830 165 Q960 170 1040 300Z" fill="${far}"/>
+ <g fill="${night?'#2b3157':'#8aa1b0'}" opacity=".9"><ellipse cx="740" cy="232" rx="22" ry="26"/><ellipse cx="800" cy="215" rx="22" ry="27"/><ellipse cx="860" cy="215" rx="22" ry="27"/><ellipse cx="920" cy="232" rx="22" ry="26"/></g>
+ <path d="M0 360 Q200 320 380 345 T760 335 T1200 350 V460 H0Z" fill="${mid}"/>
+ <g fill="${near}">`;
+ [[60,380,120],[200,370,90],[330,385,150],[520,372,110],[660,388,140],[830,376,100],[960,386,160],[1110,374,110]].forEach(([x,y,w])=>{s+=`<rect x="${x}" y="${y}" width="${w}" height="${460-y}"/><path d="M${x-14} ${y} L${x+w/2} ${y-34} L${x+w+14} ${y}Z"/>`;if(night)s+=`<rect x="${x+w/2-8}" y="${y+22}" width="16" height="14" fill="#f2c46b"/>`});
+ s+='</g>';
+ if(rain){s+='<g class="rain">';for(let i=0;i<70;i++){const x=(i*173)%1200,y=(i*97)%420;s+=`<line x1="${x}" y1="${y}" x2="${x-6}" y2="${y+18}" style="animation-delay:${(i%9)/10}s"/>`}s+='</g>'}
+ s+=`<rect width="1200" height="460" fill="url(#sh)"/>`;
+ $('sky').innerHTML=s;
+}
+function clock(a){
+ const h=hm(a.hora),ang=Math.PI*(1-Math.max(0,Math.min(24,h))/24*1),cx=120,cy=120,r=96;
+ const pt=t=>{const an=Math.PI*(1-t/24);return[cx+r*Math.cos(an),cy-r*Math.sin(an)]};
+ const seg=(a1,b1,c)=>{const[x1,y1]=pt(a1),[x2,y2]=pt(b1);return`<path d="M${x1} ${y1} A${r} ${r} 0 0 1 ${x2} ${y2}" stroke="${c}" stroke-width="12" fill="none"/>`};
+ const[mx,my]=pt(h);
+ $('clock').innerHTML=`<rect x="0" y="0" width="240" height="140" rx="14" fill="#0007"/>`+seg(0,6,'#2a2f55')+seg(6,12,'#f2c46b')+seg(12,18,'#e0875a')+seg(18,24,'#2a2f55')+
+ `<circle cx="${mx}" cy="${my}" r="10" fill="#fff" stroke="#8e1b2b" stroke-width="4"/>
+ <text x="120" y="104" text-anchor="middle" fill="#fff" font-size="34" font-family="Shippori Mincho B1,serif">${esc(a.hora)}</text>
+ <text x="120" y="128" text-anchor="middle" fill="#fff" font-size="14">${esc(PER[a.periodo]||a.periodo||'')}</text>
+ <text x="22" y="134" fill="#ffffffaa" font-size="11">0h</text><text x="200" y="134" fill="#ffffffaa" font-size="11">24h</text>`;
+}
+const pips=(o,c)=>`<div class="pips ${c||''}">`+Array.from({length:o.max},(_,i)=>`<i class="${i<o.atual?'':'off'}"></i>`).join('')+'</div>';
+
+function inicio(){
+ const a=P.agora,e=P.estado;
+ $('when').textContent=`Dia ${a.dia} · ${a.data_texto}, Ano ${a.ano} · ${a.clima}`;
+ $('local').textContent=a.local.nome;
+ $('cena').textContent=a.cena||'';
+ sky(a);clock(a);
+ $('stats').innerHTML=`<div class="stat"><span>Chakra</span><strong>${e.chakra.atual} / ${e.chakra.max}</strong>${pips(e.chakra)}</div>
+ <div class="stat"><span>Fôlego</span><strong>${e.folego.atual} / ${e.folego.max}</strong>${pips(e.folego,'f')}</div>
+ <div class="stat"><span>Ferimentos</span><strong style="font-size:22px">${e.ferimentos.length?e.ferimentos.map(esc).join(', '):'Nenhum'}</strong><span>${esc(e.ryo)} ryō no bolso</span></div>`;
+ const f=P.foco;
+ $('foco').innerHTML=f?`<p class="lbl">${f.tipo==='missao'?'Missão ativa':f.tipo==='compromisso'?'Próximo compromisso':'Acontecendo agora'}</p><h2>${esc(f.titulo)}</h2><p>${esc(f.texto)}</p>${f.opcoes?.length?`<p class="lbl">O que dá para fazer</p><ol class="op">${f.opcoes.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>`:''}`:'<p class="lbl">Agora</p><h2>Dia livre</h2><p class="empty">Nenhuma missão nem compromisso marcado.</p>';
+ const c=P.carta;
+ $('carta').innerHTML=c?`<div class="letter"><p class="lbl">De ${esc(c.de)} · ${esc(c.data)}</p><p>${esc(c.trecho)}</p></div>`:'<p class="empty">Nenhuma carta ainda. Quando alguém escrever para o Arekkusu, o bilhete aparece aqui.</p>';
+}
+function ficha(){
+ const f=P.ficha;
+ $('sheet').innerHTML=`<div class="box" style="text-align:center">${av({nome:f.nome,retrato:f.retrato,grupo:'familia'},'big')}
+ <h2>${esc(f.nome)}</h2><p class="empty">${esc(f.posto)}<br>${esc(f.idade)} anos · aniversário ${esc(f.aniversario)}<br>Clã ${esc(f.cla)} · ${esc(f.vila)}</p>
+ <p class="lbl">Linhagem</p><p><b>${esc(f.linhagem.nome)}</b><br>${esc(f.linhagem.estado)}</p>
+ <p class="lbl">Naturezas</p><div class="tags" style="justify-content:center">${f.naturezas.map(n=>`<span class="tag">${esc(n)}</span>`).join('')}</div>
+ <p class="lbl" style="margin-top:12px">Traços</p><div class="tags" style="justify-content:center">${f.tracos.map(n=>`<span class="tag">${esc(n)}</span>`).join('')}</div>
+ <p class="lbl" style="margin-top:12px">Posturas de espada</p><p>${f.posturas.length?f.posturas.map(esc).join(', '):'<span class="empty">Nenhuma ainda</span>'}</p></div>
+ <div style="display:grid;gap:16px"><div class="box"><div class="lv"><strong>${esc(f.nivel_geral)}</strong><span>nível geral (média dos 8 parâmetros, de 0 a 100)</span></div>
+ <div class="bars">${f.parametros.map(p=>`<div class="bar"><span>${esc(p.nome)}${p.destaque?`<br><em>${p.destaque==='forte'?'ponto forte':'ponto fraco'}</em>`:''}</span><div class="t"><b style="width:${Math.max(0,Math.min(100,+p.valor))}%"></b></div><output>${esc(p.valor)}</output></div>`).join('')}</div></div>
+ <div class="box"><h2>Jutsus</h2><div style="overflow-x:auto"><table><thead><tr><th>Jutsu</th><th>Rank</th><th>Domínio</th></tr></thead><tbody>${f.jutsus.map(j=>`<tr><td>${esc(j.nome)}</td><td>${esc(j.rank)}</td><td>${esc(j.dominio)}%</td></tr>`).join('')}</tbody></table></div></div>
+ <div class="box"><h2>Inventário</h2>${f.inventario.length?`<div class="tags">${f.inventario.map(i=>`<span class="tag">${esc(i)}</span>`).join('')}</div>`:'<p class="empty">Nada anotado na mochila ainda.</p>'}</div></div>`;
+}
+function relbar(lbl,v,cor){const x=Math.max(-100,Math.min(100,+v||0));const l=x<0?50+x/2:50,w=Math.abs(x)/2;return`<div class="rel"><span>${lbl}</span><div class="t"><b style="left:${l}%;width:${w}%;background:${x<0?'var(--neg)':cor}"></b></div><output>${x>0?'+':''}${x}</output></div>`}
+function pessoas(){
+ $('fil').innerHTML=GRUPOS.map(([k,n])=>`<button class="chip" id="f-${k}" aria-pressed="${filtro===k}" data-f="${k}">${n}</button>`).join('');
+ const L=P.pessoas.filter(p=>filtro==='todos'||p.grupo===filtro).sort((a,b)=>b.vinculo-a.vinculo);
+ $('ppl').innerHTML=L.map(p=>`<div class="np">${av(p)}<div style="flex:1"><h3>${esc(p.nome)}</h3><p>${esc(p.sobre)}</p>
+ ${relbar('Vínculo',p.vinculo,'var(--clan)')}${relbar('Agora',p.sentimento,'#4a7fc1')}${p.atracao?relbar('Queda',p.atracao,'#c2557a'):''}</div></div>`).join('')||'<p class="empty">Ninguém neste grupo ainda.</p>';
+}
+function agenda(){
+ const g=P.agenda;
+ $('ag').innerHTML=`<div style="display:grid;gap:16px"><div class="box"><p class="lbl">Hoje</p>${g.hoje.length?g.hoje.map(h=>`<h2 style="font-size:22px">${esc(h)}</h2>`).join(''):'<p class="empty">Nada marcado.</p>'}
+ <p class="lbl" style="margin-top:14px">Próximos 7 dias</p>${g.proximos_7_dias.length?`<ul>${g.proximos_7_dias.map(x=>`<li>${esc(x.data||'')} ${esc(x.titulo||x)}</li>`).join('')}</ul>`:'<p class="empty">Nenhum evento público na semana.</p>'}</div>
+ <div class="box"><h2>Missões</h2>${g.missoes.length?`<ul>${g.missoes.map(m=>`<li><b>${esc(m.titulo)}</b> · ${esc(m.estado||'')}</li>`).join('')}</ul>`:'<p class="empty">Nenhuma missão ativa.</p>'}</div>
+ <div class="box"><h2>Resumo da semana</h2>${g.resumo_semana?`<p>${esc(g.resumo_semana)}</p>`:'<p class="empty">Resumo indisponível.</p>'}</div></div>
+ <div class="box"><h2>Calendário do Ano ${esc(P.agora.ano)}</h2><ul class="cal">${g.publico.map(([d,t])=>`<li><b>${esc(d)}</b><span>${esc(t)}</span></li>`).join('')}</ul></div>`;
+}
+function caderno(){
+ const c=P.caderno;
+ $('cad').innerHTML=`<div style="display:grid;gap:16px"><div class="box"><h2>Pistas sem resposta</h2>${c.pistas.length?`<ul>${c.pistas.map(x=>`<li>${esc(x.texto||x)}</li>`).join('')}</ul>`:'<p class="empty">Nenhuma pista anotada ainda.</p>'}</div>
+ <div class="box"><h2>Frases marcantes</h2>${c.frases.length?c.frases.map(x=>`<blockquote>${esc(x.texto||x)}<br><small>${esc(x.quem||'')}</small></blockquote>`).join(''):'<p class="empty">As falas que ficarem na memória vão aparecer aqui.</p>'}</div></div>
+ <div class="box"><h2>Reputação</h2><p class="empty" style="margin-top:0">De −100 a +100, o que cada grupo pensa do Arekkusu.</p>${c.reputacao.map(r=>r.valor==null?`<div class="rel"><span>${esc(r.grupo)}</span><span class="empty">ainda não conhece</span><output></output></div>`:relbar(esc(r.grupo),r.valor,'var(--chakra)')).join('<div style="height:10px"></div>')}</div>`;
+ document.querySelectorAll('#cad .rel').forEach(e=>e.style.gridTemplateColumns='10em minmax(0,1fr) 2.4em');
+}
+function album(){
+ const a=P.album,n=a.capas.length+a.momentos.length+a.conquistas.length;
+ $('alb').innerHTML=n?`<div class="people">${[...a.capas,...a.momentos,...a.conquistas].map(x=>`<div class="box">${x.imagem?`<img src="${esc(x.imagem)}" alt="" style="width:100%;border-radius:8px">`:''}<h3>${esc(x.titulo)}</h3><p class="empty">${esc(x.data||'')}</p></div>`).join('')}</div>`:'<div class="soon"><h2>Em breve</h2><p>Capas de saga, momentos marcantes e conquistas vão sendo guardados aqui conforme a história andar.</p></div>';
+}
+function show(id){
+ if(!TABS.some(t=>t[0]===id))id='inicio';
+ TABS.forEach(([k])=>{$('s-'+k).hidden=k!==id;$('t-'+k).setAttribute('aria-selected',k===id)});
+}
+function render(){
+ inicio();ficha();pessoas();agenda();caderno();album();
+ $('upd').textContent=`Turno ${P.turno}`;
+ const d=new Date(P.gerado_em);
+ $('foot').textContent=`Atualizada pelo motor em ${isNaN(d)?P.gerado_em:d.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})}. Só mostra o que o Arekkusu sabe.`;
+ show(location.hash.slice(1));
+}
+$('tabs').innerHTML=TABS.map(([k,n])=>`<button role="tab" id="t-${k}" data-t="${k}">${n}</button>`).join('');
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.t);show(b.dataset.t);scrollTo({top:0})}});
+addEventListener('hashchange',()=>show(location.hash.slice(1)));
+$('fil').addEventListener('click',e=>{const b=e.target.closest('button');if(b){filtro=b.dataset.f;try{localStorage.setItem('central-filtro',filtro)}catch(x){}pessoas()}});
+try{P=JSON.parse($('painel').textContent)}catch(e){}
+if(P)render();
+async function buscar(){
+ try{const r=await fetch('painel.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)return;const n=await r.json();if(n&&n.turno&&(!P||n.turno!==P.turno||n.gerado_em!==P.gerado_em)){P=n;render()}}catch(e){}
+}
+if(/^https?:$/.test(location.protocol)&&!/claude/.test(location.hostname)){buscar();setInterval(buscar,60000)}
+}
+</script>
+</body>
+</html>

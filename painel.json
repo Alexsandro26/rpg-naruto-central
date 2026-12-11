@@ -1,0 +1,685 @@
+{
+  "versao": 1,
+  "turno": "000002",
+  "gerado_em": "2026-12-11T22:23:22Z",
+  "agora": {
+    "dia": 1,
+    "data": "2000-03-01",
+    "data_texto": "1º de março",
+    "ano": 1,
+    "estacao": "primavera",
+    "hora": "08:00",
+    "periodo": "manha",
+    "clima": "chuva leve",
+    "local": {
+      "id": "sala",
+      "nome": "Academia — Sala",
+      "imagem": null
+    },
+    "cena": "Tetsuya escreve no quadro. Kaori já está sentada na frente; Daigo guardou um lugar ao lado dele; Kazuki olha para você e desvia o rosto."
+  },
+  "estado": {
+    "chakra": {
+      "atual": 11,
+      "max": 11
+    },
+    "folego": {
+      "atual": 4,
+      "max": 4
+    },
+    "ferimentos": [],
+    "ryo": 0
+  },
+  "foco": null,
+  "carta": null,
+  "ficha": {
+    "nome": "Arekkusu Akatsurugi",
+    "idade": 11,
+    "aniversario": "23/09",
+    "cla": "Akatsurugi",
+    "vila": "Konoha",
+    "posto": "Aluno da Academia (último ano)",
+    "retrato": null,
+    "nivel_geral": 26,
+    "parametros": [
+      {
+        "id": "ninjutsu",
+        "nome": "Ninjutsu",
+        "valor": 32,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "taijutsu",
+        "nome": "Taijutsu",
+        "valor": 30,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "genjutsu",
+        "nome": "Genjutsu",
+        "valor": 10,
+        "marcas": 0,
+        "destaque": "fraco"
+      },
+      {
+        "id": "inteligencia",
+        "nome": "Inteligência",
+        "valor": 30,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "forca",
+        "nome": "Força",
+        "valor": 18,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "velocidade",
+        "nome": "Velocidade",
+        "valor": 40,
+        "marcas": 0,
+        "destaque": "forte"
+      },
+      {
+        "id": "stamina",
+        "nome": "Stamina",
+        "valor": 25,
+        "marcas": 0,
+        "destaque": null
+      },
+      {
+        "id": "selos_de_mao",
+        "nome": "Selos de mão",
+        "valor": 23,
+        "marcas": 0,
+        "destaque": null
+      }
+    ],
+    "naturezas": [
+      "Fogo"
+    ],
+    "tracos": [
+      "Reservas excepcionais (+4 de chakra)"
+    ],
+    "linhagem": {
+      "nome": "Trama da Existência",
+      "estado": "Adormecida"
+    },
+    "posturas": [],
+    "jutsus": [
+      {
+        "nome": "Henge no Jutsu",
+        "rank": "E",
+        "dominio": 60,
+        "natureza": null
+      },
+      {
+        "nome": "Bunshin no Jutsu",
+        "rank": "E",
+        "dominio": 55,
+        "natureza": null
+      },
+      {
+        "nome": "Kawarimi no Jutsu",
+        "rank": "E",
+        "dominio": 60,
+        "natureza": null
+      },
+      {
+        "nome": "Nawanuke no Jutsu",
+        "rank": "E",
+        "dominio": 50,
+        "natureza": null
+      },
+      {
+        "nome": "Katon — Sopro de Chamas",
+        "rank": "D",
+        "dominio": 35,
+        "natureza": "fogo"
+      },
+      {
+        "nome": "Lâmina Inquebrável",
+        "rank": "D",
+        "dominio": 40,
+        "natureza": null
+      }
+    ],
+    "inventario": []
+  },
+  "pessoas": [
+    {
+      "id": "ren",
+      "nome": "Ren Akatsurugi",
+      "grupo": "familia",
+      "sobre": "Irmão gêmeo.",
+      "vinculo": 85,
+      "sentimento": 85,
+      "retrato": null
+    },
+    {
+      "id": "sayuri",
+      "nome": "Sayuri Akatsurugi",
+      "grupo": "familia",
+      "sobre": "Mãe, nascida Yuki.",
+      "vinculo": 85,
+      "sentimento": 85,
+      "retrato": null
+    },
+    {
+      "id": "kenshin",
+      "nome": "Kenshin Akatsurugi",
+      "grupo": "familia",
+      "sobre": "Pai e líder do clã.",
+      "vinculo": 75,
+      "sentimento": 75,
+      "retrato": null
+    },
+    {
+      "id": "sora",
+      "nome": "Sora Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
+      "vinculo": 50,
+      "sentimento": 50,
+      "retrato": null
+    },
+    {
+      "id": "hayate",
+      "nome": "Hayate Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
+      "vinculo": 35,
+      "sentimento": 35,
+      "retrato": null
+    },
+    {
+      "id": "aoi",
+      "nome": "Aoi Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "takamori",
+      "nome": "Takamori Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Ancião historiador e conselheiro do clã, 67 anos.",
+      "vinculo": 25,
+      "sentimento": 25,
+      "retrato": null
+    },
+    {
+      "id": "daichi",
+      "nome": "Daichi Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "kaede",
+      "nome": "Kaede Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "akane",
+      "nome": "Akane Akatsurugi",
+      "grupo": "cla",
+      "sobre": "Cuida da administração e do comércio do clã.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "daigo",
+      "nome": "Daigo Akimichi",
+      "grupo": "turma",
+      "sobre": "Colega Akimichi, leal, gentil, bem-humorado e humilde.",
+      "vinculo": 55,
+      "sentimento": 55,
+      "retrato": null
+    },
+    {
+      "id": "akira",
+      "nome": "Akira Inuzuka",
+      "grupo": "turma",
+      "sobre": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
+      "vinculo": 50,
+      "sentimento": 50,
+      "retrato": null
+    },
+    {
+      "id": "kaori",
+      "nome": "Kaori Senju",
+      "grupo": "turma",
+      "sobre": "Colega de um ramo menor Senju.",
+      "vinculo": 35,
+      "sentimento": 35,
+      "atracao": 15,
+      "retrato": null
+    },
+    {
+      "id": "airi",
+      "nome": "Airi Yamanaka",
+      "grupo": "turma",
+      "sobre": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
+      "vinculo": 25,
+      "sentimento": 25,
+      "retrato": null
+    },
+    {
+      "id": "shuhei",
+      "nome": "Shūhei Nara",
+      "grupo": "turma",
+      "sobre": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
+      "vinculo": 20,
+      "sentimento": 20,
+      "retrato": null
+    },
+    {
+      "id": "suzune",
+      "nome": "Suzune Aburame",
+      "grupo": "turma",
+      "sobre": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
+      "vinculo": 5,
+      "sentimento": 5,
+      "retrato": null
+    },
+    {
+      "id": "ayaka",
+      "nome": "Ayaka Hyūga",
+      "grupo": "turma",
+      "sobre": "Colega Hyūga do ramo secundário.",
+      "vinculo": -10,
+      "sentimento": -10,
+      "retrato": null
+    },
+    {
+      "id": "kazuki",
+      "nome": "Kazuki Moriyama",
+      "grupo": "turma",
+      "sobre": "Colega cujo pai morreu lutando contra ninjas da Névoa.",
+      "vinculo": -40,
+      "sentimento": -40,
+      "retrato": null
+    },
+    {
+      "id": "tatsuya",
+      "nome": "Tatsuya Ōkubo",
+      "grupo": "turma",
+      "sobre": "Colega, filho de um Chūnin veterano.",
+      "vinculo": -37,
+      "sentimento": -35,
+      "retrato": null
+    },
+    {
+      "id": "goro",
+      "nome": "Gorō Hanabusa",
+      "grupo": "turma",
+      "sobre": "Colega grandalhão que segue Tatsuya em tudo.",
+      "vinculo": -25,
+      "sentimento": -25,
+      "retrato": null
+    },
+    {
+      "id": "emi",
+      "nome": "Emi Saitō",
+      "grupo": "turma",
+      "sobre": "Colega, filha de comerciantes; espalha rumores.",
+      "vinculo": -20,
+      "sentimento": -20,
+      "retrato": null
+    },
+    {
+      "id": "shinji",
+      "nome": "Shinji Kanzaki",
+      "grupo": "turma",
+      "sobre": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
+      "vinculo": 5,
+      "sentimento": 5,
+      "retrato": null
+    },
+    {
+      "id": "haru",
+      "nome": "Haru Kotobuki",
+      "grupo": "turma",
+      "sobre": "Palhaço da turma, gosta de todo mundo.",
+      "vinculo": 10,
+      "sentimento": 10,
+      "retrato": null
+    },
+    {
+      "id": "natsuki",
+      "nome": "Natsuki Arai",
+      "grupo": "turma",
+      "sobre": "Colega tímida, ótima em selos de mão.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "yuna",
+      "nome": "Yūna Ishida",
+      "grupo": "turma",
+      "sobre": "Colega estudiosa, sempre com a mão levantada.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "hinako",
+      "nome": "Hinako Tsuji",
+      "grupo": "turma",
+      "sobre": "Colega órfã de guerra, quieta e observadora; mora no distrito sul.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "tetsuya",
+      "nome": "Tetsuya",
+      "grupo": "academia",
+      "sobre": "Professor titular da turma, Chūnin de 32 anos.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "iruka",
+      "nome": "Iruka Umino",
+      "grupo": "academia",
+      "sobre": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi.",
+      "vinculo": 15,
+      "sentimento": 15,
+      "retrato": null
+    },
+    {
+      "id": "chisato",
+      "nome": "Chisato Senju",
+      "grupo": "academia",
+      "sobre": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos.",
+      "vinculo": 10,
+      "sentimento": 10,
+      "retrato": null
+    },
+    {
+      "id": "hiruzen",
+      "nome": "Hiruzen Sarutobi",
+      "grupo": "vila",
+      "sobre": "Terceiro Hokage.",
+      "vinculo": 60,
+      "sentimento": 60,
+      "retrato": null
+    },
+    {
+      "id": "sasuke",
+      "nome": "Sasuke Uchiha",
+      "grupo": "vila",
+      "sobre": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
+      "vinculo": 45,
+      "sentimento": 45,
+      "retrato": null
+    },
+    {
+      "id": "naruto",
+      "nome": "Naruto Uzumaki",
+      "grupo": "vila",
+      "sobre": "Menino de 7 anos que a vila evita sem explicar por quê.",
+      "vinculo": 30,
+      "sentimento": 30,
+      "retrato": null
+    },
+    {
+      "id": "itachi",
+      "nome": "Itachi Uchiha",
+      "grupo": "vila",
+      "sobre": "Prodígio Uchiha, capitão ANBU aos 12–13 anos.",
+      "vinculo": 20,
+      "sentimento": 20,
+      "retrato": null
+    },
+    {
+      "id": "mikoto",
+      "nome": "Mikoto Uchiha",
+      "grupo": "vila",
+      "sobre": "Mãe de Itachi e Sasuke, calorosa e cansada.",
+      "vinculo": 20,
+      "sentimento": 20,
+      "retrato": null
+    },
+    {
+      "id": "shisui",
+      "nome": "Shisui Uchiha",
+      "grupo": "vila",
+      "sobre": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade.",
+      "vinculo": 10,
+      "sentimento": 10,
+      "retrato": null
+    },
+    {
+      "id": "masaru",
+      "nome": "Masaru",
+      "grupo": "academia",
+      "sobre": "Sensei de elite da Academia, 42 anos; comando e estratégia.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "renzo",
+      "nome": "Renzō",
+      "grupo": "academia",
+      "sobre": "Espadachim viajante que dá aulas eventuais na Academia, 36 anos.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "izumi",
+      "nome": "Izumi Uchiha",
+      "grupo": "vila",
+      "sobre": "Uchiha da idade de Itachi, de sorriso tímido.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "fugaku",
+      "nome": "Fugaku Uchiha",
+      "grupo": "vila",
+      "sobre": "Líder do clã Uchiha e chefe da Polícia Militar.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "kakashi",
+      "nome": "Kakashi Hatake",
+      "grupo": "vila",
+      "sobre": "ANBU de máscara de cão.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "asuma",
+      "nome": "Asuma Sarutobi",
+      "grupo": "vila",
+      "sobre": "Filho do Hokage, Jōnin que vive em atrito com o pai.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "hana",
+      "nome": "Hana Inuzuka",
+      "grupo": "vila",
+      "sobre": "Prima mais velha de Akira, 13 anos, aprendiz de veterinária ninja.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "danzo",
+      "nome": "Danzō Shimura",
+      "grupo": "vila",
+      "sobre": "Ancião do conselho, enfaixado e de bengala.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    },
+    {
+      "id": "teuchi",
+      "nome": "Teuchi",
+      "grupo": "vila",
+      "sobre": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
+      "vinculo": 0,
+      "sentimento": 0,
+      "retrato": null
+    }
+  ],
+  "agenda": {
+    "hoje": [
+      "Início do ano letivo da Academia"
+    ],
+    "proximos_7_dias": [],
+    "missoes": [],
+    "publico": [
+      [
+        "01/03",
+        "Início do ano letivo da Academia"
+      ],
+      [
+        "21/03",
+        "Celebração da chegada dos Akatsurugi a Konoha"
+      ],
+      [
+        "28/03",
+        "Aniversário de Sakura"
+      ],
+      [
+        "03/04",
+        "Hanami"
+      ],
+      [
+        "26/05",
+        "Aniversário de Iruka"
+      ],
+      [
+        "09/06",
+        "Aniversário de Itachi"
+      ],
+      [
+        "26/06",
+        "Prova prática de meio de ano da Academia"
+      ],
+      [
+        "07/07",
+        "Tanabata"
+      ],
+      [
+        "23/07",
+        "Aniversário de Sasuke"
+      ],
+      [
+        "28/07",
+        "Festival de verão com fogos"
+      ],
+      [
+        "13/08",
+        "Obon"
+      ],
+      [
+        "15/09",
+        "Aniversário de Kakashi"
+      ],
+      [
+        "22/09",
+        "Aniversário de Shikamaru"
+      ],
+      [
+        "23/09",
+        "Aniversário de Arekkusu, Ren e Ino"
+      ],
+      [
+        "10/10",
+        "Aniversário de Naruto e luto pela Kyūbi"
+      ],
+      [
+        "18/10",
+        "Aniversário de Asuma"
+      ],
+      [
+        "15/11",
+        "Tsukimi e colheita de outono"
+      ],
+      [
+        "27/12",
+        "Aniversário de Hinata"
+      ],
+      [
+        "31/12",
+        "Véspera de Ano Novo"
+      ],
+      [
+        "01/01",
+        "Ano Novo"
+      ],
+      [
+        "19/01",
+        "Aniversário de Gaara (Suna)"
+      ],
+      [
+        "08/02",
+        "Aniversário do Terceiro Hokage"
+      ],
+      [
+        "20/02",
+        "Exames finais da Academia"
+      ]
+    ],
+    "resumo_semana": null
+  },
+  "caderno": {
+    "pistas": [],
+    "frases": [],
+    "reputacao": [
+      {
+        "grupo": "Hokage e conselho",
+        "valor": 5
+      },
+      {
+        "grupo": "Academia",
+        "valor": 11
+      },
+      {
+        "grupo": "Clã Uchiha",
+        "valor": -10
+      },
+      {
+        "grupo": "Anciãos Akatsurugi",
+        "valor": 20
+      },
+      {
+        "grupo": "Kiri",
+        "valor": null
+      }
+    ]
+  },
+  "album": {
+    "capas": [],
+    "momentos": [],
+    "conquistas": []
+  }
+}
