@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000038",
-  "gerado_em": "2026-12-12T04:09:43Z",
+  "turno": "000039",
+  "gerado_em": "2026-12-12T04:12:54Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,16 +9,16 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:46",
+    "hora": "12:56",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "vila",
-      "nome": "Konoha — Rua comercial",
-      "imagem": "locais/vila.webp",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "imagem": "locais/casa.webp",
       "variantes": {}
     },
-    "cena": "Barracas abrindo, cheiro de caldo do Ichiraku, crianças correndo. Uma senhora puxa o neto para longe quando um menino loiro passa sozinho."
+    "cena": "A casa cheira a chá e a ferro da forja ao lado. Ren arruma a mochila da Academia; Sayuri procura as chaves do hospital."
   },
   "estado": {
     "chakra": {
@@ -39,11 +39,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "vila",
-      "nome": "Konoha — Rua comercial",
-      "area": "Konoha",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "area": "Casa Akatsurugi",
       "atual": true,
-      "imagem": "locais/vila.webp"
+      "imagem": "locais/casa.webp"
     }
   ],
   "ficha": {
