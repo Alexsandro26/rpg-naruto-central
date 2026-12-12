@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000072",
-  "gerado_em": "2026-12-12T06:21:30Z",
+  "turno": "000073",
+  "gerado_em": "2026-12-12T06:22:40Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,16 +9,16 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "16:08",
+    "hora": "16:13",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "hospital",
-      "nome": "Hospital de Konoha",
-      "imagem": "locais/hospital.webp",
+      "id": "centro",
+      "nome": "Konoha — Centro",
+      "imagem": "locais/centro.webp",
       "variantes": {}
     },
-    "cena": "Corredores brancos. Uma enfermeira avisa que a doutora Sayuri está no terceiro andar."
+    "cena": "A Torre do Hokage domina a praça. Ninjas de colete passam com relatórios; ao lado, o hospital de paredes brancas."
   },
   "estado": {
     "chakra": {
@@ -39,11 +39,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "hospital",
-      "nome": "Hospital de Konoha",
-      "area": "Hospital de Konoha",
+      "id": "centro",
+      "nome": "Konoha — Centro",
+      "area": "Konoha",
       "atual": true,
-      "imagem": "locais/hospital.webp"
+      "imagem": "locais/centro.webp"
     }
   ],
   "ficha": {
@@ -1323,7 +1323,7 @@
       "sentimento": 60,
       "retrato": null,
       "descricao": "Terceiro Hokage. Autorizou o acolhimento dos Akatsurugi; quase família para os gêmeos.",
-      "ultimo_encontro": "1, 15:57 · Konoha — Centro",
+      "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -1540,7 +1540,7 @@
       "sentimento": 0,
       "retrato": null,
       "descricao": "Filho do Hokage, Jōnin que vive em atrito com o pai.",
-      "ultimo_encontro": "1, 15:57 · Konoha — Centro",
+      "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -1572,7 +1572,7 @@
       "sentimento": 0,
       "retrato": null,
       "descricao": "Ancião do conselho, enfaixado e de bengala. Observa os clãs que considera perigosos.",
-      "ultimo_encontro": "1, 15:57 · Konoha — Centro",
+      "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
       "falas": [],
       "notas": [],
