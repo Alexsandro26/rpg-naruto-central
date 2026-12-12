@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000081",
-  "gerado_em": "2026-12-12T06:39:54Z",
+  "turno": "000082",
+  "gerado_em": "2026-12-12T06:40:41Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,7 +9,7 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "16:53",
+    "hora": "17:53",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
@@ -81,7 +81,7 @@
         "id": "inteligencia",
         "nome": "Inteligência",
         "valor": 30,
-        "marcas": 0,
+        "marcas": 1,
         "destaque": null
       },
       {
@@ -508,7 +508,7 @@
       "sentimento": 25,
       "retrato": null,
       "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
-      "ultimo_encontro": "1, 16:53 · Território Akatsurugi — Memorial e arquivo",
+      "ultimo_encontro": "1, 17:53 · Território Akatsurugi — Memorial e arquivo",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -589,7 +589,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
-      "ultimo_encontro": "1, 16:53 · Território Akatsurugi — Memorial e arquivo",
+      "ultimo_encontro": "1, 17:53 · Território Akatsurugi — Memorial e arquivo",
       "historico": [],
       "falas": [],
       "notas": [],
