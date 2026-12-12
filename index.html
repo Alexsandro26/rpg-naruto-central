@@ -61,7 +61,7 @@ ol.op{padding-left:22px;margin:12px 0 0}ol.op li{margin:6px 0}
 .hero2 .banner{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:80%;max-width:280px;opacity:.55}
 .hero2 .banner img,.hero2 .sil img{width:100%;display:block}
 .hero2 .sil img{max-height:520px;object-fit:contain;object-position:bottom;filter:drop-shadow(0 10px 24px #000)}
-#s-ficha{background:#0b0b0e url(arte/fundo-ficha.webp) center top/cover fixed}
+section[id^="s-"]:not(#s-inicio){background:#0b0b0e url(arte/fundo-ficha.webp) center top/cover fixed;min-height:100vh}
 .hero2 .pic{position:absolute;inset:0}
 .hero2 .pic img{width:100%;height:100%;object-fit:cover}
 .hero2 .sil{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:84%;max-width:330px}
@@ -144,6 +144,29 @@ footer{color:var(--mut);font-size:13px;padding:18px 0 32px}
 .btn.ghost{background:transparent;color:var(--clan);border:2px solid var(--clan)}
 dialog{border:0;padding:0;background:transparent;max-width:min(760px,94vw);width:100%}
 dialog::backdrop{background:#000c}
+.np{cursor:pointer;text-align:left;font:inherit;color:inherit;width:100%;transition:border-color .15s,transform .15s}
+.np:hover,.np:focus-visible{border-color:var(--gold);transform:translateY(-2px)}
+.np .mais{display:block;margin-top:6px;color:var(--gold);font-size:13px}
+#pdlg{max-width:min(880px,96vw)}
+.pf{position:relative;display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);background:var(--card);border:1px solid #c8a66a66;border-radius:8px;overflow:hidden;max-height:92vh}
+.pf .foto{background:radial-gradient(circle at 50% 30%,#3a1018,#120709 75%);display:grid;place-items:center;min-height:320px;position:relative}
+.pf .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;position:absolute;inset:0}
+.pf .foto .ini{font-family:"Dela Gothic One",sans-serif;font-size:64px;color:#ffffff55}
+.pf .corpo{padding:22px 24px;overflow:auto}
+.pf h2{font-size:30px;margin:0}
+.pf .grp{display:inline-block;margin:6px 0 12px;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 12px;font-size:13px}
+.pf h3{color:var(--gold);font-size:15px;letter-spacing:.03em;margin:20px 0 8px;border-bottom:1px solid #c8a66a44;padding-bottom:4px}
+.pf .desc{margin:0 0 10px;line-height:1.55}
+.pf .meta{color:var(--mut);font-size:14px;margin:8px 0 0}
+.hist{display:flex;flex-wrap:wrap;gap:6px}
+.hist span{border:1px solid var(--line);border-radius:6px;padding:3px 9px;font-size:13px}
+.hist .up{color:#7fd18b}.hist .dn{color:#ff8a8a}
+.talk{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.talk li{border-left:3px solid var(--clan);padding:2px 0 2px 12px}
+.talk small{color:var(--mut);display:block;font-size:12px}
+.talk q{font-family:"Shippori Mincho B1",serif}
+.pf .x{position:absolute;right:10px;left:auto;top:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#000a;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:700px){.pf{grid-template-columns:1fr;overflow:auto}.pf .corpo{overflow:visible}.pf .foto{min-height:260px}}
 .dlg-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:12px}
 .abre{aspect-ratio:16/9;width:100%;border-radius:16px;overflow:hidden;position:relative;background:#0b0b0f;color:#fff;display:grid;place-items:center;text-align:center}
 .abre .sun{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#c2253b 0 55%,#8e1b2b 56% 100%);left:50%;top:50%;transform:translate(-50%,-50%) scale(.2);opacity:0;transition:transform 1.4s cubic-bezier(.2,.8,.2,1),opacity 1s}
@@ -253,12 +276,13 @@ dialog::backdrop{background:#000c}
 <section id="s-mapa" hidden><div class="wrap pg"><h2>Mapa</h2><div id="map"></div></div></section>
 
 <div class="wrap"><footer id="foot"></footer></div>
+<dialog id="pdlg" aria-label="Ficha da pessoa"><div id="pdlgc" style="position:relative"></div></dialog>
 <dialog id="dlg"><div id="dlgc"></div><div class="dlg-foot"><button class="btn" id="dlgn">Continuar</button></div></dialog>
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000057",
-  "gerado_em": "2026-12-12T05:09:30Z",
+  "turno": "000058",
+  "gerado_em": "2026-12-12T05:10:28Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -266,16 +290,16 @@ dialog::backdrop{background:#000c}
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:08",
+    "hora": "15:11",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "imagem": "locais/territorio.webp",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "imagem": "locais/casa.webp",
       "variantes": {}
     },
-    "cena": "Um pequeno quarteirão de casas baixas em volta de um pátio. Do dojo vêm batidas de madeira; da forja, o som do martelo de Kenshin."
+    "cena": "A casa cheira a chá e a ferro da forja ao lado. Ren arruma a mochila da Academia; Sayuri procura as chaves do hospital."
   },
   "estado": {
     "chakra": {
@@ -296,11 +320,11 @@ dialog::backdrop{background:#000c}
   "missoes": [],
   "locais": [
     {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "area": "Território Akatsurugi",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "area": "Casa Akatsurugi",
       "atual": true,
-      "imagem": "locais/territorio.webp"
+      "imagem": "locais/casa.webp"
     }
   ],
   "ficha": {
@@ -472,7 +496,36 @@ dialog::backdrop{background:#000c}
       "sobre": "Irmão gêmeo.",
       "vinculo": 85,
       "sentimento": 85,
-      "retrato": "retratos/ren.webp"
+      "retrato": "retratos/ren.webp",
+      "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
+      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000026",
+          "dia": 1,
+          "hora": "10:38",
+          "local": "Academia — Pátio",
+          "fala": "Vamos, Ren. Ficamos juntos.",
+          "gesto": null
+        },
+        {
+          "turno": "000044",
+          "dia": 1,
+          "hora": "13:06",
+          "local": "Casa Akatsurugi",
+          "fala": "Bora! Vamos começar com as folhas na parte coberta do jardim.",
+          "gesto": null
+        },
+        {
+          "turno": "000047",
+          "dia": 1,
+          "hora": "13:08",
+          "local": "Casa Akatsurugi",
+          "fala": "Como tu aprendeu a controlar tão bem teu chakra?",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "sayuri",
@@ -481,7 +534,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Mãe, nascida Yuki.",
       "vinculo": 85,
       "sentimento": 85,
-      "retrato": "retratos/sayuri.webp"
+      "retrato": "retratos/sayuri.webp",
+      "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
+      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "kenshin",
@@ -490,7 +547,20 @@ dialog::backdrop{background:#000c}
       "sobre": "Pai e líder do clã.",
       "vinculo": 75,
       "sentimento": 75,
-      "retrato": "retratos/kenshin.webp"
+      "retrato": "retratos/kenshin.webp",
+      "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
+      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000043",
+          "dia": 1,
+          "hora": "13:04",
+          "local": "Casa Akatsurugi",
+          "fala": "Hoje conhecemos Naruto Uzumaki. Ele também quer ser Hokage. Por que algumas pessoas da vila evitam ele? Vi uma senhora afastar o neto quando ele passou.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "sora",
@@ -499,7 +569,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
       "vinculo": 50,
       "sentimento": 50,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
+      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "hayate",
@@ -508,7 +582,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
       "vinculo": 35,
       "sentimento": 35,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
+      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "aoi",
@@ -517,7 +595,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
+      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "takamori",
@@ -526,7 +608,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Ancião historiador e conselheiro do clã, 67 anos.",
       "vinculo": 25,
       "sentimento": 25,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
+      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "daichi",
@@ -535,7 +621,28 @@ dialog::backdrop{background:#000c}
       "sobre": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso. Comanda o dojo.",
+      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000053",
+          "dia": 1,
+          "hora": "15:00",
+          "local": "Território Akatsurugi — Dojo",
+          "fala": "Sim, meu pai falou pra eu procurar o senhor. Posso vir treinar Kenjutsu aqui regularmente, depois das aulas?",
+          "gesto": null
+        },
+        {
+          "turno": "000054",
+          "dia": 1,
+          "hora": "15:02",
+          "local": "Território Akatsurugi — Dojo",
+          "fala": "Sensei, quais dias e horários o senhor costuma dar aula aqui? E como funciona o estilo das Mil Lâminas?",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "kaede",
@@ -544,7 +651,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "akane",
@@ -553,7 +664,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Cuida da administração e do comércio do clã.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Cuida da administração e do comércio do clã. Prática e boa negociadora.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "daigo",
@@ -562,7 +677,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega Akimichi, leal, gentil, bem-humorado e humilde.",
       "vinculo": 55,
       "sentimento": 55,
-      "retrato": "retratos/daigo.webp"
+      "retrato": "retratos/daigo.webp",
+      "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "akira",
@@ -571,7 +690,20 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
       "vinculo": 50,
       "sentimento": 50,
-      "retrato": "retratos/akira.webp"
+      "retrato": "retratos/akira.webp",
+      "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000032",
+          "dia": 1,
+          "hora": "12:15",
+          "local": "Academia — Sala",
+          "fala": "Claro! Qualquer dia eu vou brincar com o Kuro.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "kaori",
@@ -581,7 +713,60 @@ dialog::backdrop{background:#000c}
       "vinculo": 35,
       "sentimento": 35,
       "atracao": 15,
-      "retrato": "retratos/kaori.webp"
+      "retrato": "retratos/kaori.webp",
+      "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000011",
+          "dia": 1,
+          "hora": "09:42",
+          "local": "Academia — Raia de treino",
+          "fala": "Como foram seus treinos nas férias?",
+          "gesto": null
+        },
+        {
+          "turno": "000017",
+          "dia": 1,
+          "hora": "09:44",
+          "local": "Academia — Raia de treino",
+          "fala": "Olha onde eu começo a frear. Vou tentar encurtar a passada antes da primeira marca, igual você fez.",
+          "gesto": null
+        },
+        {
+          "turno": "000021",
+          "dia": 1,
+          "hora": "10:28",
+          "local": "Academia — Raia de treino",
+          "fala": "O que achou da minha execução dessa vez?",
+          "gesto": null
+        },
+        {
+          "turno": "000022",
+          "dia": 1,
+          "hora": "10:30",
+          "local": "Academia — Raia de treino",
+          "fala": "Nos treinos, o Ren dá mais atenção ao controle de chakra. Eu tenho mais facilidade com a parte física. Que diferenças você percebe entre nós?",
+          "gesto": null
+        },
+        {
+          "turno": "000023",
+          "dia": 1,
+          "hora": "10:32",
+          "local": "Academia — Raia de treino",
+          "fala": "Preciso melhorar meu controle de chakra e meu genjutsu. Ainda tenho dificuldade nessas duas coisas.",
+          "gesto": null
+        },
+        {
+          "turno": "000024",
+          "dia": 1,
+          "hora": "10:34",
+          "local": "Academia — Raia de treino",
+          "fala": "O Ren vai me ajudar com o controle de chakra nesta tarde. E você, tem dificuldade com algum fundamento ninja?",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "airi",
@@ -590,7 +775,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
       "vinculo": 25,
       "sentimento": 25,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
+      "ultimo_encontro": "Dia 1, 14:25 · vila",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "shuhei",
@@ -599,7 +788,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
       "vinculo": 20,
       "sentimento": 20,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
+      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "suzune",
@@ -608,7 +801,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
       "vinculo": 5,
       "sentimento": 5,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
+      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "ayaka",
@@ -617,7 +814,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega Hyūga do ramo secundário.",
       "vinculo": -10,
       "sentimento": -10,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega Hyūga do ramo secundário. Perfeccionista, fria e elegante; acha Arekkusu indisciplinado.",
+      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "kazuki",
@@ -626,7 +827,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega cujo pai morreu lutando contra ninjas da Névoa.",
       "vinculo": -40,
       "sentimento": -40,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega cujo pai morreu lutando contra ninjas da Névoa. Odeia os gêmeos por serem de Kiri; o hostil mais complexo da turma.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "tatsuya",
@@ -635,7 +840,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega, filho de um Chūnin veterano.",
       "vinculo": -37,
       "sentimento": -35,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega, filho de um Chūnin veterano. Lidera o grupinho que chama os gêmeos de estrangeiros de Kiri.",
+      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "goro",
@@ -644,7 +853,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega grandalhão que segue Tatsuya em tudo.",
       "vinculo": -25,
       "sentimento": -25,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega grandalhão que segue Tatsuya em tudo.",
+      "ultimo_encontro": "Dia 1, 08:00 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "emi",
@@ -653,7 +866,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega, filha de comerciantes; espalha rumores.",
       "vinculo": -20,
       "sentimento": -20,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega, filha de comerciantes; espalha rumores.",
+      "ultimo_encontro": "Dia 1, 14:25 · vila",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "shinji",
@@ -662,7 +879,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
       "vinculo": 5,
       "sentimento": 5,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "haru",
@@ -671,7 +892,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Palhaço da turma, gosta de todo mundo.",
       "vinculo": 10,
       "sentimento": 10,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Palhaço da turma, gosta de todo mundo.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "natsuki",
@@ -680,7 +905,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega tímida, ótima em selos de mão.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega tímida, ótima em selos de mão.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "yuna",
@@ -689,7 +918,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega estudiosa, sempre com a mão levantada.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega estudiosa, sempre com a mão levantada.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "hinako",
@@ -698,7 +931,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Colega órfã de guerra, quieta e observadora; mora no distrito sul.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega órfã de guerra, quieta e observadora; mora no distrito sul.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "tetsuya",
@@ -707,7 +944,20 @@ dialog::backdrop{background:#000c}
       "sobre": "Professor titular da turma, Chūnin de 32 anos.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": "retratos/tetsuya.webp"
+      "retrato": "retratos/tetsuya.webp",
+      "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000019",
+          "dia": 1,
+          "hora": "09:46",
+          "local": "Academia — Raia de treino",
+          "fala": "A gente pode mostrar, professor. A Kaori encurtou a passada aqui, antes da primeira marca. Eu fiz o mesmo nesta outra pegada, mas o segundo apoio pegou no sulco e precisei de mais um passo.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "iruka",
@@ -716,7 +966,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi.",
       "vinculo": 15,
       "sentimento": 15,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi. Ainda aprendendo a ensinar.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "chisato",
@@ -725,7 +979,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos.",
       "vinculo": 10,
       "sentimento": 10,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos. Curiosa demais sobre a Trama.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "hiruzen",
@@ -734,7 +992,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Terceiro Hokage.",
       "vinculo": 60,
       "sentimento": 60,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Terceiro Hokage. Autorizou o acolhimento dos Akatsurugi; quase família para os gêmeos.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "sasuke",
@@ -743,7 +1005,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
       "vinculo": 45,
       "sentimento": 45,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "naruto",
@@ -752,7 +1018,36 @@ dialog::backdrop{background:#000c}
       "sobre": "Menino de 7 anos que a vila evita sem explicar por quê.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Menino de 7 anos que a vila evita sem explicar por quê. Barulhento, solitário e teimoso.",
+      "ultimo_encontro": "Dia 1, 12:46 · vila",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000035",
+          "dia": 1,
+          "hora": "12:42",
+          "local": "Konoha — Rua comercial",
+          "fala": "Oi! Tudo bem?",
+          "gesto": null
+        },
+        {
+          "turno": "000037",
+          "dia": 1,
+          "hora": "12:44",
+          "local": "Konoha — Rua comercial",
+          "fala": "Por que tu quer tanto ser Hokage? Vai ter que passar por mim, hein? Eu que vou ser o Hokage!",
+          "gesto": null
+        },
+        {
+          "turno": "000038",
+          "dia": 1,
+          "hora": "12:46",
+          "local": "Konoha — Rua comercial",
+          "fala": "Claro! Vamos treinar juntos qualquer dia.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "itachi",
@@ -761,7 +1056,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Prodígio Uchiha, capitão ANBU aos 12–13 anos.",
       "vinculo": 20,
       "sentimento": 20,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Prodígio Uchiha, capitão ANBU aos 12–13 anos. Gentil com Sasuke, distante de todos.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "mikoto",
@@ -770,7 +1069,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Mãe de Itachi e Sasuke, calorosa e cansada.",
       "vinculo": 20,
       "sentimento": 20,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Mãe de Itachi e Sasuke, calorosa e cansada.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "shisui",
@@ -779,7 +1082,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade.",
       "vinculo": 10,
       "sentimento": 10,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade. Sorriso fácil.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "teuchi",
@@ -788,7 +1095,11 @@ dialog::backdrop{background:#000c}
       "sobre": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
+      "ultimo_encontro": "Dia 1, 14:25 · vila",
+      "historico": [],
+      "conversas": []
     }
   ],
   "agenda": {
@@ -1055,8 +1366,23 @@ function relbar(lbl,v,cor,dica){const x=Math.max(-100,Math.min(100,+v||0));const
 function pessoas(){
  $('fil').innerHTML=GRUPOS.map(([k,n])=>`<button class="chip" id="f-${k}" aria-pressed="${filtro===k}" data-f="${k}">${n}</button>`).join('');
  const L=P.pessoas.filter(p=>filtro==='todos'||p.grupo===filtro).sort((a,b)=>b.vinculo-a.vinculo);
- $('ppl').innerHTML=L.map(p=>`<div class="np">${av(p)}<div style="flex:1"><h3>${esc(p.nome)}</h3><p>${esc(p.sobre)}</p>
- ${relbar('Vínculo',p.vinculo,'var(--clan)')}${relbar('Agora',p.sentimento,'#4a7fc1')}${p.atracao?relbar('Queda',p.atracao,'#c2557a','Sua queda por essa pessoa (só você sabe)'):''}</div></div>`).join('')||'<p class="empty">Ninguém neste grupo ainda.</p>';
+ $('ppl').innerHTML=L.map(p=>`<button type="button" class="np" data-p="${esc(p.id)}">${av(p)}<div style="flex:1"><h3>${esc(p.nome)}</h3><p>${esc(p.sobre)}</p>
+ ${barras(p)}<span class="mais">Ver o que o Arekkusu sabe ›</span></div></button>`).join('')||'<p class="empty">Ninguém neste grupo ainda.</p>';
+}
+function barras(p){return relbar('Vínculo',p.vinculo,'var(--clan)')+relbar('Agora',p.sentimento,'#4a7fc1')+(p.atracao?relbar('Queda',p.atracao,'#c2557a','Sua queda por essa pessoa (só você sabe)'):'')}
+function pessoa(id){
+ const p=P.pessoas.find(x=>x.id===id);if(!p)return;
+ const g=(GRUPOS.find(([k])=>k===p.grupo)||[0,'Outros'])[1];
+ const h=p.historico||[],c=(p.conversas||[]).slice().reverse();
+ $('pdlgc').innerHTML=`<div class="pf"><button class="x" id="px" aria-label="Fechar">×</button>
+ <div class="foto g-${esc(p.grupo||'familia')}">${p.retrato?`<img src="${esc(p.retrato)}" alt="${esc(p.nome)}">`:`<span class="ini">${ini(p.nome)}</span>`}</div>
+ <div class="corpo"><h2>${esc(p.nome)}</h2><span class="grp">${esc(g)}</span>
+ <p class="desc">${esc(p.descricao||p.sobre||'')}</p>${barras(p)}
+ ${p.ultimo_encontro?`<p class="meta">Último encontro: Dia ${esc(p.ultimo_encontro)}</p>`:''}
+ <h3>Como o vínculo mudou</h3>${h.length?`<div class="hist">${h.map(r=>`<span class="${r.vinculo>0?'up':'dn'}">Dia ${esc(r.dia)} · ${r.vinculo>0?'+':''}${esc(r.vinculo)}</span>`).join('')}</div>`:'<p class="empty">As mudanças aparecem no fim de cada dia.</p>'}
+ <h3>Conversas <small style="color:var(--mut);font-weight:400">(o que o Arekkusu disse)</small></h3>${c.length?`<ul class="talk">${c.map(r=>`<li><small>Dia ${esc(r.dia)} · ${esc(r.hora||'')} · ${esc(r.local||'')}</small>${r.fala?`<q>${esc(r.fala)}</q>`:`<i>${esc(r.gesto)}</i>`}</li>`).join('')}</ul>`:'<p class="empty">Vocês ainda não conversaram em cena.</p>'}
+ </div></div>`;
+ $('pdlg').showModal();$('px').onclick=()=>$('pdlg').close();
 }
 function agenda(){
  const g=P.agenda;
@@ -1135,6 +1461,8 @@ function render(){
 $('tabs').innerHTML=TABS.map(([k,n])=>`<button role="tab" id="t-${k}" data-t="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ICON[k]}</svg>${n}</button>`).join('');
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.t);show(b.dataset.t);scrollTo({top:0})}});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
+$('ppl').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)pessoa(b.dataset.p)});
+$('pdlg').addEventListener('click',e=>{if(e.target.id==='pdlg')$('pdlg').close()});
 $('fil').addEventListener('click',e=>{const b=e.target.closest('button');if(b){filtro=b.dataset.f;try{localStorage.setItem('central-filtro',filtro)}catch(x){}pessoas()}});
 try{P=JSON.parse($('painel').textContent)}catch(e){}
 if(P)render();

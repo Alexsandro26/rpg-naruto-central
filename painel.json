@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000057",
-  "gerado_em": "2026-12-12T05:09:30Z",
+  "turno": "000058",
+  "gerado_em": "2026-12-12T05:10:28Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,16 +9,16 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:08",
+    "hora": "15:11",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "imagem": "locais/territorio.webp",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "imagem": "locais/casa.webp",
       "variantes": {}
     },
-    "cena": "Um pequeno quarteirão de casas baixas em volta de um pátio. Do dojo vêm batidas de madeira; da forja, o som do martelo de Kenshin."
+    "cena": "A casa cheira a chá e a ferro da forja ao lado. Ren arruma a mochila da Academia; Sayuri procura as chaves do hospital."
   },
   "estado": {
     "chakra": {
@@ -39,11 +39,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "area": "Território Akatsurugi",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "area": "Casa Akatsurugi",
       "atual": true,
-      "imagem": "locais/territorio.webp"
+      "imagem": "locais/casa.webp"
     }
   ],
   "ficha": {
@@ -215,7 +215,36 @@
       "sobre": "Irmão gêmeo.",
       "vinculo": 85,
       "sentimento": 85,
-      "retrato": "retratos/ren.webp"
+      "retrato": "retratos/ren.webp",
+      "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
+      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000026",
+          "dia": 1,
+          "hora": "10:38",
+          "local": "Academia — Pátio",
+          "fala": "Vamos, Ren. Ficamos juntos.",
+          "gesto": null
+        },
+        {
+          "turno": "000044",
+          "dia": 1,
+          "hora": "13:06",
+          "local": "Casa Akatsurugi",
+          "fala": "Bora! Vamos começar com as folhas na parte coberta do jardim.",
+          "gesto": null
+        },
+        {
+          "turno": "000047",
+          "dia": 1,
+          "hora": "13:08",
+          "local": "Casa Akatsurugi",
+          "fala": "Como tu aprendeu a controlar tão bem teu chakra?",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "sayuri",
@@ -224,7 +253,11 @@
       "sobre": "Mãe, nascida Yuki.",
       "vinculo": 85,
       "sentimento": 85,
-      "retrato": "retratos/sayuri.webp"
+      "retrato": "retratos/sayuri.webp",
+      "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
+      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "kenshin",
@@ -233,7 +266,20 @@
       "sobre": "Pai e líder do clã.",
       "vinculo": 75,
       "sentimento": 75,
-      "retrato": "retratos/kenshin.webp"
+      "retrato": "retratos/kenshin.webp",
+      "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
+      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000043",
+          "dia": 1,
+          "hora": "13:04",
+          "local": "Casa Akatsurugi",
+          "fala": "Hoje conhecemos Naruto Uzumaki. Ele também quer ser Hokage. Por que algumas pessoas da vila evitam ele? Vi uma senhora afastar o neto quando ele passou.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "sora",
@@ -242,7 +288,11 @@
       "sobre": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
       "vinculo": 50,
       "sentimento": 50,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
+      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "hayate",
@@ -251,7 +301,11 @@
       "sobre": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
       "vinculo": 35,
       "sentimento": 35,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
+      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "aoi",
@@ -260,7 +314,11 @@
       "sobre": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
+      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "takamori",
@@ -269,7 +327,11 @@
       "sobre": "Ancião historiador e conselheiro do clã, 67 anos.",
       "vinculo": 25,
       "sentimento": 25,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
+      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "daichi",
@@ -278,7 +340,28 @@
       "sobre": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso. Comanda o dojo.",
+      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000053",
+          "dia": 1,
+          "hora": "15:00",
+          "local": "Território Akatsurugi — Dojo",
+          "fala": "Sim, meu pai falou pra eu procurar o senhor. Posso vir treinar Kenjutsu aqui regularmente, depois das aulas?",
+          "gesto": null
+        },
+        {
+          "turno": "000054",
+          "dia": 1,
+          "hora": "15:02",
+          "local": "Território Akatsurugi — Dojo",
+          "fala": "Sensei, quais dias e horários o senhor costuma dar aula aqui? E como funciona o estilo das Mil Lâminas?",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "kaede",
@@ -287,7 +370,11 @@
       "sobre": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "akane",
@@ -296,7 +383,11 @@
       "sobre": "Cuida da administração e do comércio do clã.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Cuida da administração e do comércio do clã. Prática e boa negociadora.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "daigo",
@@ -305,7 +396,11 @@
       "sobre": "Colega Akimichi, leal, gentil, bem-humorado e humilde.",
       "vinculo": 55,
       "sentimento": 55,
-      "retrato": "retratos/daigo.webp"
+      "retrato": "retratos/daigo.webp",
+      "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "akira",
@@ -314,7 +409,20 @@
       "sobre": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
       "vinculo": 50,
       "sentimento": 50,
-      "retrato": "retratos/akira.webp"
+      "retrato": "retratos/akira.webp",
+      "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000032",
+          "dia": 1,
+          "hora": "12:15",
+          "local": "Academia — Sala",
+          "fala": "Claro! Qualquer dia eu vou brincar com o Kuro.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "kaori",
@@ -324,7 +432,60 @@
       "vinculo": 35,
       "sentimento": 35,
       "atracao": 15,
-      "retrato": "retratos/kaori.webp"
+      "retrato": "retratos/kaori.webp",
+      "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000011",
+          "dia": 1,
+          "hora": "09:42",
+          "local": "Academia — Raia de treino",
+          "fala": "Como foram seus treinos nas férias?",
+          "gesto": null
+        },
+        {
+          "turno": "000017",
+          "dia": 1,
+          "hora": "09:44",
+          "local": "Academia — Raia de treino",
+          "fala": "Olha onde eu começo a frear. Vou tentar encurtar a passada antes da primeira marca, igual você fez.",
+          "gesto": null
+        },
+        {
+          "turno": "000021",
+          "dia": 1,
+          "hora": "10:28",
+          "local": "Academia — Raia de treino",
+          "fala": "O que achou da minha execução dessa vez?",
+          "gesto": null
+        },
+        {
+          "turno": "000022",
+          "dia": 1,
+          "hora": "10:30",
+          "local": "Academia — Raia de treino",
+          "fala": "Nos treinos, o Ren dá mais atenção ao controle de chakra. Eu tenho mais facilidade com a parte física. Que diferenças você percebe entre nós?",
+          "gesto": null
+        },
+        {
+          "turno": "000023",
+          "dia": 1,
+          "hora": "10:32",
+          "local": "Academia — Raia de treino",
+          "fala": "Preciso melhorar meu controle de chakra e meu genjutsu. Ainda tenho dificuldade nessas duas coisas.",
+          "gesto": null
+        },
+        {
+          "turno": "000024",
+          "dia": 1,
+          "hora": "10:34",
+          "local": "Academia — Raia de treino",
+          "fala": "O Ren vai me ajudar com o controle de chakra nesta tarde. E você, tem dificuldade com algum fundamento ninja?",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "airi",
@@ -333,7 +494,11 @@
       "sobre": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
       "vinculo": 25,
       "sentimento": 25,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
+      "ultimo_encontro": "Dia 1, 14:25 · vila",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "shuhei",
@@ -342,7 +507,11 @@
       "sobre": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
       "vinculo": 20,
       "sentimento": 20,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
+      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "suzune",
@@ -351,7 +520,11 @@
       "sobre": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
       "vinculo": 5,
       "sentimento": 5,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
+      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "ayaka",
@@ -360,7 +533,11 @@
       "sobre": "Colega Hyūga do ramo secundário.",
       "vinculo": -10,
       "sentimento": -10,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega Hyūga do ramo secundário. Perfeccionista, fria e elegante; acha Arekkusu indisciplinado.",
+      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "kazuki",
@@ -369,7 +546,11 @@
       "sobre": "Colega cujo pai morreu lutando contra ninjas da Névoa.",
       "vinculo": -40,
       "sentimento": -40,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega cujo pai morreu lutando contra ninjas da Névoa. Odeia os gêmeos por serem de Kiri; o hostil mais complexo da turma.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "tatsuya",
@@ -378,7 +559,11 @@
       "sobre": "Colega, filho de um Chūnin veterano.",
       "vinculo": -37,
       "sentimento": -35,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega, filho de um Chūnin veterano. Lidera o grupinho que chama os gêmeos de estrangeiros de Kiri.",
+      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "goro",
@@ -387,7 +572,11 @@
       "sobre": "Colega grandalhão que segue Tatsuya em tudo.",
       "vinculo": -25,
       "sentimento": -25,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega grandalhão que segue Tatsuya em tudo.",
+      "ultimo_encontro": "Dia 1, 08:00 · sala",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "emi",
@@ -396,7 +585,11 @@
       "sobre": "Colega, filha de comerciantes; espalha rumores.",
       "vinculo": -20,
       "sentimento": -20,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega, filha de comerciantes; espalha rumores.",
+      "ultimo_encontro": "Dia 1, 14:25 · vila",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "shinji",
@@ -405,7 +598,11 @@
       "sobre": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
       "vinculo": 5,
       "sentimento": 5,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "haru",
@@ -414,7 +611,11 @@
       "sobre": "Palhaço da turma, gosta de todo mundo.",
       "vinculo": 10,
       "sentimento": 10,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Palhaço da turma, gosta de todo mundo.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "natsuki",
@@ -423,7 +624,11 @@
       "sobre": "Colega tímida, ótima em selos de mão.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega tímida, ótima em selos de mão.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "yuna",
@@ -432,7 +637,11 @@
       "sobre": "Colega estudiosa, sempre com a mão levantada.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega estudiosa, sempre com a mão levantada.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "hinako",
@@ -441,7 +650,11 @@
       "sobre": "Colega órfã de guerra, quieta e observadora; mora no distrito sul.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Colega órfã de guerra, quieta e observadora; mora no distrito sul.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "tetsuya",
@@ -450,7 +663,20 @@
       "sobre": "Professor titular da turma, Chūnin de 32 anos.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": "retratos/tetsuya.webp"
+      "retrato": "retratos/tetsuya.webp",
+      "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000019",
+          "dia": 1,
+          "hora": "09:46",
+          "local": "Academia — Raia de treino",
+          "fala": "A gente pode mostrar, professor. A Kaori encurtou a passada aqui, antes da primeira marca. Eu fiz o mesmo nesta outra pegada, mas o segundo apoio pegou no sulco e precisei de mais um passo.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "iruka",
@@ -459,7 +685,11 @@
       "sobre": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi.",
       "vinculo": 15,
       "sentimento": 15,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi. Ainda aprendendo a ensinar.",
+      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "chisato",
@@ -468,7 +698,11 @@
       "sobre": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos.",
       "vinculo": 10,
       "sentimento": 10,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos. Curiosa demais sobre a Trama.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "hiruzen",
@@ -477,7 +711,11 @@
       "sobre": "Terceiro Hokage.",
       "vinculo": 60,
       "sentimento": 60,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Terceiro Hokage. Autorizou o acolhimento dos Akatsurugi; quase família para os gêmeos.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "sasuke",
@@ -486,7 +724,11 @@
       "sobre": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
       "vinculo": 45,
       "sentimento": 45,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "naruto",
@@ -495,7 +737,36 @@
       "sobre": "Menino de 7 anos que a vila evita sem explicar por quê.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Menino de 7 anos que a vila evita sem explicar por quê. Barulhento, solitário e teimoso.",
+      "ultimo_encontro": "Dia 1, 12:46 · vila",
+      "historico": [],
+      "conversas": [
+        {
+          "turno": "000035",
+          "dia": 1,
+          "hora": "12:42",
+          "local": "Konoha — Rua comercial",
+          "fala": "Oi! Tudo bem?",
+          "gesto": null
+        },
+        {
+          "turno": "000037",
+          "dia": 1,
+          "hora": "12:44",
+          "local": "Konoha — Rua comercial",
+          "fala": "Por que tu quer tanto ser Hokage? Vai ter que passar por mim, hein? Eu que vou ser o Hokage!",
+          "gesto": null
+        },
+        {
+          "turno": "000038",
+          "dia": 1,
+          "hora": "12:46",
+          "local": "Konoha — Rua comercial",
+          "fala": "Claro! Vamos treinar juntos qualquer dia.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "itachi",
@@ -504,7 +775,11 @@
       "sobre": "Prodígio Uchiha, capitão ANBU aos 12–13 anos.",
       "vinculo": 20,
       "sentimento": 20,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Prodígio Uchiha, capitão ANBU aos 12–13 anos. Gentil com Sasuke, distante de todos.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "mikoto",
@@ -513,7 +788,11 @@
       "sobre": "Mãe de Itachi e Sasuke, calorosa e cansada.",
       "vinculo": 20,
       "sentimento": 20,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Mãe de Itachi e Sasuke, calorosa e cansada.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "shisui",
@@ -522,7 +801,11 @@
       "sobre": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade.",
       "vinculo": 10,
       "sentimento": 10,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade. Sorriso fácil.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "conversas": []
     },
     {
       "id": "teuchi",
@@ -531,7 +814,11 @@
       "sobre": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null
+      "retrato": null,
+      "descricao": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
+      "ultimo_encontro": "Dia 1, 14:25 · vila",
+      "historico": [],
+      "conversas": []
     }
   ],
   "agenda": {
