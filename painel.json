@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000095",
-  "gerado_em": "2026-12-12T18:58:25Z",
+  "turno": "000096",
+  "gerado_em": "2026-12-12T20:06:13Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -9,7 +9,7 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "06:09",
+    "hora": "06:19",
     "periodo": "manha",
     "clima": "pétalas no vento",
     "local": {
@@ -213,14 +213,22 @@
       "nome": "Ren Akatsurugi",
       "grupo": "familia",
       "sobre": "Irmão gêmeo.",
-      "vinculo": 86,
-      "sentimento": 87,
+      "vinculo": 87,
+      "sentimento": 90,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "2, 06:04 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:19 · Casa Akatsurugi",
       "historico": [],
       "falas": [],
-      "notas": [],
+      "notas": [
+        {
+          "tipo": "mania",
+          "texto": "Organiza os exercícios dos gêmeos num caderno e reserva espaço para anotar dificuldades.",
+          "dia": 2,
+          "hora": "06:09",
+          "local": "Casa Akatsurugi"
+        }
+      ],
       "impressao": {
         "ninjutsu": null,
         "taijutsu": null,
@@ -240,6 +248,10 @@
         {
           "texto": "Demonstrou interesse em aprender Ninjutsu médico com a mãe.",
           "dia": 1
+        },
+        {
+          "texto": "Organiza os exercícios dos gêmeos num caderno e reserva espaço para anotar dificuldades.",
+          "dia": 2
         }
       ],
       "aniversario": null,
@@ -286,6 +298,14 @@
           "hora": "06:02",
           "local": "Casa Akatsurugi",
           "fala": "No café, Arekkusu contou sobre Dai, Aki e Kaori, brincou com Ren, sugeriu almoço com amigos no fim de semana e convidou o irmão para aquecer no jardim.",
+          "gesto": null
+        },
+        {
+          "turno": "000096",
+          "dia": 2,
+          "hora": "06:19",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu perguntou pelo caderno de Ren, brincou com ele, examinou o planejamento dos treinos e elogiou sua organização, dizendo que confia nele.",
           "gesto": null
         }
       ]
