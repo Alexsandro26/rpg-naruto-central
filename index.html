@@ -111,7 +111,9 @@ table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 6px;
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .people{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .np{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
-.np .av{width:48px;height:48px;font-size:18px}
+.av{flex:0 0 auto;position:relative;overflow:hidden;display:grid;place-items:center;border-radius:8px;color:#fff;font-family:var(--disp,inherit)}
+.av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.np .av{width:64px;height:80px;font-size:18px}
 .np h3{font-size:18px}
 .np p{margin:2px 0 8px;font-size:14px;color:var(--mut)}
 .rel{display:grid;grid-template-columns:4.2em minmax(0,1fr) 2.4em;gap:8px;align-items:center;font-size:13px}
@@ -255,8 +257,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000040",
-  "gerado_em": "2026-12-12T04:19:31Z",
+  "turno": "000041",
+  "gerado_em": "2026-12-12T04:25:23Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -1049,12 +1051,12 @@ function mapa(){
  const L=P.locais||[],A={};L.forEach(l=>(A[l.area]=A[l.area]||[]).push(l));
  $('map').innerHTML=L.length?Object.entries(A).map(([a,ls])=>`<div class="frame" style="margin-bottom:14px"><p class="lbl">${esc(a)}</p><div class="places">${ls.map(l=>`<div class="place ${l.atual?'here':''}">${l.imagem?`<img src="${esc(l.imagem)}" alt="">`:''}<b>${esc(l.nome.includes(' — ')?l.nome.split(' — ')[1]:l.nome)}</b>${l.atual?'<span>Você está aqui</span>':''}</div>`).join('')}</div></div>`).join('')+'<p class="meta">Só aparecem os lugares por onde o Arekkusu já passou.</p>':'<div class="soon"><h2>Mapa em branco</h2><p>Os lugares aparecem conforme o Arekkusu for passando por eles.</p></div>';
 }
-function relbar(lbl,v,cor){const x=Math.max(-100,Math.min(100,+v||0));const l=x<0?50+x/2:50,w=Math.abs(x)/2;return`<div class="rel"><span>${lbl}</span><div class="t"><b style="left:${l}%;width:${w}%;background:${x<0?'var(--neg)':cor}"></b></div><output>${x>0?'+':''}${x}</output></div>`}
+function relbar(lbl,v,cor,dica){const x=Math.max(-100,Math.min(100,+v||0));const l=x<0?50+x/2:50,w=Math.abs(x)/2;return`<div class="rel"${dica?` title="${dica}"`:''}><span>${lbl}</span><div class="t"><b style="left:${l}%;width:${w}%;background:${x<0?'var(--neg)':cor}"></b></div><output>${x>0?'+':''}${x}</output></div>`}
 function pessoas(){
  $('fil').innerHTML=GRUPOS.map(([k,n])=>`<button class="chip" id="f-${k}" aria-pressed="${filtro===k}" data-f="${k}">${n}</button>`).join('');
  const L=P.pessoas.filter(p=>filtro==='todos'||p.grupo===filtro).sort((a,b)=>b.vinculo-a.vinculo);
  $('ppl').innerHTML=L.map(p=>`<div class="np">${av(p)}<div style="flex:1"><h3>${esc(p.nome)}</h3><p>${esc(p.sobre)}</p>
- ${relbar('Vínculo',p.vinculo,'var(--clan)')}${relbar('Agora',p.sentimento,'#4a7fc1')}${p.atracao?relbar('Queda',p.atracao,'#c2557a'):''}</div></div>`).join('')||'<p class="empty">Ninguém neste grupo ainda.</p>';
+ ${relbar('Vínculo',p.vinculo,'var(--clan)')}${relbar('Agora',p.sentimento,'#4a7fc1')}${p.atracao?relbar('Queda',p.atracao,'#c2557a','Sua queda por essa pessoa (só você sabe)'):''}</div></div>`).join('')||'<p class="empty">Ninguém neste grupo ainda.</p>';
 }
 function agenda(){
  const g=P.agenda;
