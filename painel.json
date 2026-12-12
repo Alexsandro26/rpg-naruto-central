@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000049",
-  "gerado_em": "2026-12-12T04:54:27Z",
+  "turno": "000050",
+  "gerado_em": "2026-12-12T04:55:40Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,16 +9,16 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "13:54",
+    "hora": "13:56",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "jardim",
-      "nome": "Casa Akatsurugi — Jardim",
-      "imagem": null,
+      "id": "territorio",
+      "nome": "Território Akatsurugi — Pátio do clã",
+      "imagem": "locais/territorio.webp",
       "variantes": {}
     },
-    "cena": "Uma pedra lisa sob a árvore, folhas espalhadas pelo chão e, depois da cerca baixa, o pátio do clã."
+    "cena": "Um pequeno quarteirão de casas baixas em volta de um pátio. Do dojo vêm batidas de madeira; da forja, o som do martelo de Kenshin."
   },
   "estado": {
     "chakra": {
@@ -39,11 +39,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "jardim",
-      "nome": "Casa Akatsurugi — Jardim",
-      "area": "Casa Akatsurugi",
+      "id": "territorio",
+      "nome": "Território Akatsurugi — Pátio do clã",
+      "area": "Território Akatsurugi",
       "atual": true,
-      "imagem": null
+      "imagem": "locais/territorio.webp"
     }
   ],
   "ficha": {
