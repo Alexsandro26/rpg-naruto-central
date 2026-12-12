@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "turno": "000090",
-  "gerado_em": "2026-12-12T07:08:31Z",
+  "turno": "000091",
+  "gerado_em": "2026-12-12T07:10:42Z",
   "capitulo": 1,
   "agora": {
-    "dia": 1,
-    "data": "2000-03-01",
-    "data_texto": "1º de março",
+    "dia": 2,
+    "data": "2000-03-02",
+    "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "18:11",
-    "periodo": "noite",
-    "clima": "chuva leve",
+    "hora": "06:00",
+    "periodo": "manha",
+    "clima": "pétalas no vento",
     "local": {
       "id": "casa",
       "nome": "Casa Akatsurugi",
@@ -35,7 +35,37 @@
   "foco": null,
   "carta": null,
   "teste": null,
-  "momentos": [],
+  "momentos": [
+    {
+      "tipo": "fim_do_dia",
+      "turno": "000091",
+      "dia": 1,
+      "titulo": "Fim do dia 1",
+      "mudancas": [
+        {
+          "quem": "Tatsuya Ōkubo",
+          "texto": "-37 vínculo"
+        },
+        {
+          "quem": "Velocidade",
+          "texto": "+2 marcas"
+        },
+        {
+          "quem": "Stamina",
+          "texto": "+1 marca"
+        },
+        {
+          "quem": "Taijutsu",
+          "texto": "+2 marcas"
+        },
+        {
+          "quem": "Inteligência",
+          "texto": "+1 marca"
+        }
+      ],
+      "frase": null
+    }
+  ],
   "missoes": [],
   "locais": [
     {
@@ -217,7 +247,7 @@
       "sentimento": 85,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "1, 18:11 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -291,7 +321,7 @@
       "sentimento": 85,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "1, 18:03 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
       "historico": [],
       "falas": [
         {
@@ -355,7 +385,7 @@
       "sentimento": 75,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "1, 18:09 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -420,7 +450,7 @@
       "sentimento": 50,
       "retrato": null,
       "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
-      "ultimo_encontro": "1, 18:03 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
       "historico": [],
       "falas": [
         {
@@ -1034,11 +1064,16 @@
       "grupo": "turma",
       "sobre": "Colega, filho de um Chūnin veterano.",
       "vinculo": -37,
-      "sentimento": -35,
+      "sentimento": -37,
       "retrato": null,
       "descricao": "Colega, filho de um Chūnin veterano. Lidera o grupinho que chama os gêmeos de estrangeiros de Kiri.",
       "ultimo_encontro": "1, 12:13 · Academia — Sala",
-      "historico": [],
+      "historico": [
+        {
+          "dia": 1,
+          "vinculo": -37
+        }
+      ],
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1709,9 +1744,7 @@
     }
   ],
   "agenda": {
-    "hoje": [
-      "Início do ano letivo da Academia"
-    ],
+    "hoje": [],
     "proximos_7_dias": [],
     "missoes": [],
     "publico": [
@@ -1854,7 +1887,14 @@
   },
   "album": {
     "capas": [],
-    "momentos": [],
+    "momentos": [
+      {
+        "titulo": "Fim do dia 1",
+        "data": "Dia 1",
+        "imagem": null,
+        "tipo": "fim_do_dia"
+      }
+    ],
     "conquistas": []
   }
 }
