@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000032",
-  "gerado_em": "2026-12-12T03:44:00Z",
+  "turno": "000033",
+  "gerado_em": "2026-12-12T03:46:17Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,15 +9,15 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:15",
+    "hora": "12:25",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "sala",
-      "nome": "Academia — Sala",
-      "imagem": "locais/sala.webp"
+      "id": "patio",
+      "nome": "Academia — Pátio",
+      "imagem": "locais/patio.webp"
     },
-    "cena": "Tetsuya escreve no quadro. Kaori já está sentada na frente; Daigo guardou um lugar ao lado dele; Kazuki olha para você e desvia o rosto."
+    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
   },
   "estado": {
     "chakra": {
@@ -35,6 +35,16 @@
   "carta": null,
   "teste": null,
   "momentos": [],
+  "missoes": [],
+  "locais": [
+    {
+      "id": "patio",
+      "nome": "Academia — Pátio",
+      "area": "Academia",
+      "atual": true,
+      "imagem": "locais/patio.webp"
+    }
+  ],
   "ficha": {
     "nome": "Arekkusu Akatsurugi",
     "idade": 11,

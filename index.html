@@ -25,7 +25,7 @@ nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-
 nav button svg{width:26px;height:26px}
 nav button[aria-selected=true]{opacity:1;background:linear-gradient(90deg,var(--clan),#5e1220);color:#fff}
 nav button:focus-visible,.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-@media(min-width:900px){nav{left:0;top:0;bottom:0;width:92px;border-right-width:1px;padding-top:8px}nav .tabs{flex-direction:column;gap:4px}nav button{flex:none;min-height:78px}body{padding-left:92px}}
+@media(min-width:900px){nav{left:0;top:0;bottom:0;width:92px;border-right-width:1px;padding-top:8px;overflow-y:auto}nav .tabs{flex-direction:column;gap:2px}nav button{flex:none;min-height:72px}body{padding-left:92px}}
 @media(max-width:899px){nav{left:0;right:0;bottom:0;border-top-width:1px;padding-bottom:env(safe-area-inset-bottom,0px)}nav button{min-width:0;padding:0 2px}body{padding-bottom:70px}}
 section[hidden]{display:none}
 .hero{position:relative;color:#fff;overflow:hidden}
@@ -172,6 +172,21 @@ dialog::backdrop{background:#000c}
 .sfx{position:absolute;font-family:"Dela Gothic One",sans-serif;font-size:clamp(30px,7vw,54px);color:#fff;-webkit-text-stroke:3px #111;transform:rotate(-10deg);top:8px;right:10px}
 .alb{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
 .alb .box h3{font-size:20px}.alb .k{font-size:13px;color:var(--clan);font-weight:700}
+.slots{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px;margin-bottom:14px}
+.slot{aspect-ratio:1;border:1px solid #c8a66a44;border-radius:6px;background:repeating-linear-gradient(45deg,#1a1a21 0 6px,#1d1d25 6px 12px);display:grid;place-items:center;text-align:center;padding:6px;font-size:13px}
+.slot.on{background:#26222a;border-color:var(--gold)}
+.scrolls{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.scroll{background:linear-gradient(180deg,#e9dfc8,#d9cba9);color:#2a1a14;border-radius:4px;padding:20px 18px 16px;position:relative;border-top:10px solid #6b3a22;border-bottom:10px solid #6b3a22}
+.scroll h3{font-size:20px;padding-right:50px}.scroll .meta{color:#5a463a}
+.sealr{position:absolute;right:14px;top:12px;width:42px;height:42px;border-radius:50%;background:var(--clan);color:#fff;display:grid;place-items:center;font-family:"Dela Gothic One",sans-serif;font-size:20px}
+.st{display:inline-block;font-size:13px;border-radius:3px;padding:2px 8px;background:#2a1a14;color:#e9dfc8}
+.st-concluida{background:#2f6b45}.st-falhou,.st-expirada{background:#7a2230}
+.places{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.place{border:1px solid var(--line);border-radius:6px;padding:12px;background:var(--card2);display:grid;gap:4px}
+.place img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+.place.here{border-color:var(--clan);box-shadow:0 0 0 1px var(--clan)}
+.place span{font-size:12px;color:#ff8a9a}
+@media(max-width:899px){nav .tabs{overflow-x:auto}nav button{flex:none;min-width:68px}}
 </style>
 </head>
 <body>
@@ -201,18 +216,22 @@ dialog::backdrop{background:#000c}
 </section>
 
 <section id="s-ficha" hidden><div class="wrap pg"><div class="sheet" id="sheet"></div></div></section>
+<section id="s-jutsus" hidden><div class="wrap pg"><h2>Jutsus</h2><div id="jut"></div></div></section>
+<section id="s-inventario" hidden><div class="wrap pg"><h2>Inventário</h2><div id="inv"></div></div></section>
 <section id="s-pessoas" hidden><div class="wrap pg"><h2>Pessoas</h2><div class="chips" id="fil"></div><div class="people" id="ppl"></div></div></section>
 <section id="s-agenda" hidden><div class="wrap pg"><h2>Agenda</h2><div class="grid2" id="ag"></div></div></section>
+<section id="s-missoes" hidden><div class="wrap pg"><h2>Missões</h2><div id="mis"></div></div></section>
 <section id="s-caderno" hidden><div class="wrap pg"><h2>Caderno</h2><div class="grid2" id="cad"></div></div></section>
 <section id="s-album" hidden><div class="wrap pg"><h2>Álbum</h2><div id="alb"></div></div></section>
+<section id="s-mapa" hidden><div class="wrap pg"><h2>Mapa</h2><div id="map"></div></div></section>
 
 <div class="wrap"><footer id="foot"></footer></div>
 <dialog id="dlg"><div id="dlgc"></div><div class="dlg-foot"><button class="btn" id="dlgn">Continuar</button></div></dialog>
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000032",
-  "gerado_em": "2026-12-12T03:44:00Z",
+  "turno": "000033",
+  "gerado_em": "2026-12-12T03:46:17Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -220,15 +239,15 @@ dialog::backdrop{background:#000c}
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:15",
+    "hora": "12:25",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "sala",
-      "nome": "Academia — Sala",
-      "imagem": "locais/sala.webp"
+      "id": "patio",
+      "nome": "Academia — Pátio",
+      "imagem": "locais/patio.webp"
     },
-    "cena": "Tetsuya escreve no quadro. Kaori já está sentada na frente; Daigo guardou um lugar ao lado dele; Kazuki olha para você e desvia o rosto."
+    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
   },
   "estado": {
     "chakra": {
@@ -246,6 +265,16 @@ dialog::backdrop{background:#000c}
   "carta": null,
   "teste": null,
   "momentos": [],
+  "missoes": [],
+  "locais": [
+    {
+      "id": "patio",
+      "nome": "Academia — Pátio",
+      "area": "Academia",
+      "atual": true,
+      "imagem": "locais/patio.webp"
+    }
+  ],
   "ficha": {
     "nome": "Arekkusu Akatsurugi",
     "idade": 11,
@@ -864,12 +893,12 @@ dialog::backdrop{background:#000c}
 {
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-const ICON={inicio:'<path d="M3 10 12 4l9 6M5 9v11h14V9M2 12h20M10 20v-5h4v5"/>',ficha:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6M9 5l-2-2M15 5l2-2M12 4V2"/>',pessoas:'<circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c.6-3 3-5 6-5s5.4 2 6 5M12 20c.6-3 2-5 4-5 3 0 5.4 2 6 5"/>',agenda:'<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/>',caderno:'<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/>',album:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="m3 17 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/>'};
+const ICON={inicio:'<path d="M3 10 12 4l9 6M5 9v11h14V9M2 12h20M10 20v-5h4v5"/>',ficha:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6M9 5l-2-2M15 5l2-2M12 4V2"/>',pessoas:'<circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c.6-3 3-5 6-5s5.4 2 6 5M12 20c.6-3 2-5 4-5 3 0 5.4 2 6 5"/>',agenda:'<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/>',caderno:'<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/>',jutsus:'<path d="M6 3h11a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6M6 3a2 2 0 0 0-2 2v1h4V5a2 2 0 0 0-2-2zM6 21a2 2 0 0 1-2-2v-1h4v1a2 2 0 0 1-2 2zM10 8h6M10 12h6M10 16h4"/>',inventario:'<path d="M6 8h12l1 13H5zM9 8V6a3 3 0 0 1 6 0v2M9 13h6"/>',missoes:'<path d="M4 4l9 9M4 4h4M4 4v4M20 4l-9 9M20 4h-4M20 4v4M7 17l-3 3M17 17l3 3M9 15l6 0"/><circle cx="12" cy="17" r="2.5"/>',mapa:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',album:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="m3 17 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/>'};
 const CLAN=`<svg viewBox="0 0 200 260" aria-hidden="true"><path d="M14 0h172v236l-21-14-22 14-21-14-22 14-21-14-22 14-21-14-22 14z" fill="#e9dfc8" opacity=".9"/><g fill="none" stroke="#9E2339" stroke-width="8"><circle cx="100" cy="86" r="36"/><circle cx="69" cy="140" r="36"/><circle cx="131" cy="140" r="36"/></g><path d="M100 26l10 24v116l-10 20-10-20V50z" fill="#9E2339" stroke="#e9dfc8" stroke-width="3"/><rect x="76" y="176" width="48" height="9" fill="#9E2339"/><rect x="95" y="185" width="10" height="28" fill="#9E2339"/><circle cx="100" cy="218" r="7" fill="#9E2339"/></svg>`;
 const SIL=`<svg viewBox="0 0 200 220" aria-hidden="true"><path d="M52 96 30 70l30 6-8-34 30 22 8-34 18 30 22-28 4 34 30-18-12 32 30-2-26 26c4 30-14 56-46 58-34-2-52-30-38-72z" fill="#a3242f"/><path d="M70 100c0-26 14-40 32-40s32 14 32 40c0 24-14 44-32 44S70 124 70 100z" fill="#0d0d11"/><rect x="88" y="140" width="24" height="20" fill="#0d0d11"/><path d="M18 220c4-40 34-62 82-64 48 2 78 24 82 64z" fill="#0d0d11"/><path d="M66 160l34 34 34-34" stroke="#9E2339" stroke-width="7" fill="none"/></svg>`;
 const NAT={Fogo:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 2-7 1 1 2 2 2 4 1-3 2-5 2-8z" fill="#fff"/>',Vento:'<path d="M3 9h12a3 3 0 1 0-3-3M3 14h16a3 3 0 1 1-3 3" stroke="#fff" stroke-width="2" fill="none"/>',Relâmpago:'<path d="M13 2 5 14h6l-1 8 8-12h-6z" fill="#fff"/>',Terra:'<path d="M3 20 9 8l4 6 3-4 5 10z" fill="#fff"/>',Água:'<path d="M12 3s7 8 7 12a7 7 0 0 1-14 0c0-4 7-12 7-12z" fill="#fff"/>'};
 const ARTE_JUTSU=['kai'];
-const TABS=[['inicio','Agora'],['ficha','Ficha'],['pessoas','Pessoas'],['agenda','Agenda'],['caderno','Caderno'],['album','Álbum']];
+const TABS=[['inicio','Início'],['ficha','Ficha'],['jutsus','Jutsus'],['inventario','Inventário'],['pessoas','Pessoas'],['agenda','Agenda'],['missoes','Missões'],['caderno','Caderno'],['album','Álbum'],['mapa','Mapa']];
 const GRUPOS=[['todos','Todos'],['familia','Família'],['cla','Clã'],['turma','Turma'],['academia','Academia'],['vila','Vila']];
 const PER={manha:'Manhã',tarde:'Tarde',noite:'Noite',madrugada:'Madrugada'};
 let P=null,filtro='todos';
@@ -955,10 +984,25 @@ function ficha(){
   <div class="mid"><div class="frame">${radar(f.parametros)}<div class="lvl"><strong>${esc(f.nivel_geral)}</strong><span>nível geral</span></div></div>
    <div class="frame"><div class="params">${f.parametros.map(p=>`<div class="param"><span>${esc(p.nome)}${p.destaque?`<em class="${p.destaque==='fraco'?'weak':''}">${p.destaque==='forte'?'ponto forte':'ponto fraco'}</em>`:''}</span>${seg(+p.valor,10)}<output>${esc(p.valor)}</output>${p.marcas?`<span class="mk">${esc(p.marcas)} marca${p.marcas>1?'s':''} de treino</span>`:''}</div>`).join('')}</div></div></div>
   <div class="natures"><span class="lbl" style="margin:0;color:var(--gold)">Naturezas</span>${f.naturezas.map(n=>`<span class="nat"><i>${NAT[n]?`<svg viewBox="0 0 24 24">${NAT[n]}</svg>`:''}</i>${esc(n)}</span>`).join('')}</div>
-  <div class="frame"><p class="lbl">Jutsus aprendidos</p><div class="jgrid">${f.jutsus.map(j=>`<div class="jc ${j.natureza==='fogo'?'fogo':''}">${ARTE_JUTSU.includes(j.id)?`<img class="ja" src="arte/jutsu-${esc(j.id)}.webp" alt="" data-fb="hide">`:''}<h3>${esc(j.nome)}</h3><div class="tg"><span>Rank ${esc(j.rank)}</span>${j.natureza?`<span>${esc(j.natureza[0].toUpperCase()+j.natureza.slice(1))}</span>`:''}</div>${seg(+j.dominio,10)}<span class="meta" style="margin:0">Domínio ${esc(j.dominio)}%</span>${j.selos?.length?`<div class="sl">${j.selos.map(s=>`<b>${esc(s)}</b>`).join('›')}</div>`:''}</div>`).join('')}
-   <div class="jc lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Próxima técnica</span></div></div></div>
-  <div class="frame"><p class="lbl">Inventário</p>${f.inventario.length?`<div class="tags">${f.inventario.map(i=>`<span class="tag">${esc(i)}</span>`).join('')}</div>`:'<p class="empty" style="margin:0">Nada anotado na mochila ainda.</p>'}</div>
+  <div class="frame"><p class="lbl">Jutsus</p><p class="meta" style="margin:0">${f.jutsus.length} técnicas aprendidas · <a href="#jutsus" style="color:var(--gold)">abrir a biblioteca</a></p></div>
  </div>`;
+}
+function jutsus(){
+ const f=P.ficha;
+ $('jut').innerHTML=`<div class="jgrid">${f.jutsus.map(j=>`<div class="jc ${j.natureza==='fogo'?'fogo':''}">${ARTE_JUTSU.includes(j.id)?`<img class="ja" src="arte/jutsu-${esc(j.id)}.webp" alt="" data-fb="hide">`:''}<h3>${esc(j.nome)}</h3><div class="tg"><span>Rank ${esc(j.rank)}</span>${j.natureza?`<span>${esc(j.natureza[0].toUpperCase()+j.natureza.slice(1))}</span>`:''}</div>${seg(+j.dominio,10)}<span class="meta" style="margin:0">Domínio ${esc(j.dominio)}%</span>${j.selos?.length?`<div class="sl">${j.selos.map(s=>`<b>${esc(s)}</b>`).join('›')}</div>`:''}</div>`).join('')}
+ <div class="jc lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Próxima técnica</span></div></div>`;
+}
+function inventario(){
+ const it=P.ficha.inventario,n=Math.max(16,Math.ceil(it.length/4)*4);
+ $('inv').innerHTML=`<div class="slots">${Array.from({length:n},(_,i)=>it[i]?`<div class="slot on"><span>${esc(it[i])}</span></div>`:'<div class="slot"></div>').join('')}</div>${it.length?'':'<p class="empty">A mochila está vazia. Itens que o Arekkusu ganhar ou comprar no jogo aparecem nos espaços.</p>'}<p class="meta">${esc(P.estado.ryo)} ryō no bolso</p>`;
+}
+function missoes(){
+ const L=P.missoes||[],E={designada:'Em andamento',concluida:'Concluída',falhou:'Falhou',expirada:'Expirou'};
+ $('mis').innerHTML=L.length?`<div class="scrolls">${L.map(m=>`<div class="scroll"><div class="sealr">${esc(m.rank||'?')}</div><h3>${esc(m.titulo)}</h3><p>${esc(m.objetivo||'')}</p><p class="meta">${m.responsavel?'Responsável: '+esc(m.responsavel)+' · ':''}${m.prazo?'Prazo: '+esc(m.prazo)+' · ':''}${m.recompensa_ryo!=null?esc(m.recompensa_ryo)+' ryō':''}</p><span class="st st-${esc(m.estado)}">${esc(E[m.estado]||m.estado)}</span></div>`).join('')}</div>`:'<div class="soon"><h2>Nenhuma missão ainda</h2><p>Isso muda quando o Arekkusu virar genin e o time receber as primeiras missões de rank D.</p></div>';
+}
+function mapa(){
+ const L=P.locais||[],A={};L.forEach(l=>(A[l.area]=A[l.area]||[]).push(l));
+ $('map').innerHTML=L.length?Object.entries(A).map(([a,ls])=>`<div class="frame" style="margin-bottom:14px"><p class="lbl">${esc(a)}</p><div class="places">${ls.map(l=>`<div class="place ${l.atual?'here':''}">${l.imagem?`<img src="${esc(l.imagem)}" alt="">`:''}<b>${esc(l.nome.includes(' — ')?l.nome.split(' — ')[1]:l.nome)}</b>${l.atual?'<span>Você está aqui</span>':''}</div>`).join('')}</div></div>`).join('')+'<p class="meta">Só aparecem os lugares por onde o Arekkusu já passou.</p>':'<div class="soon"><h2>Mapa em branco</h2><p>Os lugares aparecem conforme o Arekkusu for passando por eles.</p></div>';
 }
 function relbar(lbl,v,cor){const x=Math.max(-100,Math.min(100,+v||0));const l=x<0?50+x/2:50,w=Math.abs(x)/2;return`<div class="rel"><span>${lbl}</span><div class="t"><b style="left:${l}%;width:${w}%;background:${x<0?'var(--neg)':cor}"></b></div><output>${x>0?'+':''}${x}</output></div>`}
 function pessoas(){
@@ -1034,7 +1078,7 @@ function show(id){
  TABS.forEach(([k])=>{$('s-'+k).hidden=k!==id;$('t-'+k).setAttribute('aria-selected',k===id)});
 }
 function render(){
- inicio();teste();ficha();pessoas();agenda();caderno();album();
+ inicio();teste();ficha();jutsus();inventario();pessoas();agenda();missoes();caderno();album();mapa();
  $('upd').textContent=`Turno ${P.turno}`;
  const d=new Date(P.gerado_em);
  $('foot').textContent=`Atualizada pelo motor em ${isNaN(d)?P.gerado_em:d.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})}. Só mostra o que o Arekkusu sabe.`;
