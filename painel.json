@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000031",
-  "gerado_em": "2026-12-12T03:37:04Z",
+  "turno": "000032",
+  "gerado_em": "2026-12-12T03:44:00Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,7 +9,7 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:13",
+    "hora": "12:15",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
@@ -115,6 +115,7 @@
     "posturas": [],
     "jutsus": [
       {
+        "id": "henge",
         "nome": "Henge no Jutsu",
         "rank": "E",
         "dominio": 60,
@@ -126,6 +127,7 @@
         ]
       },
       {
+        "id": "bunshin",
         "nome": "Bunshin no Jutsu",
         "rank": "E",
         "dominio": 55,
@@ -137,6 +139,7 @@
         ]
       },
       {
+        "id": "kawarimi",
         "nome": "Kawarimi no Jutsu",
         "rank": "E",
         "dominio": 60,
@@ -150,6 +153,7 @@
         ]
       },
       {
+        "id": "nawanuke",
         "nome": "Nawanuke no Jutsu",
         "rank": "E",
         "dominio": 50,
@@ -157,6 +161,7 @@
         "selos": []
       },
       {
+        "id": "katon_sopro",
         "nome": "Katon — Sopro de Chamas",
         "rank": "D",
         "dominio": 35,
@@ -171,6 +176,7 @@
         ]
       },
       {
+        "id": "lamina_inquebravel",
         "nome": "Lâmina Inquebrável",
         "rank": "D",
         "dominio": 40,
@@ -178,6 +184,7 @@
         "selos": []
       },
       {
+        "id": "kai",
         "nome": "Kai",
         "rank": "E",
         "dominio": 5,

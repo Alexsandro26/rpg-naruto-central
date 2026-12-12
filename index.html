@@ -8,25 +8,25 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Shippori+Mincho+B1:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;
---bg:light-dark(#f4f1ea,#14110f);--card:light-dark(#fff,#1f1a17);--ink:light-dark(#1c1714,#f1ece6);--mut:light-dark(#6b625b,#a99f96);
---line:light-dark(#e3ddd3,#342c27);--clan:#8e1b2b;--clan2:light-dark(#f7e3e5,#3a1a1f);--chakra:#2f9e8f;--neg:light-dark(#9a3b2a,#e07a62)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:dark;--bg:#121216;--card:#1E1E26;--card2:#17171d;--ink:#EAE3D5;--mut:#a39d92;--line:#34343f;--clan:#9E2339;--gold:#C8A66A;--blue:#48BDE8;--green:#5cc98a;--clan2:#3a1a22;--chakra:#48BDE8;--neg:#e07a62}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Shippori Mincho B1",Georgia,serif;line-height:1.08;margin:0}
 button{font:inherit;color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw)}
-header{background:var(--clan);color:#fff}
+header{background:linear-gradient(90deg,#1a0c10,var(--bg));border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
-header b{font-family:"Shippori Mincho B1",serif;font-size:20px}
-header small{opacity:.8;font-size:13px}
-nav{background:var(--clan);position:sticky;top:0;z-index:5;border-top:1px solid #ffffff22}
-nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:6px}
-nav button{flex:none;min-height:44px;padding:0 16px;border:0;border-radius:22px;background:transparent;color:#fff;cursor:pointer;font-weight:500}
-nav button[aria-selected=true]{background:#fff;color:var(--clan)}
-nav button:focus-visible,.chip:focus-visible{outline:3px solid #ffd2d8;outline-offset:2px}
+header b{font-family:"Shippori Mincho B1",serif;font-size:20px;color:var(--gold)}
+header small{color:var(--mut);font-size:13px}
+nav{position:fixed;z-index:20;background:#0d0d11;border-color:#c8a66a55;border-style:solid;border-width:0}
+nav .tabs{display:flex}
+nav button{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;border:0;background:transparent;color:var(--gold);cursor:pointer;font-size:12px;opacity:.75}
+nav button svg{width:26px;height:26px}
+nav button[aria-selected=true]{opacity:1;background:linear-gradient(90deg,var(--clan),#5e1220);color:#fff}
+nav button:focus-visible,.chip:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media(min-width:900px){nav{left:0;top:0;bottom:0;width:92px;border-right-width:1px;padding-top:8px}nav .tabs{flex-direction:column;gap:4px}nav button{flex:none;min-height:78px}body{padding-left:92px}}
+@media(max-width:899px){nav{left:0;right:0;bottom:0;border-top-width:1px;padding-bottom:env(safe-area-inset-bottom,0px)}nav button{min-width:0;padding:0 2px}body{padding-bottom:70px}}
 section[hidden]{display:none}
 .hero{position:relative;color:#fff;overflow:hidden}
 .hero svg.sky{position:absolute;inset:0;width:100%;height:100%}
@@ -52,18 +52,57 @@ ol.op{padding-left:22px;margin:12px 0 0}ol.op li{margin:6px 0}
 .empty{color:var(--mut)}
 .pg{padding-block:28px 48px}
 .pg>h2{font-size:clamp(30px,4vw,42px);margin-bottom:18px}
-.sheet{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:20px}
-.av{display:grid;place-items:center;border-radius:50%;font-family:"Shippori Mincho B1",serif;color:#fff;background:var(--clan);overflow:hidden;flex:none}
-.av img{width:100%;height:100%;object-fit:cover}
-.big{width:160px;height:160px;font-size:56px;margin:0 auto 12px}
-.bars{display:grid;gap:10px}
-.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 2.4em;align-items:center;gap:10px}
-.bar .t{height:12px;border-radius:6px;background:var(--line);overflow:hidden}
-.bar .t b{display:block;height:100%;background:var(--clan);border-radius:6px}
-.bar em{font-style:normal;font-size:13px;color:var(--mut)}
-.bar output{text-align:right;font-weight:700}
-.lv{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
-.lv strong{font-size:44px;font-family:"Shippori Mincho B1",serif;color:var(--clan)}
+.sheet{display:grid;grid-template-columns:minmax(0,330px) minmax(0,1fr);gap:18px}
+.frame{background:var(--card);border:1px solid #c8a66a66;border-radius:6px;padding:18px;position:relative;box-shadow:inset 0 0 0 1px #00000066}
+.frame>.lbl{color:var(--gold);font-weight:700;letter-spacing:.02em}
+.hero2{display:flex;flex-direction:column;overflow:hidden;padding:0;background:radial-gradient(circle at 50% 30%,#3a1018,#120709 70%);align-self:start}
+@media(min-width:900px){.hero2{position:sticky;top:16px}}
+.hero2 .art{position:relative;min-height:540px}
+.hero2 .banner{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:80%;max-width:280px;opacity:.55}
+.hero2 .banner img,.hero2 .sil img{width:100%;display:block}
+.hero2 .sil img{max-height:520px;object-fit:contain;object-position:bottom;filter:drop-shadow(0 10px 24px #000)}
+#s-ficha{background:#0b0b0e url(arte/fundo-ficha.webp) center top/cover fixed}
+.hero2 .pic{position:absolute;inset:0}
+.hero2 .pic img{width:100%;height:100%;object-fit:cover}
+.hero2 .sil{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:84%;max-width:330px}
+.hero2 .info{position:relative;background:#0d0d11;border-top:2px solid var(--clan);padding:16px 18px 18px}
+.hero2 h2{font-size:clamp(28px,3.4vw,36px);color:#fff}
+.badge{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold);color:var(--gold);border-radius:4px;padding:2px 10px;font-size:13px;margin:8px 0}
+.meta{color:var(--mut);font-size:14px;margin:4px 0 0}
+.gauges{display:grid;gap:12px}
+.gauge{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center}
+.gauge .ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:2px solid}
+.gauge .ic svg{width:18px;height:18px}
+.seg{display:flex;gap:3px}.seg i{flex:1;height:14px;border-radius:2px;background:#2b2b35;transform:skewX(-18deg)}
+.gauge output{font-weight:700;font-variant-numeric:tabular-nums}
+.gauge small{grid-column:2/-1;color:var(--mut);font-size:13px;margin-top:-6px}
+.mid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+.radar{width:100%;max-width:340px;display:block;margin:0 auto}
+.lvl{display:flex;align-items:baseline;gap:10px;justify-content:center;margin-top:4px}
+.lvl strong{font-family:"Dela Gothic One",sans-serif;font-size:40px;color:var(--gold)}
+.lvl span{color:var(--mut);font-size:14px}
+.params{display:grid;gap:9px}
+.param{display:grid;grid-template-columns:8.2em minmax(0,1fr) 2.2em;gap:10px;align-items:center}
+.seg i.on{background:linear-gradient(180deg,#e7c98c,#b08a45)}
+.seg i.half{background:linear-gradient(90deg,#b08a45 50%,#2b2b35 50%)}
+.param output{text-align:right;font-weight:700}
+.param em{display:block;font-style:normal;font-size:12px;color:var(--gold)}
+.param em.weak{color:#e07a62}
+.param .mk{grid-column:2/-1;margin-top:-6px;font-size:12px;color:var(--mut)}
+.natures{display:flex;gap:12px;flex-wrap:wrap;align-items:center;background:linear-gradient(90deg,#2a2418,#1E1E26);border:1px solid #c8a66a55;border-radius:6px;padding:12px 16px}
+.nat{display:flex;align-items:center;gap:8px;font-weight:700}
+.nat i{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#ff7a3d 0,#9E2339 70%);box-shadow:0 0 18px #ff5a2e88}
+.nat i svg{width:22px;height:22px}
+.jgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.jc{background:linear-gradient(170deg,#24242d,#18181e);border:1px solid #c8a66a77;border-radius:6px;padding:14px;display:grid;gap:8px;align-content:start}
+.jc.fogo{border-color:#e0573a;background:linear-gradient(170deg,#3a1414,#18181e 70%)}
+.jc .ja{width:calc(100% + 28px);margin:-14px -14px 0;aspect-ratio:3/2;object-fit:cover;border-radius:6px 6px 0 0;display:block}
+.jc h3{font-size:18px;color:#fff}
+.jc .tg{display:flex;gap:6px;flex-wrap:wrap}.jc .tg span{font-size:12px;border:1px solid var(--gold);color:var(--gold);border-radius:3px;padding:1px 6px}
+.jc .sl{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:12px;color:var(--mut)}
+.jc .sl b{font-weight:500;color:var(--ink);background:#ffffff10;border-radius:3px;padding:1px 6px}
+.jc.lock{place-items:center;text-align:center;color:var(--mut);border-style:dashed;min-height:150px}
+.jc.lock svg{width:34px;height:34px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
 .tag{border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:14px}
 table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:500;font-size:14px}
@@ -85,7 +124,7 @@ table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 6px;
 .cal li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
 .cal{list-style:none;padding:0;margin:0}.cal b{color:var(--clan)}
 footer{color:var(--mut);font-size:13px;padding:18px 0 32px}
-@media(max-width:760px){.hero .wrap,.grid2,.sheet{grid-template-columns:minmax(0,1fr)}.clock{justify-self:start;width:170px}.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats .stat:last-child{grid-column:1/-1}}
+@media(max-width:760px){.hero .wrap,.grid2,.sheet,.mid{grid-template-columns:minmax(0,1fr)}.hero2 .art{min-height:340px}.clock{justify-self:start;width:170px}.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats .stat:last-child{grid-column:1/-1}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 .rain line{stroke:#ffffff66;stroke-width:1.4;animation:fall 0.9s linear infinite}
 @keyframes fall{from{transform:translateY(-40px)}to{transform:translateY(40px)}}
@@ -137,7 +176,7 @@ dialog::backdrop{background:#000c}
 </head>
 <body>
 <header><div class="wrap"><b>Central do Arekkusu</b><small id="upd"></small></div></header>
-<nav><div class="wrap" role="tablist" id="tabs"></div></nav>
+<nav aria-label="Menu"><div class="tabs" role="tablist" id="tabs"></div></nav>
 
 <section id="s-inicio">
  <div class="hero">
@@ -161,7 +200,7 @@ dialog::backdrop{background:#000c}
  </div>
 </section>
 
-<section id="s-ficha" hidden><div class="wrap pg"><h2>Ficha</h2><div class="sheet" id="sheet"></div></div></section>
+<section id="s-ficha" hidden><div class="wrap pg"><div class="sheet" id="sheet"></div></div></section>
 <section id="s-pessoas" hidden><div class="wrap pg"><h2>Pessoas</h2><div class="chips" id="fil"></div><div class="people" id="ppl"></div></div></section>
 <section id="s-agenda" hidden><div class="wrap pg"><h2>Agenda</h2><div class="grid2" id="ag"></div></div></section>
 <section id="s-caderno" hidden><div class="wrap pg"><h2>Caderno</h2><div class="grid2" id="cad"></div></div></section>
@@ -172,8 +211,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000031",
-  "gerado_em": "2026-12-12T03:37:04Z",
+  "turno": "000032",
+  "gerado_em": "2026-12-12T03:44:00Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -181,7 +220,7 @@ dialog::backdrop{background:#000c}
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:13",
+    "hora": "12:15",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
@@ -287,6 +326,7 @@ dialog::backdrop{background:#000c}
     "posturas": [],
     "jutsus": [
       {
+        "id": "henge",
         "nome": "Henge no Jutsu",
         "rank": "E",
         "dominio": 60,
@@ -298,6 +338,7 @@ dialog::backdrop{background:#000c}
         ]
       },
       {
+        "id": "bunshin",
         "nome": "Bunshin no Jutsu",
         "rank": "E",
         "dominio": 55,
@@ -309,6 +350,7 @@ dialog::backdrop{background:#000c}
         ]
       },
       {
+        "id": "kawarimi",
         "nome": "Kawarimi no Jutsu",
         "rank": "E",
         "dominio": 60,
@@ -322,6 +364,7 @@ dialog::backdrop{background:#000c}
         ]
       },
       {
+        "id": "nawanuke",
         "nome": "Nawanuke no Jutsu",
         "rank": "E",
         "dominio": 50,
@@ -329,6 +372,7 @@ dialog::backdrop{background:#000c}
         "selos": []
       },
       {
+        "id": "katon_sopro",
         "nome": "Katon — Sopro de Chamas",
         "rank": "D",
         "dominio": 35,
@@ -343,6 +387,7 @@ dialog::backdrop{background:#000c}
         ]
       },
       {
+        "id": "lamina_inquebravel",
         "nome": "Lâmina Inquebrável",
         "rank": "D",
         "dominio": 40,
@@ -350,6 +395,7 @@ dialog::backdrop{background:#000c}
         "selos": []
       },
       {
+        "id": "kai",
         "nome": "Kai",
         "rank": "E",
         "dominio": 5,
@@ -818,6 +864,11 @@ dialog::backdrop{background:#000c}
 {
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
+const ICON={inicio:'<path d="M3 10 12 4l9 6M5 9v11h14V9M2 12h20M10 20v-5h4v5"/>',ficha:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6M9 5l-2-2M15 5l2-2M12 4V2"/>',pessoas:'<circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c.6-3 3-5 6-5s5.4 2 6 5M12 20c.6-3 2-5 4-5 3 0 5.4 2 6 5"/>',agenda:'<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/>',caderno:'<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/>',album:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="m3 17 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/>'};
+const CLAN=`<svg viewBox="0 0 200 260" aria-hidden="true"><path d="M14 0h172v236l-21-14-22 14-21-14-22 14-21-14-22 14-21-14-22 14z" fill="#e9dfc8" opacity=".9"/><g fill="none" stroke="#9E2339" stroke-width="8"><circle cx="100" cy="86" r="36"/><circle cx="69" cy="140" r="36"/><circle cx="131" cy="140" r="36"/></g><path d="M100 26l10 24v116l-10 20-10-20V50z" fill="#9E2339" stroke="#e9dfc8" stroke-width="3"/><rect x="76" y="176" width="48" height="9" fill="#9E2339"/><rect x="95" y="185" width="10" height="28" fill="#9E2339"/><circle cx="100" cy="218" r="7" fill="#9E2339"/></svg>`;
+const SIL=`<svg viewBox="0 0 200 220" aria-hidden="true"><path d="M52 96 30 70l30 6-8-34 30 22 8-34 18 30 22-28 4 34 30-18-12 32 30-2-26 26c4 30-14 56-46 58-34-2-52-30-38-72z" fill="#a3242f"/><path d="M70 100c0-26 14-40 32-40s32 14 32 40c0 24-14 44-32 44S70 124 70 100z" fill="#0d0d11"/><rect x="88" y="140" width="24" height="20" fill="#0d0d11"/><path d="M18 220c4-40 34-62 82-64 48 2 78 24 82 64z" fill="#0d0d11"/><path d="M66 160l34 34 34-34" stroke="#9E2339" stroke-width="7" fill="none"/></svg>`;
+const NAT={Fogo:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 2-7 1 1 2 2 2 4 1-3 2-5 2-8z" fill="#fff"/>',Vento:'<path d="M3 9h12a3 3 0 1 0-3-3M3 14h16a3 3 0 1 1-3 3" stroke="#fff" stroke-width="2" fill="none"/>',Relâmpago:'<path d="M13 2 5 14h6l-1 8 8-12h-6z" fill="#fff"/>',Terra:'<path d="M3 20 9 8l4 6 3-4 5 10z" fill="#fff"/>',Água:'<path d="M12 3s7 8 7 12a7 7 0 0 1-14 0c0-4 7-12 7-12z" fill="#fff"/>'};
+const ARTE_JUTSU=['kai'];
 const TABS=[['inicio','Agora'],['ficha','Ficha'],['pessoas','Pessoas'],['agenda','Agenda'],['caderno','Caderno'],['album','Álbum']];
 const GRUPOS=[['todos','Todos'],['familia','Família'],['cla','Clã'],['turma','Turma'],['academia','Academia'],['vila','Vila']];
 const PER={manha:'Manhã',tarde:'Tarde',noite:'Noite',madrugada:'Madrugada'};
@@ -876,18 +927,38 @@ function inicio(){
  const c=P.carta;
  $('carta').innerHTML=c?`<div class="letter"><p class="lbl">De ${esc(c.de)} · ${esc(c.data)}</p><p>${esc(c.trecho)}</p></div>`:'<p class="empty">Nenhuma carta ainda. Quando alguém escrever para o Arekkusu, o bilhete aparece aqui.</p>';
 }
+function seg(v,n,cls){const on=v/100*n;return`<div class="seg ${cls||''}">`+Array.from({length:n},(_,i)=>`<i class="${i+1<=on?'on':i<on?'half':''}"></i>`).join('')+'</div>'}
+function gauge(ic,cor,lbl,a,m,extra){const n=Math.max(m,1);return`<div class="gauge"><span class="ic" style="border-color:${cor};color:${cor}"><svg viewBox="0 0 24 24" fill="currentColor">${ic}</svg></span><div class="seg">${Array.from({length:n},(_,i)=>`<i style="${i<a?`background:${cor}`:''}"></i>`).join('')}</div><output>${a}/${m}</output><small>${lbl}${extra?' · '+extra:''}</small></div>`}
+function radar(ps){
+ const n=ps.length,c=170,r=118,pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/n;return[c+Math.cos(a)*r*v/100,c+Math.sin(a)*r*v/100]};
+ let s=`<svg class="radar" viewBox="0 0 340 340" role="img" aria-label="Radar dos parâmetros">`;
+ [25,50,75,100].forEach(v=>{s+=`<polygon points="${ps.map((_,i)=>pt(i,v).join(',')).join(' ')}" fill="none" stroke="#c8a66a" stroke-opacity="${v===100?.7:.25}"/>`});
+ ps.forEach((p,i)=>{const[x,y]=pt(i,100),[lx,ly]=pt(i,122);s+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#c8a66a" stroke-opacity=".25"/><text x="${lx}" y="${ly+4}" text-anchor="middle" fill="#EAE3D5" font-size="12">${esc(p.nome.split(' ')[0])}</text>`});
+ s+=`<polygon points="${ps.map((p,i)=>pt(i,Math.max(4,+p.valor)).join(',')).join(' ')}" fill="#9E2339" fill-opacity=".55" stroke="#ff5a6a" stroke-width="2"/>`;
+ ps.forEach((p,i)=>{const[x,y]=pt(i,Math.max(4,+p.valor));s+=`<circle cx="${x}" cy="${y}" r="4" fill="#ff5a6a"/>`});
+ return s+'</svg>';
+}
 function ficha(){
- const f=P.ficha;
- $('sheet').innerHTML=`<div class="box" style="text-align:center">${av({nome:f.nome,retrato:f.retrato,grupo:'familia'},'big')}
- <h2>${esc(f.nome)}</h2><p class="empty">${esc(f.posto)}<br>${esc(f.idade)} anos · aniversário ${esc(f.aniversario)}<br>Clã ${esc(f.cla)} · ${esc(f.vila)}</p>
- <p class="lbl">Linhagem</p><p><b>${esc(f.linhagem.nome)}</b><br>${esc(f.linhagem.estado)}</p>
- <p class="lbl">Naturezas</p><div class="tags" style="justify-content:center">${f.naturezas.map(n=>`<span class="tag">${esc(n)}</span>`).join('')}</div>
- <p class="lbl" style="margin-top:12px">Traços</p><div class="tags" style="justify-content:center">${f.tracos.map(n=>`<span class="tag">${esc(n)}</span>`).join('')}</div>
- <p class="lbl" style="margin-top:12px">Posturas de espada</p><p>${f.posturas.length?f.posturas.map(esc).join(', '):'<span class="empty">Nenhuma ainda</span>'}</p></div>
- <div style="display:grid;gap:16px"><div class="box"><div class="lv"><strong>${esc(f.nivel_geral)}</strong><span>nível geral (média dos 8 parâmetros, de 0 a 100)</span></div>
- <div class="bars">${f.parametros.map(p=>`<div class="bar"><span>${esc(p.nome)}${p.destaque?`<br><em>${p.destaque==='forte'?'ponto forte':'ponto fraco'}</em>`:''}</span><div class="t"><b style="width:${Math.max(0,Math.min(100,+p.valor))}%"></b></div><output>${esc(p.valor)}</output></div>`).join('')}</div></div>
- <div class="box"><h2>Jutsus</h2><div style="overflow-x:auto"><table><thead><tr><th>Jutsu</th><th>Rank</th><th>Domínio</th></tr></thead><tbody>${f.jutsus.map(j=>`<tr><td>${esc(j.nome)}</td><td>${esc(j.rank)}</td><td>${esc(j.dominio)}%</td></tr>`).join('')}</tbody></table></div></div>
- <div class="box"><h2>Inventário</h2>${f.inventario.length?`<div class="tags">${f.inventario.map(i=>`<span class="tag">${esc(i)}</span>`).join('')}</div>`:'<p class="empty">Nada anotado na mochila ainda.</p>'}</div></div>`;
+ const f=P.ficha,e=P.estado,cond=Math.max(0,5-e.ferimentos.length);
+ const pic=`<div class="art"><div class="banner"><img src="arte/brasao-akatsurugi.webp" alt="" data-fb="clan"></div><div class="sil"><img src="${esc(f.retrato||'arte/arekkusu-corpo.webp')}" alt="${esc(f.nome)}" data-fb="sil"></div></div>`;
+ $('sheet').innerHTML=`<div class="frame hero2">${pic}<div class="info"><h2>${esc(f.nome)}</h2>
+  <span class="badge">${esc(f.posto)}</span>
+  <p class="meta">${esc(f.idade)} anos · aniversário ${esc(f.aniversario)} · clã ${esc(f.cla)} · ${esc(f.vila)}</p>
+  <p class="meta"><b style="color:var(--gold)">${esc(f.linhagem.nome)}</b> · ${esc(f.linhagem.estado)}</p>
+  <p class="meta">${f.tracos.map(esc).join(' · ')}${f.posturas.length?' · Posturas: '+f.posturas.map(esc).join(', '):' · Nenhuma postura de espada ainda'}</p></div></div>
+ <div style="display:grid;gap:18px;align-content:start">
+  <div class="frame"><div class="gauges">
+   ${gauge('<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 2-7 1 1 2 2 2 4 1-3 2-5 2-8z"/>','#48BDE8','Chakra',e.chakra.atual,e.chakra.max)}
+   ${gauge('<path d="M12 4v8M8 8c-4 1-5 6-4 10 2 1 5 0 6-3V9M16 8c4 1 5 6 4 10-2 1-5 0-6-3V9"/>','#5cc98a','Fôlego',e.folego.atual,e.folego.max)}
+   ${gauge('<path d="M12 20s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/>','#e0485a','Condição',cond,5,e.ferimentos.length?'Ferimentos: '+e.ferimentos.map(esc).join(', '):'Sem ferimentos')}
+  </div></div>
+  <div class="mid"><div class="frame">${radar(f.parametros)}<div class="lvl"><strong>${esc(f.nivel_geral)}</strong><span>nível geral</span></div></div>
+   <div class="frame"><div class="params">${f.parametros.map(p=>`<div class="param"><span>${esc(p.nome)}${p.destaque?`<em class="${p.destaque==='fraco'?'weak':''}">${p.destaque==='forte'?'ponto forte':'ponto fraco'}</em>`:''}</span>${seg(+p.valor,10)}<output>${esc(p.valor)}</output>${p.marcas?`<span class="mk">${esc(p.marcas)} marca${p.marcas>1?'s':''} de treino</span>`:''}</div>`).join('')}</div></div></div>
+  <div class="natures"><span class="lbl" style="margin:0;color:var(--gold)">Naturezas</span>${f.naturezas.map(n=>`<span class="nat"><i>${NAT[n]?`<svg viewBox="0 0 24 24">${NAT[n]}</svg>`:''}</i>${esc(n)}</span>`).join('')}</div>
+  <div class="frame"><p class="lbl">Jutsus aprendidos</p><div class="jgrid">${f.jutsus.map(j=>`<div class="jc ${j.natureza==='fogo'?'fogo':''}">${ARTE_JUTSU.includes(j.id)?`<img class="ja" src="arte/jutsu-${esc(j.id)}.webp" alt="" data-fb="hide">`:''}<h3>${esc(j.nome)}</h3><div class="tg"><span>Rank ${esc(j.rank)}</span>${j.natureza?`<span>${esc(j.natureza[0].toUpperCase()+j.natureza.slice(1))}</span>`:''}</div>${seg(+j.dominio,10)}<span class="meta" style="margin:0">Domínio ${esc(j.dominio)}%</span>${j.selos?.length?`<div class="sl">${j.selos.map(s=>`<b>${esc(s)}</b>`).join('›')}</div>`:''}</div>`).join('')}
+   <div class="jc lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="11" width="14" height="10" rx="1"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><span>Próxima técnica</span></div></div></div>
+  <div class="frame"><p class="lbl">Inventário</p>${f.inventario.length?`<div class="tags">${f.inventario.map(i=>`<span class="tag">${esc(i)}</span>`).join('')}</div>`:'<p class="empty" style="margin:0">Nada anotado na mochila ainda.</p>'}</div>
+ </div>`;
 }
 function relbar(lbl,v,cor){const x=Math.max(-100,Math.min(100,+v||0));const l=x<0?50+x/2:50,w=Math.abs(x)/2;return`<div class="rel"><span>${lbl}</span><div class="t"><b style="left:${l}%;width:${w}%;background:${x<0?'var(--neg)':cor}"></b></div><output>${x>0?'+':''}${x}</output></div>`}
 function pessoas(){
@@ -956,6 +1027,7 @@ function manga(){
  fila=[];abrir(`<div class="page">${pn}</div>`);
 }
 $('dlgn').addEventListener('click',proximo);
+document.addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG'||!i.dataset.fb)return;const k=i.dataset.fb;if(k==='hide')i.remove();else i.outerHTML=k==='clan'?CLAN:SIL},true);
 document.addEventListener('click',e=>{if(e.target.id==='mg')manga()});
 function show(id){
  if(!TABS.some(t=>t[0]===id))id='inicio';
@@ -969,7 +1041,7 @@ function render(){
  show(location.hash.slice(1));
  momentos();
 }
-$('tabs').innerHTML=TABS.map(([k,n])=>`<button role="tab" id="t-${k}" data-t="${k}">${n}</button>`).join('');
+$('tabs').innerHTML=TABS.map(([k,n])=>`<button role="tab" id="t-${k}" data-t="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ICON[k]}</svg>${n}</button>`).join('');
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.t);show(b.dataset.t);scrollTo({top:0})}});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 $('fil').addEventListener('click',e=>{const b=e.target.closest('button');if(b){filtro=b.dataset.f;try{localStorage.setItem('central-filtro',filtro)}catch(x){}pessoas()}});
