@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000094",
-  "gerado_em": "2026-12-12T07:42:46Z",
+  "turno": "000095",
+  "gerado_em": "2026-12-12T18:58:25Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -9,7 +9,7 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "06:04",
+    "hora": "06:09",
     "periodo": "manha",
     "clima": "pétalas no vento",
     "local": {
@@ -359,11 +359,11 @@
       "nome": "Kenshin Akatsurugi",
       "grupo": "familia",
       "sobre": "Pai e líder do clã.",
-      "vinculo": 75,
-      "sentimento": 75,
+      "vinculo": 76,
+      "sentimento": 78,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "2, 06:04 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:09 · Casa Akatsurugi",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -415,6 +415,14 @@
           "hora": "18:09",
           "local": "Casa Akatsurugi",
           "fala": "Gostei da rotina, pai. Podemos acrescentar meia hora de Genjutsu por semana também?",
+          "gesto": null
+        },
+        {
+          "turno": "000095",
+          "dia": 2,
+          "hora": "06:09",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu conversou sobre Kenjutsu, escolheu desenvolver técnica e precisão e aceitou mostrar ao pai o que aprender com Daichi, selando o combinado com um toque de punhos.",
           "gesto": null
         }
       ]
