@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000082",
-  "gerado_em": "2026-12-12T06:40:41Z",
+  "turno": "000083",
+  "gerado_em": "2026-12-12T06:42:31Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,7 +9,7 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "17:53",
+    "hora": "17:55",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
@@ -508,7 +508,7 @@
       "sentimento": 25,
       "retrato": null,
       "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
-      "ultimo_encontro": "1, 17:53 · Território Akatsurugi — Memorial e arquivo",
+      "ultimo_encontro": "1, 17:55 · Território Akatsurugi — Memorial e arquivo",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -529,7 +529,16 @@
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
-      "conversas": []
+      "conversas": [
+        {
+          "turno": "000083",
+          "dia": 1,
+          "hora": "17:55",
+          "local": "Território Akatsurugi — Memorial e arquivo",
+          "fala": "Por que algumas páginas foram arrancadas deste pergaminho? O senhor pode nos contar sobre a fuga dos Akatsurugi de Kirigakure?",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "daichi",
