@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000093",
-  "gerado_em": "2026-12-12T07:41:39Z",
+  "turno": "000094",
+  "gerado_em": "2026-12-12T07:42:46Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -9,16 +9,16 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "06:03",
+    "hora": "06:04",
     "periodo": "manha",
     "clima": "pétalas no vento",
     "local": {
-      "id": "jardim",
-      "nome": "Casa Akatsurugi — Jardim",
-      "imagem": null,
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "imagem": "locais/casa.webp",
       "variantes": {}
     },
-    "cena": "Uma pedra lisa sob a árvore, folhas espalhadas pelo chão e, depois da cerca baixa, o pátio do clã."
+    "cena": "A casa cheira a chá e a ferro da forja ao lado. Ren arruma a mochila da Academia; Sayuri procura as chaves do hospital."
   },
   "estado": {
     "chakra": {
@@ -39,11 +39,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "jardim",
-      "nome": "Casa Akatsurugi — Jardim",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
       "area": "Casa Akatsurugi",
       "atual": true,
-      "imagem": null
+      "imagem": "locais/casa.webp"
     }
   ],
   "ficha": {
@@ -217,7 +217,7 @@
       "sentimento": 87,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "2, 06:03 · Casa Akatsurugi — Jardim",
+      "ultimo_encontro": "2, 06:04 · Casa Akatsurugi",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -299,7 +299,7 @@
       "sentimento": 87,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:04 · Casa Akatsurugi",
       "historico": [],
       "falas": [
         {
@@ -363,7 +363,7 @@
       "sentimento": 75,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:04 · Casa Akatsurugi",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -428,7 +428,7 @@
       "sentimento": 50,
       "retrato": null,
       "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
-      "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:04 · Casa Akatsurugi",
       "historico": [],
       "falas": [
         {
