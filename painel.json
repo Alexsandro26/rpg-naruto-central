@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000104",
-  "gerado_em": "2026-12-12T21:20:12Z",
+  "turno": "000105",
+  "gerado_em": "2026-12-12T21:20:34Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -10,7 +10,7 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "09:25",
+    "hora": "10:00",
     "periodo": "manha",
     "clima": "pétalas no vento",
     "local": {
@@ -815,8 +815,8 @@
       "nome": "Kaori Senju",
       "grupo": "turma",
       "sobre": "Colega de um ramo menor Senju.",
-      "vinculo": 35,
-      "sentimento": 35,
+      "vinculo": 36,
+      "sentimento": 37,
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
@@ -1340,7 +1340,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "2, 09:25 · Academia — Sala",
+      "ultimo_encontro": "2, 10:00 · Academia — Sala",
       "historico": [],
       "falas": [],
       "notas": [],
