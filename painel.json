@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000028",
-  "gerado_em": "2026-12-12T03:25:13Z",
+  "turno": "000029",
+  "gerado_em": "2026-12-12T03:28:00Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,15 +9,15 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:43",
+    "hora": "10:53",
     "periodo": "manha",
     "clima": "chuva leve",
     "local": {
-      "id": "patio",
-      "nome": "Academia — Pátio",
-      "imagem": "locais/patio.webp"
+      "id": "sala",
+      "nome": "Academia — Sala",
+      "imagem": "locais/sala.webp"
     },
-    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
+    "cena": "Tetsuya escreve no quadro. Kaori já está sentada na frente; Daigo guardou um lugar ao lado dele; Kazuki olha para você e desvia o rosto."
   },
   "estado": {
     "chakra": {
@@ -33,24 +33,7 @@
   },
   "foco": null,
   "carta": null,
-  "teste": {
-    "turno": "000028",
-    "acao": "Usar kai",
-    "parametro": "Genjutsu",
-    "dados": [
-      6,
-      2
-    ],
-    "bonus": {
-      "parametro": 1,
-      "preparo": 4,
-      "trunfo": 0
-    },
-    "total": 13,
-    "alvo": 10,
-    "contra": "Dificuldade",
-    "sucesso": true
-  },
+  "teste": null,
   "momentos": [],
   "ficha": {
     "nome": "Arekkusu Akatsurugi",
