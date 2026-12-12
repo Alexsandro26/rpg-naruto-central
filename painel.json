@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000107",
-  "gerado_em": "2026-12-12T21:22:18Z",
+  "turno": "000108",
+  "gerado_em": "2026-12-12T21:23:26Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -10,8 +10,8 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:30",
-    "periodo": "manha",
+    "hora": "12:00",
+    "periodo": "tarde",
     "clima": "pétalas no vento",
     "local": {
       "id": "sala",
@@ -815,8 +815,8 @@
       "nome": "Kaori Senju",
       "grupo": "turma",
       "sobre": "Colega de um ramo menor Senju.",
-      "vinculo": 36,
-      "sentimento": 37,
+      "vinculo": 38,
+      "sentimento": 41,
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
