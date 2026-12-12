@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000108",
-  "gerado_em": "2026-12-12T21:23:26Z",
+  "turno": "000109",
+  "gerado_em": "2026-12-12T21:48:51Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -10,16 +10,16 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:00",
+    "hora": "12:10",
     "periodo": "tarde",
     "clima": "pétalas no vento",
     "local": {
-      "id": "sala",
-      "nome": "Academia — Sala",
-      "imagem": "locais/sala.webp",
+      "id": "patio",
+      "nome": "Academia — Pátio",
+      "imagem": "locais/patio.webp",
       "variantes": {}
     },
-    "cena": "Tetsuya escreve no quadro. Kaori já está sentada na frente; Daigo guardou um lugar ao lado dele; Kazuki olha para você e desvia o rosto."
+    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
   },
   "estado": {
     "chakra": {
@@ -40,11 +40,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "sala",
-      "nome": "Academia — Sala",
+      "id": "patio",
+      "nome": "Academia — Pátio",
       "area": "Academia",
       "atual": true,
-      "imagem": "locais/sala.webp"
+      "imagem": "locais/patio.webp"
     }
   ],
   "ficha": {
@@ -218,7 +218,7 @@
       "sentimento": 90,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "2, 12:10 · Academia — Pátio",
       "historico": [],
       "falas": [],
       "notas": [
@@ -746,7 +746,7 @@
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "2, 12:10 · Academia — Pátio",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -778,7 +778,7 @@
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "2, 12:10 · Academia — Pátio",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -820,7 +820,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "2, 12:10 · Academia — Pátio",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -1042,7 +1042,7 @@
       "sentimento": -40,
       "retrato": null,
       "descricao": "Colega cujo pai morreu lutando contra ninjas da Névoa. Odeia os gêmeos por serem de Kiri; o hostil mais complexo da turma.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "2, 12:10 · Academia — Pátio",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -1180,7 +1180,7 @@
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
-      "ultimo_encontro": "2, 08:55 · Academia — Pátio",
+      "ultimo_encontro": "2, 12:10 · Academia — Pátio",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -1340,7 +1340,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "2, 12:10 · Academia — Pátio",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -1381,7 +1381,7 @@
       "sentimento": 15,
       "retrato": "retratos/iruka.webp",
       "descricao": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi. Ainda aprendendo a ensinar.",
-      "ultimo_encontro": "2, 09:25 · Academia — Sala",
+      "ultimo_encontro": "2, 12:10 · Academia — Pátio",
       "historico": [],
       "falas": [],
       "notas": [],
