@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000010",
-  "gerado_em": "2026-12-12T02:47:52Z",
+  "turno": "000011",
+  "gerado_em": "2026-12-12T02:48:32Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,7 +9,7 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "09:40",
+    "hora": "09:42",
     "periodo": "manha",
     "clima": "chuva leve",
     "local": {
