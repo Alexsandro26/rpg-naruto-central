@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000091",
-  "gerado_em": "2026-12-12T07:10:42Z",
+  "turno": "000092",
+  "gerado_em": "2026-12-12T07:39:59Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -9,7 +9,7 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "06:00",
+    "hora": "06:02",
     "periodo": "manha",
     "clima": "pétalas no vento",
     "local": {
@@ -35,37 +35,7 @@
   "foco": null,
   "carta": null,
   "teste": null,
-  "momentos": [
-    {
-      "tipo": "fim_do_dia",
-      "turno": "000091",
-      "dia": 1,
-      "titulo": "Fim do dia 1",
-      "mudancas": [
-        {
-          "quem": "Tatsuya Ōkubo",
-          "texto": "-37 vínculo"
-        },
-        {
-          "quem": "Velocidade",
-          "texto": "+2 marcas"
-        },
-        {
-          "quem": "Stamina",
-          "texto": "+1 marca"
-        },
-        {
-          "quem": "Taijutsu",
-          "texto": "+2 marcas"
-        },
-        {
-          "quem": "Inteligência",
-          "texto": "+1 marca"
-        }
-      ],
-      "frase": null
-    }
-  ],
+  "momentos": [],
   "missoes": [],
   "locais": [
     {
@@ -243,11 +213,11 @@
       "nome": "Ren Akatsurugi",
       "grupo": "familia",
       "sobre": "Irmão gêmeo.",
-      "vinculo": 85,
-      "sentimento": 85,
+      "vinculo": 86,
+      "sentimento": 87,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
+      "ultimo_encontro": "2, 06:02 · Casa Akatsurugi",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -309,6 +279,14 @@
           "local": "Casa Akatsurugi",
           "fala": "Fechado, maninho. Amanhã começamos com Ninjutsu e controle de chakra. Vou combinar o Kenjutsu com Daichi também.",
           "gesto": null
+        },
+        {
+          "turno": "000092",
+          "dia": 2,
+          "hora": "06:02",
+          "local": "Casa Akatsurugi",
+          "fala": "No café, Arekkusu contou sobre Dai, Aki e Kaori, brincou com Ren, sugeriu almoço com amigos no fim de semana e convidou o irmão para aquecer no jardim.",
+          "gesto": null
         }
       ]
     },
@@ -317,8 +295,8 @@
       "nome": "Sayuri Akatsurugi",
       "grupo": "familia",
       "sobre": "Mãe, nascida Yuki.",
-      "vinculo": 85,
-      "sentimento": 85,
+      "vinculo": 86,
+      "sentimento": 87,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
       "ultimo_encontro": "2, 06:00 · Casa Akatsurugi",
@@ -1372,7 +1350,7 @@
       "sobre": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi.",
       "vinculo": 15,
       "sentimento": 15,
-      "retrato": null,
+      "retrato": "retratos/iruka.webp",
       "descricao": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi. Ainda aprendendo a ensinar.",
       "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
@@ -1436,7 +1414,7 @@
       "sobre": "Terceiro Hokage.",
       "vinculo": 60,
       "sentimento": 60,
-      "retrato": null,
+      "retrato": "retratos/hiruzen.webp",
       "descricao": "Terceiro Hokage. Autorizou o acolhimento dos Akatsurugi; quase família para os gêmeos.",
       "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
@@ -1468,7 +1446,7 @@
       "sobre": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
       "vinculo": 45,
       "sentimento": 45,
-      "retrato": null,
+      "retrato": "retratos/sasuke.webp",
       "descricao": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
       "ultimo_encontro": null,
       "historico": [],
@@ -1500,7 +1478,7 @@
       "sobre": "Menino de 7 anos que a vila evita sem explicar por quê.",
       "vinculo": 30,
       "sentimento": 30,
-      "retrato": null,
+      "retrato": "retratos/naruto.webp",
       "descricao": "Menino de 7 anos que a vila evita sem explicar por quê. Barulhento, solitário e teimoso.",
       "ultimo_encontro": "1, 16:23 · Konoha — Rua comercial",
       "historico": [],
@@ -1557,7 +1535,7 @@
       "sobre": "Prodígio Uchiha, capitão ANBU aos 12–13 anos.",
       "vinculo": 20,
       "sentimento": 20,
-      "retrato": null,
+      "retrato": "retratos/itachi.webp",
       "descricao": "Prodígio Uchiha, capitão ANBU aos 12–13 anos. Gentil com Sasuke, distante de todos.",
       "ultimo_encontro": null,
       "historico": [],
@@ -1589,7 +1567,7 @@
       "sobre": "Mãe de Itachi e Sasuke, calorosa e cansada.",
       "vinculo": 20,
       "sentimento": 20,
-      "retrato": null,
+      "retrato": "retratos/mikoto.webp",
       "descricao": "Mãe de Itachi e Sasuke, calorosa e cansada.",
       "ultimo_encontro": null,
       "historico": [],
@@ -1621,7 +1599,7 @@
       "sobre": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade.",
       "vinculo": 10,
       "sentimento": 10,
-      "retrato": null,
+      "retrato": "retratos/shisui.webp",
       "descricao": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade. Sorriso fácil.",
       "ultimo_encontro": null,
       "historico": [],
@@ -1653,7 +1631,7 @@
       "sobre": "Filho do Hokage, Jōnin que vive em atrito com o pai.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null,
+      "retrato": "retratos/asuma.webp",
       "descricao": "Filho do Hokage, Jōnin que vive em atrito com o pai.",
       "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
@@ -1685,7 +1663,7 @@
       "sobre": "Ancião do conselho, enfaixado e de bengala.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null,
+      "retrato": "retratos/danzo.webp",
       "descricao": "Ancião do conselho, enfaixado e de bengala. Observa os clãs que considera perigosos.",
       "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
@@ -1717,7 +1695,7 @@
       "sobre": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
       "vinculo": 0,
       "sentimento": 0,
-      "retrato": null,
+      "retrato": "retratos/teuchi.webp",
       "descricao": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
       "ultimo_encontro": "1, 16:23 · Konoha — Rua comercial",
       "historico": [],
