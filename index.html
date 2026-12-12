@@ -187,6 +187,28 @@ dialog::backdrop{background:#000c}
 .place.here{border-color:var(--clan);box-shadow:0 0 0 1px var(--clan)}
 .place span{font-size:12px;color:#ff8a9a}
 @media(max-width:899px){nav .tabs{overflow-x:auto}nav button{flex:none;min-width:68px}}
+.stage{position:relative;overflow:hidden;color:#fff;min-height:min(70vh,560px);display:flex;align-items:flex-end;background:#0b0b0e}
+.stage svg.sky{position:absolute;inset:0;width:100%;height:100%}
+.stage .bg{position:absolute;inset:0;background:center/cover no-repeat}
+.stage.has-img svg.sky{display:none}
+.tint{position:absolute;inset:0;background:linear-gradient(0deg,#0b0b0ee6 0,#0b0b0e66 35%,transparent 60%)}
+.tint.t-tarde{background:linear-gradient(0deg,#0b0b0ee6 0,#0b0b0e66 35%,transparent 60%),linear-gradient(#ff8a3d33,#9E233933)}
+.tint.t-aurora{background:linear-gradient(0deg,#0b0b0ee6 0,#0b0b0e66 35%,transparent 60%),linear-gradient(#f2b38a33,#3d4f7a44)}
+.tint.t-noite{background:linear-gradient(0deg,#0b0b0ef2 0,#0b0b0e88 40%,transparent 70%),linear-gradient(#0a1030b3,#0a1030b3)}
+.tint.t-chuva{box-shadow:inset 0 0 0 100vmax #3a4a6044}
+.rainfx{position:absolute;inset:-20% 0 0;background:repeating-linear-gradient(105deg,transparent 0 22px,#ffffff2e 22px 23px);animation:rain .6s linear infinite;pointer-events:none}
+@keyframes rain{to{transform:translate(-12px,60px)}}
+.stage-in{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:end;padding-block:28px}
+.stage h1{font-size:clamp(34px,5vw,56px);text-shadow:0 2px 14px #000}
+.stage .when{font-size:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;text-shadow:0 1px 4px #000}
+.chip2{background:#0009;border:1px solid #c8a66a88;color:var(--gold);border-radius:3px;padding:1px 8px;font-size:13px;text-shadow:none}
+.stage .cena{max-width:62ch;margin-top:12px;background:#0b0b0ecc;border-left:3px solid var(--clan);padding:12px 14px;border-radius:2px}
+.hud{background:#0b0b0ecc;border:1px solid #c8a66a66;border-radius:6px;padding:14px;display:grid;gap:10px;backdrop-filter:blur(3px)}
+.hud .clock{width:100%;max-width:240px;justify-self:center}
+.letter{background:linear-gradient(180deg,#efe6d0,#ddd0b0);color:#2a1a14;border-radius:2px;padding:14px 16px;font-family:"Shippori Mincho B1",serif;box-shadow:0 6px 18px #0008}
+#foco h2{font-size:clamp(24px,3vw,32px);color:#fff}
+@media(max-width:760px){.stage-in{grid-template-columns:minmax(0,1fr);padding-top:min(48vw,260px)}.stage{min-height:0}}
+@media(prefers-reduced-motion:reduce){.rainfx{animation:none}}
 </style>
 </head>
 <body>
@@ -194,23 +216,26 @@ dialog::backdrop{background:#000c}
 <nav aria-label="Menu"><div class="tabs" role="tablist" id="tabs"></div></nav>
 
 <section id="s-inicio">
- <div class="hero">
+ <div class="stage" id="stage">
   <svg class="sky" id="sky" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1200 460" aria-hidden="true"></svg>
-  <div class="wrap">
-   <div>
+  <div class="bg" id="bg"></div><div class="tint" id="tint"></div><div class="rainfx" id="rainfx" hidden></div>
+  <div class="wrap stage-in">
+   <div class="scene-txt">
     <div class="when" id="when"></div>
     <h1 id="local"></h1>
     <div class="cena" id="cena"></div>
    </div>
-   <svg class="clock" id="clock" viewBox="0 0 240 140" role="img" aria-label="Relógio do dia"></svg>
+   <div class="hud">
+    <svg class="clock" id="clock" viewBox="0 0 240 140" role="img" aria-label="Relógio do dia"></svg>
+    <div class="gauges" id="stats"></div>
+   </div>
   </div>
  </div>
  <div class="wrap">
-  <div class="stats" id="stats"></div>
   <div id="teste"></div>
-  <div class="grid2">
-   <div class="box" id="foco"></div>
-   <div class="box"><p class="lbl">Carta ou bilhete mais recente</p><div id="carta"></div></div>
+  <div class="grid2" style="padding-top:18px">
+   <div class="frame" id="foco"></div>
+   <div style="display:grid;gap:16px;align-content:start"><div class="frame"><p class="lbl">Carta mais recente</p><div id="carta"></div></div><div class="frame"><p class="lbl">Hoje e nos próximos dias</p><div id="hoje"></div></div></div>
   </div>
  </div>
 </section>
@@ -230,8 +255,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000034",
-  "gerado_em": "2026-12-12T03:48:17Z",
+  "turno": "000035",
+  "gerado_em": "2026-12-12T04:02:48Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -239,13 +264,14 @@ dialog::backdrop{background:#000c}
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "14:25",
+    "hora": "12:42",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
       "id": "vila",
       "nome": "Konoha — Rua comercial",
-      "imagem": "locais/vila.webp"
+      "imagem": "locais/vila.webp",
+      "variantes": {}
     },
     "cena": "Barracas abrindo, cheiro de caldo do Ichiraku, crianças correndo. Uma senhora puxa o neto para longe quando um menino loiro passa sozinho."
   },
@@ -943,7 +969,7 @@ function clock(a){
  const pt=t=>{const an=Math.PI*(1-t/24);return[cx+r*Math.cos(an),cy-r*Math.sin(an)]};
  const seg=(a1,b1,c)=>{const[x1,y1]=pt(a1),[x2,y2]=pt(b1);return`<path d="M${x1} ${y1} A${r} ${r} 0 0 1 ${x2} ${y2}" stroke="${c}" stroke-width="12" fill="none"/>`};
  const[mx,my]=pt(h);
- $('clock').innerHTML=`<rect x="0" y="0" width="240" height="140" rx="14" fill="#0007"/>`+seg(0,6,'#2a2f55')+seg(6,12,'#f2c46b')+seg(12,18,'#e0875a')+seg(18,24,'#2a2f55')+
+ $('clock').innerHTML=`<rect x="0" y="0" width="240" height="140" rx="14" fill="none"/>`+seg(0,6,'#2a2f55')+seg(6,12,'#f2c46b')+seg(12,18,'#e0875a')+seg(18,24,'#2a2f55')+
  `<circle cx="${mx}" cy="${my}" r="10" fill="#fff" stroke="#8e1b2b" stroke-width="4"/>
  <text x="120" y="104" text-anchor="middle" fill="#fff" font-size="34" font-family="Shippori Mincho B1,serif">${esc(a.hora)}</text>
  <text x="120" y="128" text-anchor="middle" fill="#fff" font-size="14">${esc(PER[a.periodo]||a.periodo||'')}</text>
@@ -952,18 +978,28 @@ function clock(a){
 const pips=(o,c)=>`<div class="pips ${c||''}">`+Array.from({length:o.max},(_,i)=>`<i class="${i<o.atual?'':'off'}"></i>`).join('')+'</div>';
 
 function inicio(){
- const a=P.agora,e=P.estado;
- $('when').textContent=`Dia ${a.dia} · ${a.data_texto}, Ano ${a.ano} · ${a.clima}`;
+ const a=P.agora,e=P.estado,h=hm(a.hora),night=h<5||h>=19,dusk=h>=17&&h<19,rain=/chuva/.test(a.clima||'');
+ $('when').innerHTML=`<span class="chip2">Dia ${esc(a.dia)}</span> ${esc(a.data_texto)}, Ano ${esc(a.ano)} <span class="chip2">${esc(a.clima)}</span>`;
  $('local').textContent=a.local.nome;
  $('cena').textContent=a.cena||'';
+ const v=a.local.variantes||{},img=(night&&v.noite)||(rain&&v.chuva)||a.local.imagem;
+ $('bg').style.backgroundImage=img?`url("${img.replace(/["\\]/g,'')}")`:'';
+ $('stage').classList.toggle('has-img',!!img);
+ const custom=img&&img!==a.local.imagem;
+ $('tint').className='tint'+(custom?'':night?' t-noite':dusk?' t-tarde':h<7?' t-aurora':'')+(rain&&!(custom&&v.chuva===img)?' t-chuva':'');
+ $('rainfx').hidden=!rain;
  sky(a);clock(a);
- $('stats').innerHTML=`<div class="stat"><span>Chakra</span><strong>${e.chakra.atual} / ${e.chakra.max}</strong>${pips(e.chakra)}</div>
- <div class="stat"><span>Fôlego</span><strong>${e.folego.atual} / ${e.folego.max}</strong>${pips(e.folego,'f')}</div>
- <div class="stat"><span>Ferimentos</span><strong style="font-size:22px">${e.ferimentos.length?e.ferimentos.map(esc).join(', '):'Nenhum'}</strong><span>${esc(e.ryo)} ryō no bolso</span></div>`;
+ const cond=Math.max(0,5-e.ferimentos.length);
+ $('stats').innerHTML=gauge('<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 2-7 1 1 2 2 2 4 1-3 2-5 2-8z"/>','#48BDE8','Chakra',e.chakra.atual,e.chakra.max)
+  +gauge('<path d="M12 4v8M8 8c-4 1-5 6-4 10 2 1 5 0 6-3V9M16 8c4 1 5 6 4 10-2 1-5 0-6-3V9"/>','#5cc98a','Fôlego',e.folego.atual,e.folego.max)
+  +gauge('<path d="M12 20s-8-5-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 6-8 11-8 11z"/>','#e0485a','Condição',cond,5,e.ferimentos.length?e.ferimentos.map(esc).join(', '):'')
+  +`<p class="meta" style="margin:0">${esc(e.ryo)} ryō no bolso</p>`;
  const f=P.foco;
- $('foco').innerHTML=f?`<p class="lbl">${f.tipo==='missao'?'Missão ativa':f.tipo==='compromisso'?'Próximo compromisso':'Acontecendo agora'}</p><h2>${esc(f.titulo)}</h2><p>${esc(f.texto)}</p>${f.opcoes?.length?`<p class="lbl">O que dá para fazer</p><ol class="op">${f.opcoes.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>`:''}<div class="row" style="margin-top:14px"><button class="btn ghost" id="mg">Ver como mangá</button></div>`:'<p class="lbl">Agora</p><h2>Dia livre</h2><p class="empty">Nenhuma missão nem compromisso marcado.</p>';
+ $('foco').innerHTML=f?`<p class="lbl">${f.tipo==='missao'?'Missão ativa':f.tipo==='compromisso'?'Próximo compromisso':'Acontecendo agora'}</p><h2>${esc(f.titulo)}</h2><p>${esc(f.texto)}</p>${f.opcoes?.length?`<p class="lbl">O que dá para fazer</p><ol class="op">${f.opcoes.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>`:''}<div class="row" style="margin-top:14px"><button class="btn ghost" id="mg">Ver como mangá</button></div>`:`<p class="lbl">Agora</p><h2>Tempo livre</h2><p class="meta">Nenhuma cena obrigatória, missão ou compromisso marcado. É a hora de escolher o que fazer.</p><div class="row" style="margin-top:14px"><button class="btn ghost" id="mg">Ver a cena como mangá</button></div>`;
  const c=P.carta;
- $('carta').innerHTML=c?`<div class="letter"><p class="lbl">De ${esc(c.de)} · ${esc(c.data)}</p><p>${esc(c.trecho)}</p></div>`:'<p class="empty">Nenhuma carta ainda. Quando alguém escrever para o Arekkusu, o bilhete aparece aqui.</p>';
+ $('carta').innerHTML=c?`<div class="letter"><p class="lbl" style="color:#6b3a22">De ${esc(c.de)} · ${esc(c.data)}</p><p style="margin:0">${esc(c.trecho)}</p></div>`:'<p class="meta" style="margin:0">Nenhuma carta ainda. Quando alguém escrever para o Arekkusu, o bilhete aparece aqui.</p>';
+ const g=P.agenda;
+ $('hoje').innerHTML=[...g.hoje.map(x=>`<li><b>Hoje</b><span>${esc(x)}</span></li>`),...g.proximos_7_dias.map(x=>`<li><b>${esc(x.data||'')}</b><span>${esc(x.titulo||x)}</span></li>`)].join('').replace(/^(.+)$/,'<ul class="cal">$1</ul>')||'<p class="meta" style="margin:0">Nada marcado na semana.</p>';
 }
 function seg(v,n,cls){const on=v/100*n;return`<div class="seg ${cls||''}">`+Array.from({length:n},(_,i)=>`<i class="${i+1<=on?'on':i<on?'half':''}"></i>`).join('')+'</div>'}
 function gauge(ic,cor,lbl,a,m,extra){const n=Math.max(m,1);return`<div class="gauge"><span class="ic" style="border-color:${cor};color:${cor}"><svg viewBox="0 0 24 24" fill="currentColor">${ic}</svg></span><div class="seg">${Array.from({length:n},(_,i)=>`<i style="${i<a?`background:${cor}`:''}"></i>`).join('')}</div><output>${a}/${m}</output><small>${lbl}${extra?' · '+extra:''}</small></div>`}
@@ -978,7 +1014,7 @@ function radar(ps){
 }
 function ficha(){
  const f=P.ficha,e=P.estado,cond=Math.max(0,5-e.ferimentos.length);
- const pic=`<div class="art"><div class="banner"><img src="arte/brasao-akatsurugi.webp" alt="" data-fb="clan"></div><div class="sil"><img src="${esc(f.retrato||'arte/arekkusu-corpo.webp')}" alt="${esc(f.nome)}" data-fb="sil"></div></div>`;
+ const pic=`<div class="art"><div class="banner"><img src="arte/brasao-akatsurugi.webp" alt="" data-fb="clan"></div><div class="sil"><img src="arte/arekkusu-corpo.webp" alt="${esc(f.nome)}" data-fb="sil"></div></div>`;
  $('sheet').innerHTML=`<div class="frame hero2">${pic}<div class="info"><h2>${esc(f.nome)}</h2>
   <span class="badge">${esc(f.posto)}</span>
   <p class="meta">${esc(f.idade)} anos · aniversário ${esc(f.aniversario)} · clã ${esc(f.cla)} · ${esc(f.vila)}</p>

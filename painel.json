@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000034",
-  "gerado_em": "2026-12-12T03:48:17Z",
+  "turno": "000035",
+  "gerado_em": "2026-12-12T04:02:48Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,13 +9,14 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "14:25",
+    "hora": "12:42",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
       "id": "vila",
       "nome": "Konoha — Rua comercial",
-      "imagem": "locais/vila.webp"
+      "imagem": "locais/vila.webp",
+      "variantes": {}
     },
     "cena": "Barracas abrindo, cheiro de caldo do Ichiraku, crianças correndo. Uma senhora puxa o neto para longe quando um menino loiro passa sozinho."
   },
