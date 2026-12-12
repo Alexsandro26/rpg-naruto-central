@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000033",
-  "gerado_em": "2026-12-12T03:46:17Z",
+  "turno": "000034",
+  "gerado_em": "2026-12-12T03:48:17Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,15 +9,15 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:25",
+    "hora": "14:25",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "patio",
-      "nome": "Academia — Pátio",
-      "imagem": "locais/patio.webp"
+      "id": "vila",
+      "nome": "Konoha — Rua comercial",
+      "imagem": "locais/vila.webp"
     },
-    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
+    "cena": "Barracas abrindo, cheiro de caldo do Ichiraku, crianças correndo. Uma senhora puxa o neto para longe quando um menino loiro passa sozinho."
   },
   "estado": {
     "chakra": {
@@ -38,11 +38,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "patio",
-      "nome": "Academia — Pátio",
-      "area": "Academia",
+      "id": "vila",
+      "nome": "Konoha — Rua comercial",
+      "area": "Konoha",
       "atual": true,
-      "imagem": "locais/patio.webp"
+      "imagem": "locais/vila.webp"
     }
   ],
   "ficha": {
@@ -521,6 +521,15 @@
       "sobre": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade.",
       "vinculo": 10,
       "sentimento": 10,
+      "retrato": null
+    },
+    {
+      "id": "teuchi",
+      "nome": "Teuchi",
+      "grupo": "vila",
+      "sobre": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
+      "vinculo": 0,
+      "sentimento": 0,
       "retrato": null
     }
   ],
