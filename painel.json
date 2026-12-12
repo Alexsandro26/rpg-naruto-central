@@ -1,22 +1,23 @@
 {
   "versao": 1,
-  "turno": "000007",
-  "gerado_em": "2026-12-12T00:30:25Z",
+  "turno": "000008",
+  "gerado_em": "2026-12-12T02:11:13Z",
+  "capitulo": 1,
   "agora": {
     "dia": 1,
     "data": "2000-03-01",
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "08:58",
+    "hora": "09:00",
     "periodo": "manha",
     "clima": "chuva leve",
     "local": {
-      "id": "patio",
-      "nome": "Academia — Pátio",
+      "id": "raia",
+      "nome": "Academia — Raia de treino",
       "imagem": null
     },
-    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
+    "cena": "A areia marcada por pegadas. Shinji desafia qualquer um para uma corrida."
   },
   "estado": {
     "chakra": {
@@ -32,6 +33,8 @@
   },
   "foco": null,
   "carta": null,
+  "teste": null,
+  "momentos": [],
   "ficha": {
     "nome": "Arekkusu Akatsurugi",
     "idade": 11,
@@ -115,43 +118,73 @@
         "nome": "Henge no Jutsu",
         "rank": "E",
         "dominio": 60,
-        "natureza": null
+        "natureza": null,
+        "selos": [
+          "Carneiro",
+          "Javali",
+          "Cão"
+        ]
       },
       {
         "nome": "Bunshin no Jutsu",
         "rank": "E",
         "dominio": 55,
-        "natureza": null
+        "natureza": null,
+        "selos": [
+          "Carneiro",
+          "Cobra",
+          "Tigre"
+        ]
       },
       {
         "nome": "Kawarimi no Jutsu",
         "rank": "E",
         "dominio": 60,
-        "natureza": null
+        "natureza": null,
+        "selos": [
+          "Carneiro",
+          "Javali",
+          "Boi",
+          "Cão",
+          "Cobra"
+        ]
       },
       {
         "nome": "Nawanuke no Jutsu",
         "rank": "E",
         "dominio": 50,
-        "natureza": null
+        "natureza": null,
+        "selos": []
       },
       {
         "nome": "Katon — Sopro de Chamas",
         "rank": "D",
         "dominio": 35,
-        "natureza": "fogo"
+        "natureza": "fogo",
+        "selos": [
+          "Cobra",
+          "Carneiro",
+          "Macaco",
+          "Javali",
+          "Cavalo",
+          "Tigre"
+        ]
       },
       {
         "nome": "Lâmina Inquebrável",
         "rank": "D",
         "dominio": 40,
-        "natureza": null
+        "natureza": null,
+        "selos": []
       },
       {
         "nome": "Kai",
         "rank": "E",
         "dominio": 5,
-        "natureza": null
+        "natureza": null,
+        "selos": [
+          "Carneiro"
+        ]
       }
     ],
     "inventario": []
@@ -471,87 +504,6 @@
       "sobre": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade.",
       "vinculo": 10,
       "sentimento": 10,
-      "retrato": null
-    },
-    {
-      "id": "masaru",
-      "nome": "Masaru",
-      "grupo": "academia",
-      "sobre": "Sensei de elite da Academia, 42 anos; comando e estratégia.",
-      "vinculo": 0,
-      "sentimento": 0,
-      "retrato": null
-    },
-    {
-      "id": "renzo",
-      "nome": "Renzō",
-      "grupo": "academia",
-      "sobre": "Espadachim viajante que dá aulas eventuais na Academia, 36 anos.",
-      "vinculo": 0,
-      "sentimento": 0,
-      "retrato": null
-    },
-    {
-      "id": "izumi",
-      "nome": "Izumi Uchiha",
-      "grupo": "vila",
-      "sobre": "Uchiha da idade de Itachi, de sorriso tímido.",
-      "vinculo": 0,
-      "sentimento": 0,
-      "retrato": null
-    },
-    {
-      "id": "fugaku",
-      "nome": "Fugaku Uchiha",
-      "grupo": "vila",
-      "sobre": "Líder do clã Uchiha e chefe da Polícia Militar.",
-      "vinculo": 0,
-      "sentimento": 0,
-      "retrato": null
-    },
-    {
-      "id": "kakashi",
-      "nome": "Kakashi Hatake",
-      "grupo": "vila",
-      "sobre": "ANBU de máscara de cão.",
-      "vinculo": 0,
-      "sentimento": 0,
-      "retrato": null
-    },
-    {
-      "id": "asuma",
-      "nome": "Asuma Sarutobi",
-      "grupo": "vila",
-      "sobre": "Filho do Hokage, Jōnin que vive em atrito com o pai.",
-      "vinculo": 0,
-      "sentimento": 0,
-      "retrato": null
-    },
-    {
-      "id": "hana",
-      "nome": "Hana Inuzuka",
-      "grupo": "vila",
-      "sobre": "Prima mais velha de Akira, 13 anos, aprendiz de veterinária ninja.",
-      "vinculo": 0,
-      "sentimento": 0,
-      "retrato": null
-    },
-    {
-      "id": "danzo",
-      "nome": "Danzō Shimura",
-      "grupo": "vila",
-      "sobre": "Ancião do conselho, enfaixado e de bengala.",
-      "vinculo": 0,
-      "sentimento": 0,
-      "retrato": null
-    },
-    {
-      "id": "teuchi",
-      "nome": "Teuchi",
-      "grupo": "vila",
-      "sobre": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
-      "vinculo": 0,
-      "sentimento": 0,
       "retrato": null
     }
   ],
