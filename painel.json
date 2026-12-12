@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000055",
-  "gerado_em": "2026-12-12T05:04:15Z",
+  "turno": "000056",
+  "gerado_em": "2026-12-12T05:07:55Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,16 +9,16 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:04",
+    "hora": "15:06",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "posturas",
-      "nome": "Território Akatsurugi — Guarda",
-      "imagem": null,
+      "id": "dojo",
+      "nome": "Território Akatsurugi — Dojo",
+      "imagem": "locais/dojo.webp",
       "variantes": {}
     },
-    "cena": "Daichi observa sua guarda em silêncio."
+    "cena": "Espadas de madeira na parede, marcas de pés gastas no chão. Daichi não tolera conversa durante o treino."
   },
   "estado": {
     "chakra": {
@@ -37,7 +37,15 @@
   "teste": null,
   "momentos": [],
   "missoes": [],
-  "locais": [],
+  "locais": [
+    {
+      "id": "dojo",
+      "nome": "Território Akatsurugi — Dojo",
+      "area": "Território Akatsurugi",
+      "atual": true,
+      "imagem": "locais/dojo.webp"
+    }
+  ],
   "ficha": {
     "nome": "Arekkusu Akatsurugi",
     "idade": 11,
