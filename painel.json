@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000076",
-  "gerado_em": "2026-12-12T06:29:23Z",
+  "turno": "000077",
+  "gerado_em": "2026-12-12T06:32:55Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,7 +9,7 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "16:35",
+    "hora": "16:37",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
@@ -388,7 +388,7 @@
       "sentimento": 50,
       "retrato": null,
       "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
-      "ultimo_encontro": "1, 16:35 · Casa Akatsurugi",
+      "ultimo_encontro": "1, 16:37 · Casa Akatsurugi",
       "historico": [],
       "falas": [
         {
@@ -423,6 +423,14 @@
           "hora": "16:35",
           "local": "Casa Akatsurugi",
           "fala": "Claro, pequeno detetive! Mesmo quando formos Genin, sempre vamos arrumar um tempo pra brincar contigo.",
+          "gesto": null
+        },
+        {
+          "turno": "000077",
+          "dia": 1,
+          "hora": "16:37",
+          "local": "Casa Akatsurugi",
+          "fala": "Fechado, pequeno detetive! Dragões Carmesins é o nome da nossa equipe!",
           "gesto": null
         }
       ]
