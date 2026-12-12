@@ -1,22 +1,22 @@
 {
   "versao": 1,
-  "turno": "000006",
-  "gerado_em": "2026-12-11T22:43:48Z",
+  "turno": "000007",
+  "gerado_em": "2026-12-12T00:30:25Z",
   "agora": {
     "dia": 1,
     "data": "2000-03-01",
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "08:55",
+    "hora": "08:58",
     "periodo": "manha",
     "clima": "chuva leve",
     "local": {
-      "id": "ilusao",
-      "nome": "Academia — Exercício de genjutsu",
+      "id": "patio",
+      "nome": "Academia — Pátio",
       "imagem": null
     },
-    "cena": "O pátio se repete a cada passo. A voz de Iruka chega de longe, fora de ordem."
+    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
   },
   "estado": {
     "chakra": {
