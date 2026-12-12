@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000050",
-  "gerado_em": "2026-12-12T04:55:40Z",
+  "turno": "000051",
+  "gerado_em": "2026-12-12T04:56:30Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,16 +9,16 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "13:56",
+    "hora": "13:58",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "imagem": "locais/territorio.webp",
+      "id": "dojo",
+      "nome": "Território Akatsurugi — Dojo",
+      "imagem": "locais/dojo.webp",
       "variantes": {}
     },
-    "cena": "Um pequeno quarteirão de casas baixas em volta de um pátio. Do dojo vêm batidas de madeira; da forja, o som do martelo de Kenshin."
+    "cena": "Espadas de madeira na parede, marcas de pés gastas no chão. Daichi não tolera conversa durante o treino."
   },
   "estado": {
     "chakra": {
@@ -39,11 +39,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
+      "id": "dojo",
+      "nome": "Território Akatsurugi — Dojo",
       "area": "Território Akatsurugi",
       "atual": true,
-      "imagem": "locais/territorio.webp"
+      "imagem": "locais/dojo.webp"
     }
   ],
   "ficha": {
