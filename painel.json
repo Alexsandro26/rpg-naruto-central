@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000041",
-  "gerado_em": "2026-12-12T04:25:23Z",
+  "turno": "000042",
+  "gerado_em": "2026-12-12T04:26:14Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,16 +9,16 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:59",
+    "hora": "13:02",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "imagem": "locais/territorio.webp",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "imagem": "locais/casa.webp",
       "variantes": {}
     },
-    "cena": "Um pequeno quarteirão de casas baixas em volta de um pátio. Do dojo vêm batidas de madeira; da forja, o som do martelo de Kenshin."
+    "cena": "A casa cheira a chá e a ferro da forja ao lado. Ren arruma a mochila da Academia; Sayuri procura as chaves do hospital."
   },
   "estado": {
     "chakra": {
@@ -39,11 +39,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "area": "Território Akatsurugi",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "area": "Casa Akatsurugi",
       "atual": true,
-      "imagem": "locais/territorio.webp"
+      "imagem": "locais/casa.webp"
     }
   ],
   "ficha": {
