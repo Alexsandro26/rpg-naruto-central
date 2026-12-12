@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000024",
-  "gerado_em": "2026-12-12T03:05:27Z",
+  "turno": "000025",
+  "gerado_em": "2026-12-12T03:14:34Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,15 +9,15 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:34",
+    "hora": "10:36",
     "periodo": "manha",
     "clima": "chuva leve",
     "local": {
-      "id": "raia",
-      "nome": "Academia — Raia de treino",
-      "imagem": null
+      "id": "patio",
+      "nome": "Academia — Pátio",
+      "imagem": "locais/patio.webp"
     },
-    "cena": "A areia marcada por pegadas. Shinji desafia qualquer um para uma corrida."
+    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço. Tetsuya divide a turma em duplas."
   },
   "estado": {
     "chakra": {
