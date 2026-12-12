@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000089",
-  "gerado_em": "2026-12-12T07:04:44Z",
+  "turno": "000090",
+  "gerado_em": "2026-12-12T07:08:31Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,7 +9,7 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "18:09",
+    "hora": "18:11",
     "periodo": "noite",
     "clima": "chuva leve",
     "local": {
@@ -217,7 +217,7 @@
       "sentimento": 85,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "1, 18:03 · Casa Akatsurugi",
+      "ultimo_encontro": "1, 18:11 · Casa Akatsurugi",
       "historico": [],
       "falas": [],
       "notas": [],
@@ -270,6 +270,14 @@
           "hora": "13:08",
           "local": "Casa Akatsurugi",
           "fala": "Como tu aprendeu a controlar tão bem teu chakra?",
+          "gesto": null
+        },
+        {
+          "turno": "000090",
+          "dia": 1,
+          "hora": "18:11",
+          "local": "Casa Akatsurugi",
+          "fala": "Fechado, maninho. Amanhã começamos com Ninjutsu e controle de chakra. Vou combinar o Kenjutsu com Daichi também.",
           "gesto": null
         }
       ]
