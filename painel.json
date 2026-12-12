@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000062",
-  "gerado_em": "2026-12-12T05:14:06Z",
+  "turno": "000063",
+  "gerado_em": "2026-12-12T05:37:05Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -9,7 +9,7 @@
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:29",
+    "hora": "15:34",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
@@ -217,7 +217,7 @@
       "sentimento": 85,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "ultimo_encontro": "1, 15:11 · Casa Akatsurugi",
       "historico": [],
       "conversas": [
         {
@@ -255,7 +255,7 @@
       "sentimento": 85,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "ultimo_encontro": "1, 15:11 · Casa Akatsurugi",
       "historico": [],
       "conversas": []
     },
@@ -268,7 +268,7 @@
       "sentimento": 75,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "ultimo_encontro": "1, 15:11 · Casa Akatsurugi",
       "historico": [],
       "conversas": [
         {
@@ -290,7 +290,7 @@
       "sentimento": 50,
       "retrato": null,
       "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
-      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "ultimo_encontro": "1, 15:11 · Casa Akatsurugi",
       "historico": [],
       "conversas": []
     },
@@ -303,7 +303,7 @@
       "sentimento": 35,
       "retrato": null,
       "descricao": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
-      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "ultimo_encontro": "1, 15:08 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "conversas": []
     },
@@ -316,7 +316,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
-      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "ultimo_encontro": "1, 15:08 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "conversas": []
     },
@@ -329,7 +329,7 @@
       "sentimento": 25,
       "retrato": null,
       "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
-      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "ultimo_encontro": "1, 15:08 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "conversas": []
     },
@@ -342,7 +342,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso. Comanda o dojo.",
-      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "ultimo_encontro": "1, 15:08 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "conversas": [
         {
@@ -398,7 +398,7 @@
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": []
     },
@@ -411,7 +411,7 @@
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": [
         {
@@ -434,7 +434,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": [
         {
@@ -496,7 +496,7 @@
       "sentimento": 25,
       "retrato": null,
       "descricao": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
-      "ultimo_encontro": "Dia 1, 15:21 · vila",
+      "ultimo_encontro": "1, 15:21 · Konoha — Rua comercial",
       "historico": [],
       "conversas": []
     },
@@ -509,7 +509,7 @@
       "sentimento": 20,
       "retrato": null,
       "descricao": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
-      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "ultimo_encontro": "1, 12:13 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -522,7 +522,7 @@
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
-      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "ultimo_encontro": "1, 12:13 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -535,7 +535,7 @@
       "sentimento": -10,
       "retrato": null,
       "descricao": "Colega Hyūga do ramo secundário. Perfeccionista, fria e elegante; acha Arekkusu indisciplinado.",
-      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "ultimo_encontro": "1, 12:13 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -548,7 +548,7 @@
       "sentimento": -40,
       "retrato": null,
       "descricao": "Colega cujo pai morreu lutando contra ninjas da Névoa. Odeia os gêmeos por serem de Kiri; o hostil mais complexo da turma.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": []
     },
@@ -561,7 +561,7 @@
       "sentimento": -35,
       "retrato": null,
       "descricao": "Colega, filho de um Chūnin veterano. Lidera o grupinho que chama os gêmeos de estrangeiros de Kiri.",
-      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "ultimo_encontro": "1, 12:13 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -574,7 +574,7 @@
       "sentimento": -25,
       "retrato": null,
       "descricao": "Colega grandalhão que segue Tatsuya em tudo.",
-      "ultimo_encontro": "Dia 1, 08:00 · sala",
+      "ultimo_encontro": "1, 08:00 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -587,7 +587,7 @@
       "sentimento": -20,
       "retrato": null,
       "descricao": "Colega, filha de comerciantes; espalha rumores.",
-      "ultimo_encontro": "Dia 1, 15:21 · vila",
+      "ultimo_encontro": "1, 15:21 · Konoha — Rua comercial",
       "historico": [],
       "conversas": []
     },
@@ -600,7 +600,7 @@
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": []
     },
@@ -665,7 +665,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": [
         {
@@ -687,7 +687,7 @@
       "sentimento": 15,
       "retrato": null,
       "descricao": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi. Ainda aprendendo a ensinar.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": []
     },
@@ -739,7 +739,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Menino de 7 anos que a vila evita sem explicar por quê. Barulhento, solitário e teimoso.",
-      "ultimo_encontro": "Dia 1, 15:21 · vila",
+      "ultimo_encontro": "1, 15:21 · Konoha — Rua comercial",
       "historico": [],
       "conversas": [
         {
@@ -816,7 +816,7 @@
       "sentimento": 0,
       "retrato": null,
       "descricao": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
-      "ultimo_encontro": "Dia 1, 15:21 · vila",
+      "ultimo_encontro": "1, 15:21 · Konoha — Rua comercial",
       "historico": [],
       "conversas": []
     }

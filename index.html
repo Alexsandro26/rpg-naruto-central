@@ -163,6 +163,13 @@ dialog::backdrop{background:#000c}
 .hist .up{color:#7fd18b}.hist .dn{color:#ff8a8a}
 .talk{list-style:none;padding:0;margin:0;display:grid;gap:10px}
 .talk li{border-left:3px solid var(--clan);padding:2px 0 2px 12px}
+.imp .radar{max-width:300px}.imp .meta{text-align:center}
+.tec{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.tec li{background:#ffffff08;border:1px solid #c8a66a44;border-radius:8px;padding:10px 12px}
+.tec b{font-family:"Shippori Mincho B1",serif;color:var(--gold);font-size:16px}.tec small{color:var(--mut);font-size:12px;margin-left:8px}.tec span{display:block;margin-top:4px}
+.cur{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.cur em{font-style:normal;font-size:12px;color:var(--bg);background:var(--gold);border-radius:4px;padding:1px 6px;margin-right:8px}
+.todas{margin-top:18px}.todas summary{cursor:pointer;color:var(--gold);min-height:40px;display:flex;align-items:center}.todas .talk{margin-top:8px}
 .talk small{color:var(--mut);display:block;font-size:12px}
 .talk q{font-family:"Shippori Mincho B1",serif}
 .pf .x{position:absolute;right:10px;left:auto;top:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#000a;color:#fff;font-size:22px;cursor:pointer}
@@ -281,8 +288,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000062",
-  "gerado_em": "2026-12-12T05:14:06Z",
+  "turno": "000063",
+  "gerado_em": "2026-12-12T05:37:05Z",
   "capitulo": 1,
   "agora": {
     "dia": 1,
@@ -290,7 +297,7 @@ dialog::backdrop{background:#000c}
     "data_texto": "1º de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:29",
+    "hora": "15:34",
     "periodo": "tarde",
     "clima": "chuva leve",
     "local": {
@@ -498,7 +505,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 85,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "ultimo_encontro": "1, 15:11 · Casa Akatsurugi",
       "historico": [],
       "conversas": [
         {
@@ -536,7 +543,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 85,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "ultimo_encontro": "1, 15:11 · Casa Akatsurugi",
       "historico": [],
       "conversas": []
     },
@@ -549,7 +556,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 75,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "ultimo_encontro": "1, 15:11 · Casa Akatsurugi",
       "historico": [],
       "conversas": [
         {
@@ -571,7 +578,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 50,
       "retrato": null,
       "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
-      "ultimo_encontro": "Dia 1, 15:11 · casa",
+      "ultimo_encontro": "1, 15:11 · Casa Akatsurugi",
       "historico": [],
       "conversas": []
     },
@@ -584,7 +591,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 35,
       "retrato": null,
       "descricao": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
-      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "ultimo_encontro": "1, 15:08 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "conversas": []
     },
@@ -597,7 +604,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 30,
       "retrato": null,
       "descricao": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
-      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "ultimo_encontro": "1, 15:08 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "conversas": []
     },
@@ -610,7 +617,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 25,
       "retrato": null,
       "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
-      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "ultimo_encontro": "1, 15:08 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "conversas": []
     },
@@ -623,7 +630,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 30,
       "retrato": null,
       "descricao": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso. Comanda o dojo.",
-      "ultimo_encontro": "Dia 1, 15:08 · territorio",
+      "ultimo_encontro": "1, 15:08 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "conversas": [
         {
@@ -679,7 +686,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": []
     },
@@ -692,7 +699,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": [
         {
@@ -715,7 +722,7 @@ dialog::backdrop{background:#000c}
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": [
         {
@@ -777,7 +784,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 25,
       "retrato": null,
       "descricao": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
-      "ultimo_encontro": "Dia 1, 15:21 · vila",
+      "ultimo_encontro": "1, 15:21 · Konoha — Rua comercial",
       "historico": [],
       "conversas": []
     },
@@ -790,7 +797,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 20,
       "retrato": null,
       "descricao": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
-      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "ultimo_encontro": "1, 12:13 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -803,7 +810,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
-      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "ultimo_encontro": "1, 12:13 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -816,7 +823,7 @@ dialog::backdrop{background:#000c}
       "sentimento": -10,
       "retrato": null,
       "descricao": "Colega Hyūga do ramo secundário. Perfeccionista, fria e elegante; acha Arekkusu indisciplinado.",
-      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "ultimo_encontro": "1, 12:13 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -829,7 +836,7 @@ dialog::backdrop{background:#000c}
       "sentimento": -40,
       "retrato": null,
       "descricao": "Colega cujo pai morreu lutando contra ninjas da Névoa. Odeia os gêmeos por serem de Kiri; o hostil mais complexo da turma.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": []
     },
@@ -842,7 +849,7 @@ dialog::backdrop{background:#000c}
       "sentimento": -35,
       "retrato": null,
       "descricao": "Colega, filho de um Chūnin veterano. Lidera o grupinho que chama os gêmeos de estrangeiros de Kiri.",
-      "ultimo_encontro": "Dia 1, 12:13 · sala",
+      "ultimo_encontro": "1, 12:13 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -855,7 +862,7 @@ dialog::backdrop{background:#000c}
       "sentimento": -25,
       "retrato": null,
       "descricao": "Colega grandalhão que segue Tatsuya em tudo.",
-      "ultimo_encontro": "Dia 1, 08:00 · sala",
+      "ultimo_encontro": "1, 08:00 · Academia — Sala",
       "historico": [],
       "conversas": []
     },
@@ -868,7 +875,7 @@ dialog::backdrop{background:#000c}
       "sentimento": -20,
       "retrato": null,
       "descricao": "Colega, filha de comerciantes; espalha rumores.",
-      "ultimo_encontro": "Dia 1, 15:21 · vila",
+      "ultimo_encontro": "1, 15:21 · Konoha — Rua comercial",
       "historico": [],
       "conversas": []
     },
@@ -881,7 +888,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": []
     },
@@ -946,7 +953,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": [
         {
@@ -968,7 +975,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 15,
       "retrato": null,
       "descricao": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi. Ainda aprendendo a ensinar.",
-      "ultimo_encontro": "Dia 1, 12:25 · patio",
+      "ultimo_encontro": "1, 12:25 · Academia — Pátio",
       "historico": [],
       "conversas": []
     },
@@ -1020,7 +1027,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 30,
       "retrato": null,
       "descricao": "Menino de 7 anos que a vila evita sem explicar por quê. Barulhento, solitário e teimoso.",
-      "ultimo_encontro": "Dia 1, 15:21 · vila",
+      "ultimo_encontro": "1, 15:21 · Konoha — Rua comercial",
       "historico": [],
       "conversas": [
         {
@@ -1097,7 +1104,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 0,
       "retrato": null,
       "descricao": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
-      "ultimo_encontro": "Dia 1, 15:21 · vila",
+      "ultimo_encontro": "1, 15:21 · Konoha — Rua comercial",
       "historico": [],
       "conversas": []
     }
@@ -1325,6 +1332,19 @@ function radar(ps){
  ps.forEach((p,i)=>{const[x,y]=pt(i,Math.max(4,+p.valor));s+=`<circle cx="${x}" cy="${y}" r="4" fill="#ff5a6a"/>`});
  return s+'</svg>';
 }
+function radarNpc(imp){
+ const ps=imp.parametros||[],n=ps.length,c=170,r=104,pt=(i,v)=>{const a=-Math.PI/2+i*2*Math.PI/n;return[c+Math.cos(a)*r*v/100,c+Math.sin(a)*r*v/100]};
+ let s=`<svg class="radar" viewBox="0 0 340 340" role="img" aria-label="Impressão do Arekkusu">`;
+ [25,50,75,100].forEach(v=>{s+=`<polygon points="${ps.map((_,i)=>pt(i,v).join(',')).join(' ')}" fill="none" stroke="#c8a66a" stroke-opacity="${v===100?.7:.25}"/>`});
+ ps.forEach((p,i)=>{const[x,y]=pt(i,100),[lx,ly]=pt(i,128),v=imp.bloqueada?'???':p.valor==null?'?':p.valor;
+  s+=`<line x1="${c}" y1="${c}" x2="${x}" y2="${y}" stroke="#c8a66a" stroke-opacity=".25"/><text x="${lx}" y="${ly-2}" text-anchor="middle" fill="#EAE3D5" font-size="12">${esc(String(p.nome||p.id).split(' ')[0])}</text><text x="${lx}" y="${ly+13}" text-anchor="middle" fill="${p.valor==null||imp.bloqueada?'#8a8494':'#C8A66A'}" font-size="12" font-weight="700">${v}</text>`});
+ if(imp.bloqueada)s+=`<text x="${c}" y="${c+12}" text-anchor="middle" fill="#C8A66A" font-size="36" font-family="Dela Gothic One,sans-serif" opacity=".8">???</text>`;
+ else if(ps.some(p=>p.valor!=null)){
+  s+=`<polygon points="${ps.map((p,i)=>pt(i,p.valor==null?0:Math.max(4,+p.valor)).join(',')).join(' ')}" fill="#48BDE8" fill-opacity=".35" stroke="#48BDE8" stroke-width="2" stroke-dasharray="${ps.some(p=>p.valor==null)?'5 4':'0'}"/>`;
+  ps.forEach((p,i)=>{if(p.valor!=null){const[x,y]=pt(i,Math.max(4,+p.valor));s+=`<circle cx="${x}" cy="${y}" r="4" fill="#48BDE8"><title>${esc(p.motivo||'')}</title></circle>`}});
+ }
+ return s+'</svg>';
+}
 function ficha(){
  const f=P.ficha,e=P.estado,cond=Math.max(0,5-e.ferimentos.length);
  const pic=`<div class="art"><div class="banner"><img src="arte/brasao-akatsurugi.webp" alt="" data-fb="clan"></div><div class="sil"><img src="arte/arekkusu-corpo.webp" alt="${esc(f.nome)}" data-fb="sil"></div></div>`;
@@ -1373,14 +1393,24 @@ function barras(p){return relbar('Vínculo',p.vinculo,'var(--clan)')+relbar('Ago
 function pessoa(id){
  const p=P.pessoas.find(x=>x.id===id);if(!p)return;
  const g=(GRUPOS.find(([k])=>k===p.grupo)||[0,'Outros'])[1];
- const h=p.historico||[],c=(p.conversas||[]).slice().reverse();
+ const h=p.historico||[],c=(p.conversas||[]).slice().reverse(),v=+p.vinculo||0;
+ const nivel=v>=70?'muito próximos':v>=40?'próximos':v>=15?'amigáveis':v>-15?'neutros':v>-40?'distantes':'hostis';
+ const resumo=`Vocês são ${nivel}. `+(c.length?`Conversaram ${c.length===1?'uma vez':c.length+' vezes'} em cena, a última no Dia ${esc(c[0].dia)}${c[0].local?` (${esc(String(c[0].local).split(' — ').pop())})`:''}.`:'Ainda não conversaram em cena.');
+ const marc=(p.falas||[]).slice().sort((x,y)=>(y.dia||0)-(x.dia||0)).slice(0,3);
+ const cur=(p.curiosidades||p.notas||[]).slice().reverse(),tec=(p.tecnicas||[]),imp=p.impressao;
+ const TIPO={gosto:'Gosto',mania:'Mania',curiosidade:'Curiosidade',nota:'Notou'};
  $('pdlgc').innerHTML=`<div class="pf"><button class="x" id="px" aria-label="Fechar">×</button>
  <div class="foto g-${esc(p.grupo||'familia')}">${p.retrato?`<img src="${esc(p.retrato)}" alt="${esc(p.nome)}">`:`<span class="ini">${ini(p.nome)}</span>`}</div>
  <div class="corpo"><h2>${esc(p.nome)}</h2><span class="grp">${esc(g)}</span>
  <p class="desc">${esc(p.descricao||p.sobre||'')}</p>${barras(p)}
  ${p.ultimo_encontro?`<p class="meta">Último encontro: Dia ${esc(p.ultimo_encontro)}</p>`:''}
- <h3>Como o vínculo mudou</h3>${h.length?`<div class="hist">${h.map(r=>`<span class="${r.vinculo>0?'up':'dn'}">Dia ${esc(r.dia)} · ${r.vinculo>0?'+':''}${esc(r.vinculo)}</span>`).join('')}</div>`:'<p class="empty">As mudanças aparecem no fim de cada dia.</p>'}
- <h3>Conversas <small style="color:var(--mut);font-weight:400">(o que o Arekkusu disse)</small></h3>${c.length?`<ul class="talk">${c.map(r=>`<li><small>Dia ${esc(r.dia)} · ${esc(r.hora||'')} · ${esc(r.local||'')}</small>${r.fala?`<q>${esc(r.fala)}</q>`:`<i>${esc(r.gesto)}</i>`}</li>`).join('')}</ul>`:'<p class="empty">Vocês ainda não conversaram em cena.</p>'}
+ <h3>Resumo</h3><p class="desc">${resumo}</p>
+ ${imp?`<h3>Impressão do Arekkusu</h3><div class="imp">${radarNpc(imp)}<p class="meta">${imp.bloqueada?'Ele ainda não tem noção do nível dessa pessoa.':'Palpite dele pelo que viu em cena. "?" é o que ele ainda não viu.'}</p></div>`:''}
+ ${tec.length?`<h3>Técnicas que ele viu</h3><ul class="tec">${tec.map(t=>`<li><b>${esc(t.nome)}</b><small>Dia ${esc(t.dia)}${t.local?' · '+esc(t.local):''}</small><span>${esc(t.texto)}</span></li>`).join('')}</ul>`:''}
+ ${cur.length?`<h3>Curiosidades</h3><ul class="cur">${cur.slice(0,8).map(x=>`<li><em>${esc(TIPO[x.tipo]||'Notou')}</em>${esc(x.texto)}</li>`).join('')}</ul>`:''}
+ ${marc.length?`<h3>Falas marcantes</h3><ul class="talk">${marc.map(r=>`<li><small>Dia ${esc(r.dia)}${r.local?' · '+esc(r.local):''}</small><q>${esc(r.texto)}</q></li>`).join('')}</ul>`:''}
+ ${h.length?`<h3>Como o vínculo mudou</h3><div class="hist">${h.slice(-10).map(r=>`<span class="${r.vinculo>0?'up':'dn'}">Dia ${esc(r.dia)} · ${r.vinculo>0?'+':''}${esc(r.vinculo)}</span>`).join('')}</div>`:''}
+ ${c.length?`<details class="todas"><summary>Ver todas as conversas (${c.length})</summary><ul class="talk">${c.map(r=>`<li><small>Dia ${esc(r.dia)} · ${esc(r.hora||'')} · ${esc(r.local||'')}</small>${r.fala?`<q>${esc(r.fala)}</q>`:`<i>${esc(r.gesto)}</i>`}</li>`).join('')}</ul></details>`:''}
  </div></div>`;
  $('pdlg').showModal();$('px').onclick=()=>$('pdlg').close();
 }
