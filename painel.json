@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000130",
-  "gerado_em": "2026-12-13T14:42:44Z",
+  "turno": "000131",
+  "gerado_em": "2026-12-13T14:43:42Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -10,7 +10,7 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "18:55",
+    "hora": "19:25",
     "periodo": "noite",
     "clima": "pétalas no vento",
     "local": {
@@ -454,7 +454,7 @@
       "grupo": "cla",
       "sobre": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
       "vinculo": 50,
-      "sentimento": 50,
+      "sentimento": 52,
       "retrato": null,
       "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
       "ultimo_encontro": "2, 16:52 · Casa Akatsurugi",
