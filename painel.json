@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000120",
-  "gerado_em": "2026-12-13T14:26:14Z",
+  "turno": "000121",
+  "gerado_em": "2026-12-13T14:27:22Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -10,7 +10,7 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "16:01",
+    "hora": "16:41",
     "periodo": "tarde",
     "clima": "pétalas no vento",
     "local": {
@@ -218,7 +218,7 @@
       "sentimento": 90,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "2, 16:01 · Casa Akatsurugi — Jardim",
+      "ultimo_encontro": "2, 16:41 · Casa Akatsurugi — Jardim",
       "historico": [],
       "falas": [],
       "notas": [
