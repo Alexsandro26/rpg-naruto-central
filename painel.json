@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000115",
-  "gerado_em": "2026-12-13T14:18:54Z",
+  "turno": "000116",
+  "gerado_em": "2026-12-13T14:19:39Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -10,7 +10,7 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "14:55",
+    "hora": "15:00",
     "periodo": "tarde",
     "clima": "pétalas no vento",
     "local": {
@@ -1506,7 +1506,7 @@
       "grupo": "vila",
       "sobre": "Menino de 7 anos que a vila evita sem explicar por quê.",
       "vinculo": 30,
-      "sentimento": 30,
+      "sentimento": 33,
       "retrato": "retratos/naruto.webp",
       "descricao": "Menino de 7 anos que a vila evita sem explicar por quê. Barulhento, solitário e teimoso.",
       "ultimo_encontro": "2, 14:45 · Konoha — Rua comercial",
