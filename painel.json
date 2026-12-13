@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000112",
-  "gerado_em": "2026-12-13T14:13:34Z",
+  "turno": "000113",
+  "gerado_em": "2026-12-13T14:14:50Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -10,7 +10,7 @@
     "data_texto": "2 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "13:30",
+    "hora": "14:30",
     "periodo": "tarde",
     "clima": "pétalas no vento",
     "local": {
@@ -35,24 +35,7 @@
   },
   "foco": null,
   "carta": null,
-  "teste": {
-    "turno": "000112",
-    "acao": "Academia teste",
-    "parametro": "Stamina",
-    "dados": [
-      1,
-      1
-    ],
-    "bonus": {
-      "parametro": 2,
-      "preparo": 0,
-      "trunfo": 0
-    },
-    "total": 4,
-    "alvo": 10,
-    "contra": "Dificuldade",
-    "sucesso": false
-  },
+  "teste": null,
   "momentos": [],
   "missoes": [],
   "locais": [
