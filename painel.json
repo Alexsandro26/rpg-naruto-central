@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000152",
-  "gerado_em": "2026-12-14T11:16:37Z",
+  "turno": "000153",
+  "gerado_em": "2026-12-14T11:17:39Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -35,24 +35,7 @@
   },
   "foco": null,
   "carta": null,
-  "teste": {
-    "turno": "000152",
-    "acao": "Academia teste",
-    "parametro": "Genjutsu",
-    "dados": [
-      4,
-      3
-    ],
-    "bonus": {
-      "parametro": 1,
-      "preparo": 0,
-      "trunfo": 0
-    },
-    "total": 8,
-    "alvo": 10,
-    "contra": "Dificuldade",
-    "sucesso": false
-  },
+  "teste": null,
   "momentos": [],
   "missoes": [],
   "locais": [
