@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000139",
-  "gerado_em": "2026-12-14T10:53:23Z",
+  "turno": "000140",
+  "gerado_em": "2026-12-14T10:54:11Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "06:30",
+    "hora": "06:45",
     "periodo": "manha",
     "clima": "brisa morna",
     "local": {
@@ -229,7 +229,7 @@
       "sentimento": 89,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "3, 06:30 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 06:45 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -338,6 +338,14 @@
           "hora": "06:19",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu perguntou pelo caderno de Ren, brincou com ele, examinou o planejamento dos treinos e elogiou sua organização, dizendo que confia nele.",
+          "gesto": null
+        },
+        {
+          "turno": "000140",
+          "dia": 3,
+          "hora": "06:45",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu perguntou o que Ren encontrou no arquivo, brincou com o irmão e pediu para ver melhor as anotações de selos durante o café.",
           "gesto": null
         }
       ]
