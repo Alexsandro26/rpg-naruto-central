@@ -121,6 +121,11 @@ table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:8px 6px;
 .rel .t b{position:absolute;top:0;height:100%;border-radius:4px}
 .rel .t:after{content:"";position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--mut)}
 .rel output{text-align:right;font-weight:700}
+.trc{display:grid;gap:5px;margin:6px 0 10px}
+.trc .rel{grid-template-columns:8.5em minmax(0,1fr) 2.4em}
+.trc .rel .t:after{display:none}
+.crc{list-style:none;padding:0;margin:4px 0 10px;display:grid;gap:4px}
+.crc li{font-size:14px}.crc li b{display:inline-block;width:1.2em;color:var(--clan)}.crc li.neg b{color:var(--neg)}
 .g-familia{background:#8e1b2b}.g-cla{background:#5a2a6e}.g-turma{background:#2f6f9e}.g-academia{background:#9a6a1a}.g-vila{background:#3c7a4a}
 .soon{border:2px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--mut)}
 .cal li{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
@@ -278,7 +283,7 @@ dialog::backdrop{background:#000c}
 <section id="s-jutsus" hidden><div class="wrap pg"><h2>Jutsus</h2><div id="jut"></div></div></section>
 <section id="s-inventario" hidden><div class="wrap pg"><h2>Inventário</h2><div id="inv"></div></div></section>
 <section id="s-pessoas" hidden><div class="wrap pg"><h2>Pessoas</h2><div class="chips" id="fil"></div><div class="people" id="ppl"></div></div></section>
-<section id="s-agenda" hidden><div class="wrap pg"><h2>Agenda</h2><div class="grid2" id="ag"></div></div></section>
+<section id="s-agenda" hidden><div class="wrap pg"><h2>Agenda</h2><div id="pauta"></div><div class="grid2" id="ag"></div></div></section>
 <section id="s-missoes" hidden><div class="wrap pg"><h2>Missões</h2><div id="mis"></div></div></section>
 <section id="s-caderno" hidden><div class="wrap pg"><h2>Caderno</h2><div class="grid2" id="cad"></div></div></section>
 <section id="s-album" hidden><div class="wrap pg"><h2>Álbum</h2><div id="alb"></div></div></section>
@@ -290,8 +295,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000136",
-  "gerado_em": "2026-12-13T14:49:44Z",
+  "turno": "000137",
+  "gerado_em": "2026-12-14T10:50:03Z",
   "capitulo": 1,
   "agora": {
     "dia": 2,
@@ -496,7 +501,19 @@ dialog::backdrop{background:#000c}
         ]
       }
     ],
-    "inventario": []
+    "inventario": [],
+    "personalidade": {
+      "sociabilidade": 90,
+      "empatia": 65,
+      "orgulho": 70,
+      "impulsividade": 75,
+      "coragem": 85,
+      "disciplina": 25,
+      "ambicao": 85,
+      "determinacao": 85,
+      "lealdade_vila": 45,
+      "fofoca": 40
+    }
   },
   "pessoas": [
     {
@@ -504,12 +521,13 @@ dialog::backdrop{background:#000c}
       "nome": "Ren Akatsurugi",
       "grupo": "familia",
       "sobre": "Irmão gêmeo.",
-      "vinculo": 87,
       "sentimento": 94,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
       "ultimo_encontro": "2, 16:52 · Casa Akatsurugi",
       "historico": [],
+      "degrau": "Melhor amigo",
+      "rival": false,
       "falas": [],
       "notas": [
         {
@@ -550,6 +568,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 35,
+        "empatia": 65,
+        "orgulho": 45,
+        "impulsividade": 15,
+        "coragem": 55,
+        "disciplina": 85,
+        "ambicao": 55,
+        "determinacao": 75,
+        "lealdade_vila": 50,
+        "fofoca": 30
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "inteligência",
+        "gentileza"
+      ],
       "conversas": [
         {
           "turno": "000026",
@@ -606,12 +642,13 @@ dialog::backdrop{background:#000c}
       "nome": "Sayuri Akatsurugi",
       "grupo": "familia",
       "sobre": "Mãe, nascida Yuki.",
-      "vinculo": 86,
       "sentimento": 89,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
       "ultimo_encontro": "2, 16:52 · Casa Akatsurugi",
       "historico": [],
+      "degrau": "Melhor amigo",
+      "rival": false,
       "falas": [
         {
           "texto": "Existem muitas maneiras de proteger quem você ama.",
@@ -638,6 +675,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "???",
+      "personalidade": {
+        "sociabilidade": 75,
+        "empatia": 85,
+        "orgulho": 45,
+        "impulsividade": 70,
+        "coragem": 75,
+        "disciplina": 55,
+        "ambicao": 35,
+        "determinacao": 70,
+        "lealdade_vila": 60,
+        "fofoca": 45
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "humor",
+        "gentileza"
+      ],
       "conversas": [
         {
           "turno": "000070",
@@ -670,12 +725,13 @@ dialog::backdrop{background:#000c}
       "nome": "Kenshin Akatsurugi",
       "grupo": "familia",
       "sobre": "Pai e líder do clã.",
-      "vinculo": 76,
       "sentimento": 78,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
       "ultimo_encontro": "2, 16:52 · Casa Akatsurugi",
       "historico": [],
+      "degrau": "Aluno de confiança",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -695,6 +751,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "???",
+      "personalidade": {
+        "sociabilidade": 35,
+        "empatia": 50,
+        "orgulho": 75,
+        "impulsividade": 20,
+        "coragem": 80,
+        "disciplina": 90,
+        "ambicao": 50,
+        "determinacao": 85,
+        "lealdade_vila": 55,
+        "fofoca": 20
+      },
+      "crencas": [],
+      "quimica": "atrito",
+      "chama_atencao": [
+        "coragem",
+        "talento"
+      ],
       "conversas": [
         {
           "turno": "000043",
@@ -743,12 +817,13 @@ dialog::backdrop{background:#000c}
       "nome": "Sora Akatsurugi",
       "grupo": "cla",
       "sobre": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
-      "vinculo": 50,
       "sentimento": 52,
       "retrato": null,
       "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
       "ultimo_encontro": "2, 16:52 · Casa Akatsurugi",
       "historico": [],
+      "degrau": "Amigo",
+      "rival": false,
       "falas": [
         {
           "texto": "Primo, quando vocês virarem Genin, ainda vão brincar comigo?",
@@ -775,6 +850,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 75,
+        "empatia": 50,
+        "orgulho": 30,
+        "impulsividade": 85,
+        "coragem": 65,
+        "disciplina": 20,
+        "ambicao": 35,
+        "determinacao": 65,
+        "lealdade_vila": 55,
+        "fofoca": 80
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "coragem",
+        "talento"
+      ],
       "conversas": [
         {
           "turno": "000076",
@@ -799,12 +892,13 @@ dialog::backdrop{background:#000c}
       "nome": "Hayate Akatsurugi",
       "grupo": "cla",
       "sobre": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
-      "vinculo": 35,
       "sentimento": 35,
       "retrato": null,
       "descricao": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
       "ultimo_encontro": "1, 18:00 · Território Akatsurugi — Pátio do clã",
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -824,6 +918,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 45,
+        "empatia": 35,
+        "orgulho": 70,
+        "impulsividade": 70,
+        "coragem": 75,
+        "disciplina": 70,
+        "ambicao": 90,
+        "determinacao": 85,
+        "lealdade_vila": 60,
+        "fofoca": 35
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "força",
+        "talento"
+      ],
       "conversas": []
     },
     {
@@ -831,12 +943,13 @@ dialog::backdrop{background:#000c}
       "nome": "Aoi Akatsurugi",
       "grupo": "cla",
       "sobre": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
-      "vinculo": 30,
       "sentimento": 30,
       "retrato": null,
       "descricao": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
       "ultimo_encontro": "1, 18:00 · Território Akatsurugi — Pátio do clã",
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -856,6 +969,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 30,
+        "empatia": 40,
+        "orgulho": 60,
+        "impulsividade": 45,
+        "coragem": 65,
+        "disciplina": 45,
+        "ambicao": 55,
+        "determinacao": 55,
+        "lealdade_vila": 40,
+        "fofoca": 25
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "mistério",
+        "humor"
+      ],
       "conversas": []
     },
     {
@@ -863,12 +994,13 @@ dialog::backdrop{background:#000c}
       "nome": "Takamori Akatsurugi",
       "grupo": "cla",
       "sobre": "Ancião historiador e conselheiro do clã, 67 anos.",
-      "vinculo": 25,
       "sentimento": 25,
       "retrato": null,
       "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
       "ultimo_encontro": "1, 18:00 · Território Akatsurugi — Pátio do clã",
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [
         {
           "texto": "Uma observação não é uma conclusão, jovem. Aprenda a distinguir as duas coisas.",
@@ -895,6 +1027,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 30,
+        "empatia": 35,
+        "orgulho": 80,
+        "impulsividade": 20,
+        "coragem": 40,
+        "disciplina": 85,
+        "ambicao": 30,
+        "determinacao": 70,
+        "lealdade_vila": 35,
+        "fofoca": 40
+      },
+      "crencas": [],
+      "quimica": "atrito",
+      "chama_atencao": [
+        "inteligência",
+        "talento"
+      ],
       "conversas": [
         {
           "turno": "000083",
@@ -919,12 +1069,13 @@ dialog::backdrop{background:#000c}
       "nome": "Daichi Akatsurugi",
       "grupo": "cla",
       "sobre": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso.",
-      "vinculo": 30,
       "sentimento": 30,
       "retrato": null,
       "descricao": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso. Comanda o dojo.",
       "ultimo_encontro": "1, 18:00 · Território Akatsurugi — Pátio do clã",
       "historico": [],
+      "degrau": "Aprovação",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -944,6 +1095,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "???",
+      "personalidade": {
+        "sociabilidade": 30,
+        "empatia": 35,
+        "orgulho": 65,
+        "impulsividade": 25,
+        "coragem": 75,
+        "disciplina": 90,
+        "ambicao": 45,
+        "determinacao": 80,
+        "lealdade_vila": 55,
+        "fofoca": 15
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "força",
+        "talento"
+      ],
       "conversas": [
         {
           "turno": "000053",
@@ -968,12 +1137,13 @@ dialog::backdrop{background:#000c}
       "nome": "Kaede Akatsurugi",
       "grupo": "cla",
       "sobre": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
-      "vinculo": 30,
       "sentimento": 30,
       "retrato": null,
       "descricao": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
       "ultimo_encontro": "1, 17:53 · Território Akatsurugi — Memorial e arquivo",
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -993,6 +1163,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 15,
+        "empatia": 45,
+        "orgulho": 40,
+        "impulsividade": 20,
+        "coragem": 40,
+        "disciplina": 80,
+        "ambicao": 55,
+        "determinacao": 70,
+        "lealdade_vila": 50,
+        "fofoca": 10
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "inteligência",
+        "mistério"
+      ],
       "conversas": []
     },
     {
@@ -1000,12 +1188,13 @@ dialog::backdrop{background:#000c}
       "nome": "Akane Akatsurugi",
       "grupo": "cla",
       "sobre": "Cuida da administração e do comércio do clã.",
-      "vinculo": 30,
       "sentimento": 30,
       "retrato": null,
       "descricao": "Cuida da administração e do comércio do clã. Prática e boa negociadora.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1025,6 +1214,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 60,
+        "empatia": 45,
+        "orgulho": 40,
+        "impulsividade": 30,
+        "coragem": 45,
+        "disciplina": 75,
+        "ambicao": 60,
+        "determinacao": 60,
+        "lealdade_vila": 50,
+        "fofoca": 55
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "inteligência",
+        "humor"
+      ],
       "conversas": []
     },
     {
@@ -1032,12 +1239,13 @@ dialog::backdrop{background:#000c}
       "nome": "Daigo Akimichi",
       "grupo": "turma",
       "sobre": "Colega Akimichi, leal, gentil, bem-humorado e humilde.",
-      "vinculo": 55,
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
       "ultimo_encontro": "2, 13:30 · Academia — Pátio",
       "historico": [],
+      "degrau": "Amigo",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1057,6 +1265,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 75,
+        "empatia": 85,
+        "orgulho": 25,
+        "impulsividade": 35,
+        "coragem": 55,
+        "disciplina": 55,
+        "ambicao": 30,
+        "determinacao": 65,
+        "lealdade_vila": 70,
+        "fofoca": 65
+      },
+      "crencas": [],
+      "quimica": "se dão bem",
+      "chama_atencao": [
+        "gentileza",
+        "coragem"
+      ],
       "conversas": []
     },
     {
@@ -1064,12 +1290,13 @@ dialog::backdrop{background:#000c}
       "nome": "Akira Inuzuka",
       "grupo": "turma",
       "sobre": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "vinculo": 50,
       "sentimento": 52,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
       "ultimo_encontro": "2, 13:30 · Academia — Pátio",
       "historico": [],
+      "degrau": "Amigo",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1089,6 +1316,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 80,
+        "empatia": 55,
+        "orgulho": 50,
+        "impulsividade": 90,
+        "coragem": 90,
+        "disciplina": 15,
+        "ambicao": 50,
+        "determinacao": 65,
+        "lealdade_vila": 40,
+        "fofoca": 75
+      },
+      "crencas": [],
+      "quimica": "se dão bem",
+      "chama_atencao": [
+        "coragem",
+        "humor"
+      ],
       "conversas": [
         {
           "turno": "000032",
@@ -1105,13 +1350,14 @@ dialog::backdrop{background:#000c}
       "nome": "Kaori Senju",
       "grupo": "turma",
       "sobre": "Colega de um ramo menor Senju.",
-      "vinculo": 38,
       "sentimento": 41,
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
       "ultimo_encontro": "2, 13:30 · Academia — Pátio",
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1131,6 +1377,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 40,
+        "empatia": 40,
+        "orgulho": 85,
+        "impulsividade": 55,
+        "coragem": 70,
+        "disciplina": 80,
+        "ambicao": 90,
+        "determinacao": 80,
+        "lealdade_vila": 60,
+        "fofoca": 55
+      },
+      "crencas": [],
+      "quimica": "atrito",
+      "chama_atencao": [
+        "talento",
+        "força"
+      ],
       "conversas": [
         {
           "turno": "000011",
@@ -1187,12 +1451,13 @@ dialog::backdrop{background:#000c}
       "nome": "Airi Yamanaka",
       "grupo": "turma",
       "sobre": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
-      "vinculo": 25,
       "sentimento": 25,
       "retrato": null,
       "descricao": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
       "ultimo_encontro": "2, 14:45 · Konoha — Rua comercial",
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [
         {
@@ -1225,6 +1490,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 90,
+        "empatia": 55,
+        "orgulho": 70,
+        "impulsividade": 55,
+        "coragem": 45,
+        "disciplina": 50,
+        "ambicao": 65,
+        "determinacao": 50,
+        "lealdade_vila": 65,
+        "fofoca": 85
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "aparência",
+        "talento"
+      ],
       "conversas": []
     },
     {
@@ -1232,12 +1515,13 @@ dialog::backdrop{background:#000c}
       "nome": "Shūhei Nara",
       "grupo": "turma",
       "sobre": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
-      "vinculo": 20,
       "sentimento": 20,
       "retrato": null,
       "descricao": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
       "ultimo_encontro": "2, 10:30 · Academia — Sala",
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1257,6 +1541,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 25,
+        "empatia": 45,
+        "orgulho": 55,
+        "impulsividade": 15,
+        "coragem": 40,
+        "disciplina": 20,
+        "ambicao": 15,
+        "determinacao": 30,
+        "lealdade_vila": 50,
+        "fofoca": 30
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "inteligência",
+        "mistério"
+      ],
       "conversas": []
     },
     {
@@ -1264,12 +1566,13 @@ dialog::backdrop{background:#000c}
       "nome": "Suzune Aburame",
       "grupo": "turma",
       "sobre": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
-      "vinculo": 5,
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
       "ultimo_encontro": "2, 10:30 · Academia — Sala",
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1289,6 +1592,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 15,
+        "empatia": 60,
+        "orgulho": 30,
+        "impulsividade": 10,
+        "coragem": 50,
+        "disciplina": 85,
+        "ambicao": 40,
+        "determinacao": 70,
+        "lealdade_vila": 65,
+        "fofoca": 10
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "inteligência",
+        "mistério"
+      ],
       "conversas": []
     },
     {
@@ -1296,12 +1617,13 @@ dialog::backdrop{background:#000c}
       "nome": "Ayaka Hyūga",
       "grupo": "turma",
       "sobre": "Colega Hyūga do ramo secundário.",
-      "vinculo": -10,
       "sentimento": -10,
       "retrato": null,
       "descricao": "Colega Hyūga do ramo secundário. Perfeccionista, fria e elegante; acha Arekkusu indisciplinado.",
       "ultimo_encontro": "2, 10:30 · Academia — Sala",
       "historico": [],
+      "degrau": "Desafeto",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1321,6 +1643,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 25,
+        "empatia": 30,
+        "orgulho": 80,
+        "impulsividade": 15,
+        "coragem": 60,
+        "disciplina": 90,
+        "ambicao": 75,
+        "determinacao": 75,
+        "lealdade_vila": 70,
+        "fofoca": 35
+      },
+      "crencas": [],
+      "quimica": "atrito",
+      "chama_atencao": [
+        "talento",
+        "inteligência"
+      ],
       "conversas": []
     },
     {
@@ -1328,12 +1668,13 @@ dialog::backdrop{background:#000c}
       "nome": "Kazuki Moriyama",
       "grupo": "turma",
       "sobre": "Colega cujo pai morreu lutando contra ninjas da Névoa.",
-      "vinculo": -40,
       "sentimento": -40,
       "retrato": null,
       "descricao": "Colega cujo pai morreu lutando contra ninjas da Névoa. Odeia os gêmeos por serem de Kiri; o hostil mais complexo da turma.",
       "ultimo_encontro": "2, 13:30 · Academia — Pátio",
       "historico": [],
+      "degrau": "Desafeto",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1353,6 +1694,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 25,
+        "empatia": 30,
+        "orgulho": 75,
+        "impulsividade": 70,
+        "coragem": 65,
+        "disciplina": 60,
+        "ambicao": 65,
+        "determinacao": 80,
+        "lealdade_vila": 85,
+        "fofoca": 25
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "força",
+        "coragem"
+      ],
       "conversas": []
     },
     {
@@ -1360,17 +1719,13 @@ dialog::backdrop{background:#000c}
       "nome": "Tatsuya Ōkubo",
       "grupo": "turma",
       "sobre": "Colega, filho de um Chūnin veterano.",
-      "vinculo": -37,
       "sentimento": -37,
       "retrato": null,
       "descricao": "Colega, filho de um Chūnin veterano. Lidera o grupinho que chama os gêmeos de estrangeiros de Kiri.",
       "ultimo_encontro": "2, 10:30 · Academia — Sala",
-      "historico": [
-        {
-          "dia": 1,
-          "vinculo": -37
-        }
-      ],
+      "historico": [],
+      "degrau": "Desafeto",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1390,6 +1745,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 70,
+        "empatia": 15,
+        "orgulho": 80,
+        "impulsividade": 65,
+        "coragem": 60,
+        "disciplina": 40,
+        "ambicao": 70,
+        "determinacao": 55,
+        "lealdade_vila": 80,
+        "fofoca": 75
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "força",
+        "aparência"
+      ],
       "conversas": []
     },
     {
@@ -1397,12 +1770,13 @@ dialog::backdrop{background:#000c}
       "nome": "Gorō Hanabusa",
       "grupo": "turma",
       "sobre": "Colega grandalhão que segue Tatsuya em tudo.",
-      "vinculo": -25,
       "sentimento": -25,
       "retrato": null,
       "descricao": "Colega grandalhão que segue Tatsuya em tudo.",
       "ultimo_encontro": "1, 08:00 · Academia — Sala",
       "historico": [],
+      "degrau": "Desafeto",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1422,6 +1796,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 50,
+        "empatia": 35,
+        "orgulho": 40,
+        "impulsividade": 55,
+        "coragem": 55,
+        "disciplina": 30,
+        "ambicao": 20,
+        "determinacao": 40,
+        "lealdade_vila": 60,
+        "fofoca": 40
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "força",
+        "humor"
+      ],
       "conversas": []
     },
     {
@@ -1429,12 +1821,13 @@ dialog::backdrop{background:#000c}
       "nome": "Emi Saitō",
       "grupo": "turma",
       "sobre": "Colega, filha de comerciantes; espalha rumores.",
-      "vinculo": -20,
       "sentimento": -20,
       "retrato": null,
       "descricao": "Colega, filha de comerciantes; espalha rumores.",
       "ultimo_encontro": "2, 14:45 · Konoha — Rua comercial",
       "historico": [],
+      "degrau": "Desafeto",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1459,6 +1852,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 80,
+        "empatia": 30,
+        "orgulho": 45,
+        "impulsividade": 60,
+        "coragem": 30,
+        "disciplina": 40,
+        "ambicao": 45,
+        "determinacao": 35,
+        "lealdade_vila": 50,
+        "fofoca": 95
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "aparência",
+        "mistério"
+      ],
       "conversas": []
     },
     {
@@ -1466,12 +1877,13 @@ dialog::backdrop{background:#000c}
       "nome": "Shinji Kanzaki",
       "grupo": "turma",
       "sobre": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
-      "vinculo": 5,
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
       "ultimo_encontro": "2, 13:30 · Academia — Pátio",
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1491,6 +1903,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 60,
+        "empatia": 45,
+        "orgulho": 60,
+        "impulsividade": 60,
+        "coragem": 70,
+        "disciplina": 65,
+        "ambicao": 80,
+        "determinacao": 75,
+        "lealdade_vila": 60,
+        "fofoca": 45
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "talento",
+        "força"
+      ],
       "conversas": []
     },
     {
@@ -1498,12 +1928,13 @@ dialog::backdrop{background:#000c}
       "nome": "Haru Kotobuki",
       "grupo": "turma",
       "sobre": "Palhaço da turma, gosta de todo mundo.",
-      "vinculo": 10,
       "sentimento": 10,
       "retrato": null,
       "descricao": "Palhaço da turma, gosta de todo mundo.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1523,6 +1954,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 95,
+        "empatia": 70,
+        "orgulho": 20,
+        "impulsividade": 75,
+        "coragem": 55,
+        "disciplina": 20,
+        "ambicao": 25,
+        "determinacao": 55,
+        "lealdade_vila": 60,
+        "fofoca": 70
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "humor",
+        "gentileza"
+      ],
       "conversas": []
     },
     {
@@ -1530,12 +1979,13 @@ dialog::backdrop{background:#000c}
       "nome": "Natsuki Arai",
       "grupo": "turma",
       "sobre": "Colega tímida, ótima em selos de mão.",
-      "vinculo": 0,
       "sentimento": 0,
       "retrato": null,
       "descricao": "Colega tímida, ótima em selos de mão.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1555,6 +2005,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 15,
+        "empatia": 65,
+        "orgulho": 25,
+        "impulsividade": 15,
+        "coragem": 25,
+        "disciplina": 80,
+        "ambicao": 35,
+        "determinacao": 60,
+        "lealdade_vila": 60,
+        "fofoca": 15
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "gentileza",
+        "inteligência"
+      ],
       "conversas": []
     },
     {
@@ -1562,12 +2030,13 @@ dialog::backdrop{background:#000c}
       "nome": "Yūna Ishida",
       "grupo": "turma",
       "sobre": "Colega estudiosa, sempre com a mão levantada.",
-      "vinculo": 0,
       "sentimento": 0,
       "retrato": null,
       "descricao": "Colega estudiosa, sempre com a mão levantada.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1587,6 +2056,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 45,
+        "empatia": 50,
+        "orgulho": 55,
+        "impulsividade": 30,
+        "coragem": 45,
+        "disciplina": 90,
+        "ambicao": 80,
+        "determinacao": 75,
+        "lealdade_vila": 75,
+        "fofoca": 35
+      },
+      "crencas": [],
+      "quimica": "atrito",
+      "chama_atencao": [
+        "inteligência",
+        "talento"
+      ],
       "conversas": []
     },
     {
@@ -1594,12 +2081,13 @@ dialog::backdrop{background:#000c}
       "nome": "Hinako Tsuji",
       "grupo": "turma",
       "sobre": "Colega órfã de guerra, quieta e observadora; mora no distrito sul.",
-      "vinculo": 0,
       "sentimento": 0,
       "retrato": null,
       "descricao": "Colega órfã de guerra, quieta e observadora; mora no distrito sul.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1619,6 +2107,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 20,
+        "empatia": 75,
+        "orgulho": 25,
+        "impulsividade": 20,
+        "coragem": 60,
+        "disciplina": 65,
+        "ambicao": 40,
+        "determinacao": 80,
+        "lealdade_vila": 55,
+        "fofoca": 15
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "gentileza",
+        "coragem"
+      ],
       "conversas": []
     },
     {
@@ -1626,12 +2132,13 @@ dialog::backdrop{background:#000c}
       "nome": "Tetsuya",
       "grupo": "academia",
       "sobre": "Professor titular da turma, Chūnin de 32 anos.",
-      "vinculo": 30,
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
       "ultimo_encontro": "2, 13:30 · Academia — Pátio",
       "historico": [],
+      "degrau": "Aprovação",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1651,6 +2158,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 65,
+        "empatia": 75,
+        "orgulho": 40,
+        "impulsividade": 30,
+        "coragem": 65,
+        "disciplina": 75,
+        "ambicao": 40,
+        "determinacao": 75,
+        "lealdade_vila": 85,
+        "fofoca": 40
+      },
+      "crencas": [],
+      "quimica": "se dão bem",
+      "chama_atencao": [
+        "gentileza",
+        "talento"
+      ],
       "conversas": [
         {
           "turno": "000019",
@@ -1667,12 +2192,13 @@ dialog::backdrop{background:#000c}
       "nome": "Iruka Umino",
       "grupo": "academia",
       "sobre": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi.",
-      "vinculo": 15,
       "sentimento": 15,
       "retrato": "retratos/iruka.webp",
       "descricao": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi. Ainda aprendendo a ensinar.",
       "ultimo_encontro": "2, 13:30 · Academia — Pátio",
       "historico": [],
+      "degrau": "Desconfiança",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1692,6 +2218,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 70,
+        "empatia": 80,
+        "orgulho": 35,
+        "impulsividade": 55,
+        "coragem": 65,
+        "disciplina": 60,
+        "ambicao": 45,
+        "determinacao": 75,
+        "lealdade_vila": 85,
+        "fofoca": 45
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "gentileza",
+        "coragem"
+      ],
       "conversas": []
     },
     {
@@ -1699,12 +2243,13 @@ dialog::backdrop{background:#000c}
       "nome": "Chisato Senju",
       "grupo": "academia",
       "sobre": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos.",
-      "vinculo": 10,
       "sentimento": 10,
       "retrato": null,
       "descricao": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos. Curiosa demais sobre a Trama.",
       "ultimo_encontro": "2, 13:30 · Academia — Pátio",
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1724,6 +2269,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 55,
+        "empatia": 45,
+        "orgulho": 50,
+        "impulsividade": 60,
+        "coragem": 55,
+        "disciplina": 55,
+        "ambicao": 75,
+        "determinacao": 70,
+        "lealdade_vila": 60,
+        "fofoca": 55
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "mistério",
+        "talento"
+      ],
       "conversas": []
     },
     {
@@ -1731,12 +2294,13 @@ dialog::backdrop{background:#000c}
       "nome": "Hiruzen Sarutobi",
       "grupo": "vila",
       "sobre": "Terceiro Hokage.",
-      "vinculo": 60,
       "sentimento": 60,
       "retrato": "retratos/hiruzen.webp",
       "descricao": "Terceiro Hokage. Autorizou o acolhimento dos Akatsurugi; quase família para os gêmeos.",
       "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
+      "degrau": "Amigo próximo",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1756,6 +2320,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "???",
+      "personalidade": {
+        "sociabilidade": 65,
+        "empatia": 85,
+        "orgulho": 30,
+        "impulsividade": 15,
+        "coragem": 80,
+        "disciplina": 70,
+        "ambicao": 20,
+        "determinacao": 80,
+        "lealdade_vila": 100,
+        "fofoca": 40
+      },
+      "crencas": [],
+      "quimica": "se dão bem",
+      "chama_atencao": [
+        "gentileza",
+        "talento"
+      ],
       "conversas": []
     },
     {
@@ -1763,12 +2345,13 @@ dialog::backdrop{background:#000c}
       "nome": "Sasuke Uchiha",
       "grupo": "vila",
       "sobre": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
-      "vinculo": 45,
       "sentimento": 45,
       "retrato": "retratos/sasuke.webp",
       "descricao": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Amigo",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1788,6 +2371,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 25,
+        "empatia": 50,
+        "orgulho": 75,
+        "impulsividade": 55,
+        "coragem": 70,
+        "disciplina": 65,
+        "ambicao": 85,
+        "determinacao": 85,
+        "lealdade_vila": 70,
+        "fofoca": 15
+      },
+      "crencas": [],
+      "quimica": "atrito",
+      "chama_atencao": [
+        "talento",
+        "força"
+      ],
       "conversas": []
     },
     {
@@ -1795,12 +2396,13 @@ dialog::backdrop{background:#000c}
       "nome": "Naruto Uzumaki",
       "grupo": "vila",
       "sobre": "Menino de 7 anos que a vila evita sem explicar por quê.",
-      "vinculo": 30,
       "sentimento": 35,
       "retrato": "retratos/naruto.webp",
       "descricao": "Menino de 7 anos que a vila evita sem explicar por quê. Barulhento, solitário e teimoso.",
       "ultimo_encontro": "2, 14:45 · Konoha — Rua comercial",
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1820,6 +2422,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 85,
+        "empatia": 65,
+        "orgulho": 60,
+        "impulsividade": 90,
+        "coragem": 85,
+        "disciplina": 15,
+        "ambicao": 85,
+        "determinacao": 95,
+        "lealdade_vila": 80,
+        "fofoca": 40
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "coragem",
+        "força"
+      ],
       "conversas": [
         {
           "turno": "000035",
@@ -1852,12 +2472,13 @@ dialog::backdrop{background:#000c}
       "nome": "Itachi Uchiha",
       "grupo": "vila",
       "sobre": "Prodígio Uchiha, capitão ANBU aos 12–13 anos.",
-      "vinculo": 20,
       "sentimento": 20,
       "retrato": "retratos/itachi.webp",
       "descricao": "Prodígio Uchiha, capitão ANBU aos 12–13 anos. Gentil com Sasuke, distante de todos.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1877,6 +2498,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "???",
+      "personalidade": {
+        "sociabilidade": 20,
+        "empatia": 80,
+        "orgulho": 25,
+        "impulsividade": 15,
+        "coragem": 90,
+        "disciplina": 85,
+        "ambicao": 35,
+        "determinacao": 85,
+        "lealdade_vila": 95,
+        "fofoca": 15
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "gentileza",
+        "inteligência"
+      ],
       "conversas": []
     },
     {
@@ -1884,12 +2523,13 @@ dialog::backdrop{background:#000c}
       "nome": "Mikoto Uchiha",
       "grupo": "vila",
       "sobre": "Mãe de Itachi e Sasuke, calorosa e cansada.",
-      "vinculo": 20,
       "sentimento": 20,
       "retrato": "retratos/mikoto.webp",
       "descricao": "Mãe de Itachi e Sasuke, calorosa e cansada.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Colega",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1909,6 +2549,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 55,
+        "empatia": 85,
+        "orgulho": 40,
+        "impulsividade": 25,
+        "coragem": 60,
+        "disciplina": 70,
+        "ambicao": 25,
+        "determinacao": 65,
+        "lealdade_vila": 50,
+        "fofoca": 35
+      },
+      "crencas": [],
+      "quimica": "se dão bem",
+      "chama_atencao": [
+        "gentileza",
+        "humor"
+      ],
       "conversas": []
     },
     {
@@ -1916,12 +2574,13 @@ dialog::backdrop{background:#000c}
       "nome": "Shisui Uchiha",
       "grupo": "vila",
       "sobre": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade.",
-      "vinculo": 10,
       "sentimento": 10,
       "retrato": "retratos/shisui.webp",
       "descricao": "Uchiha adolescente, amigo próximo de Itachi, famoso pela velocidade. Sorriso fácil.",
       "ultimo_encontro": null,
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1941,6 +2600,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 70,
+        "empatia": 80,
+        "orgulho": 30,
+        "impulsividade": 40,
+        "coragem": 85,
+        "disciplina": 75,
+        "ambicao": 40,
+        "determinacao": 80,
+        "lealdade_vila": 90,
+        "fofoca": 30
+      },
+      "crencas": [],
+      "quimica": "se dão bem",
+      "chama_atencao": [
+        "coragem",
+        "gentileza"
+      ],
       "conversas": []
     },
     {
@@ -1948,12 +2625,13 @@ dialog::backdrop{background:#000c}
       "nome": "Asuma Sarutobi",
       "grupo": "vila",
       "sobre": "Filho do Hokage, Jōnin que vive em atrito com o pai.",
-      "vinculo": 0,
       "sentimento": 0,
       "retrato": "retratos/asuma.webp",
       "descricao": "Filho do Hokage, Jōnin que vive em atrito com o pai.",
       "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -1973,6 +2651,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "???",
+      "personalidade": {
+        "sociabilidade": 55,
+        "empatia": 60,
+        "orgulho": 55,
+        "impulsividade": 50,
+        "coragem": 75,
+        "disciplina": 45,
+        "ambicao": 40,
+        "determinacao": 60,
+        "lealdade_vila": 45,
+        "fofoca": 40
+      },
+      "crencas": [],
+      "quimica": "se dão bem",
+      "chama_atencao": [
+        "coragem",
+        "humor"
+      ],
       "conversas": []
     },
     {
@@ -1980,12 +2676,13 @@ dialog::backdrop{background:#000c}
       "nome": "Danzō Shimura",
       "grupo": "vila",
       "sobre": "Ancião do conselho, enfaixado e de bengala.",
-      "vinculo": 0,
       "sentimento": 0,
       "retrato": "retratos/danzo.webp",
       "descricao": "Ancião do conselho, enfaixado e de bengala. Observa os clãs que considera perigosos.",
       "ultimo_encontro": "1, 16:13 · Konoha — Centro",
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -2005,6 +2702,24 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 15,
+        "empatia": 10,
+        "orgulho": 80,
+        "impulsividade": 20,
+        "coragem": 70,
+        "disciplina": 85,
+        "ambicao": 85,
+        "determinacao": 85,
+        "lealdade_vila": 95,
+        "fofoca": 15
+      },
+      "crencas": [],
+      "quimica": "atrito",
+      "chama_atencao": [
+        "talento",
+        "inteligência"
+      ],
       "conversas": []
     },
     {
@@ -2012,12 +2727,13 @@ dialog::backdrop{background:#000c}
       "nome": "Teuchi",
       "grupo": "vila",
       "sobre": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
-      "vinculo": 0,
       "sentimento": 0,
       "retrato": "retratos/teuchi.webp",
       "descricao": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
       "ultimo_encontro": "2, 14:45 · Konoha — Rua comercial",
       "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
       "falas": [],
       "notas": [],
       "impressao": {
@@ -2037,11 +2753,503 @@ dialog::backdrop{background:#000c}
       "ligacoes": [],
       "apelidos": [],
       "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 70,
+        "empatia": 85,
+        "orgulho": 20,
+        "impulsividade": 25,
+        "coragem": 45,
+        "disciplina": 75,
+        "ambicao": 15,
+        "determinacao": 70,
+        "lealdade_vila": 60,
+        "fofoca": 45
+      },
+      "crencas": [],
+      "quimica": "se dão bem",
+      "chama_atencao": [
+        "gentileza",
+        "humor"
+      ],
+      "conversas": []
+    },
+    {
+      "id": "hikaru",
+      "nome": "Hikaru Uchiha",
+      "grupo": "turma",
+      "sobre": "Colega Uchiha, filho de um policial da Polícia Militar e neto da dona da loja de senbei do distrito.",
+      "sentimento": 15,
+      "retrato": null,
+      "descricao": "Colega Uchiha, filho de um policial da Polícia Militar e neto da dona da loja de senbei do distrito. Alegre, competitivo e provocador, ótimo com shuriken. Trata Sasuke como irmão mais novo.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
+      "falas": [],
+      "notas": [],
+      "impressao": {
+        "ninjutsu": null,
+        "taijutsu": null,
+        "genjutsu": null,
+        "inteligencia": null,
+        "forca": null,
+        "velocidade": null,
+        "stamina": null,
+        "selos_de_mao": null
+      },
+      "tecnicas_vistas": [],
+      "curiosidades": [],
+      "aniversario": null,
+      "primeira_impressao": null,
+      "ligacoes": [],
+      "apelidos": [],
+      "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 75,
+        "empatia": 70,
+        "orgulho": 55,
+        "impulsividade": 65,
+        "coragem": 80,
+        "disciplina": 45,
+        "ambicao": 60,
+        "determinacao": 70,
+        "lealdade_vila": 60,
+        "fofoca": 50
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "coragem",
+        "humor"
+      ],
+      "conversas": []
+    },
+    {
+      "id": "tomoe",
+      "nome": "Tomoe Uchiha",
+      "grupo": "vila",
+      "sobre": "Avó de Hikaru, dona da loja de senbei no distrito Uchiha.",
+      "sentimento": 0,
+      "retrato": null,
+      "descricao": "Avó de Hikaru, dona da loja de senbei no distrito Uchiha. Brava com clientes, generosa com crianças.",
+      "ultimo_encontro": null,
+      "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
+      "falas": [],
+      "notas": [],
+      "impressao": {
+        "ninjutsu": null,
+        "taijutsu": null,
+        "genjutsu": null,
+        "inteligencia": null,
+        "forca": null,
+        "velocidade": null,
+        "stamina": null,
+        "selos_de_mao": null
+      },
+      "tecnicas_vistas": [],
+      "curiosidades": [],
+      "aniversario": null,
+      "primeira_impressao": null,
+      "ligacoes": [],
+      "apelidos": [],
+      "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 60,
+        "empatia": 70,
+        "orgulho": 50,
+        "impulsividade": 55,
+        "coragem": 50,
+        "disciplina": 65,
+        "ambicao": 20,
+        "determinacao": 60,
+        "lealdade_vila": 40,
+        "fofoca": 70
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "gentileza",
+        "humor"
+      ],
       "conversas": []
     }
   ],
   "agenda": {
     "hoje": [],
+    "pauta": {
+      "energia": "normal",
+      "dia": 2,
+      "orcamento": 23,
+      "meta": [
+        15,
+        25
+      ],
+      "blocos": [
+        {
+          "id": "manha",
+          "titulo": "Acordar, higiene e café em família",
+          "hora": "06:30",
+          "fim": "07:30",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin",
+            "sora"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "rotina",
+          "parada": false,
+          "editavel": true,
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "caminho",
+          "titulo": "Caminho para a Academia com Ren",
+          "hora": "07:30",
+          "fim": "08:00",
+          "local": "vila",
+          "presentes": [
+            "teuchi",
+            "naruto",
+            "airi",
+            "emi",
+            "ren"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "rotina",
+          "parada": false,
+          "editavel": true,
+          "local_nome": "Konoha — Rua comercial"
+        },
+        {
+          "id": "aula_0800",
+          "titulo": "História e geografia shinobi",
+          "hora": "08:00",
+          "fim": "10:00",
+          "local": "sala",
+          "presentes": [
+            "tetsuya",
+            "kaori",
+            "daigo",
+            "akira",
+            "ren",
+            "ayaka",
+            "shuhei",
+            "airi",
+            "suzune",
+            "kazuki",
+            "tatsuya",
+            "iruka"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "academia",
+          "parada": true,
+          "editavel": false,
+          "local_nome": "Academia — Sala"
+        },
+        {
+          "id": "aula_1000",
+          "titulo": "Ninjutsu: selos e técnicas básicas",
+          "hora": "10:00",
+          "fim": "12:00",
+          "local": "sala",
+          "presentes": [
+            "tetsuya",
+            "kaori",
+            "daigo",
+            "akira",
+            "ren",
+            "ayaka",
+            "shuhei",
+            "airi",
+            "suzune",
+            "kazuki",
+            "tatsuya"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "academia",
+          "parada": true,
+          "editavel": false,
+          "local_nome": "Academia — Sala"
+        },
+        {
+          "id": "convite_daigo",
+          "titulo": "Daigo Akimichi quer falar com você",
+          "hora": "12:00",
+          "fim": "13:00",
+          "local": "patio",
+          "presentes": [
+            "daigo"
+          ],
+          "modo": "interativo",
+          "turnos": 3,
+          "fonte": "convite",
+          "estado": "pendente",
+          "encaixe": "intervalo",
+          "local_nome": "Academia — Pátio"
+        },
+        {
+          "id": "intervalo",
+          "titulo": "Intervalo e almoço",
+          "hora": "12:00",
+          "fim": "13:00",
+          "local": "patio",
+          "presentes": [
+            "tetsuya",
+            "iruka",
+            "kaori",
+            "daigo",
+            "akira",
+            "ren",
+            "kazuki",
+            "shinji"
+          ],
+          "modo": "interativo",
+          "turnos": 3,
+          "fonte": "rotina",
+          "parada": false,
+          "editavel": true,
+          "local_nome": "Academia — Pátio"
+        },
+        {
+          "id": "aula_1300",
+          "titulo": "Controle de chakra prático",
+          "hora": "13:00",
+          "fim": "14:30",
+          "local": "patio",
+          "presentes": [
+            "tetsuya",
+            "iruka",
+            "kaori",
+            "daigo",
+            "akira",
+            "ren",
+            "kazuki",
+            "shinji",
+            "chisato"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "academia",
+          "parada": true,
+          "editavel": false,
+          "local_nome": "Academia — Pátio"
+        },
+        {
+          "id": "volta",
+          "titulo": "Volta para casa e lanche",
+          "hora": "14:30",
+          "fim": "15:30",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin",
+            "sora"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "rotina",
+          "parada": false,
+          "editavel": true,
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "kenjutsu_terca",
+          "titulo": "Kenjutsu com Daichi: Lâmina Inquebrável",
+          "hora": "15:30",
+          "fim": "16:30",
+          "local": "dojo",
+          "presentes": [
+            "daichi",
+            "ren",
+            "hayate"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "rotina",
+          "parada": true,
+          "editavel": true,
+          "local_nome": "Território Akatsurugi — Dojo"
+        },
+        {
+          "id": "livre",
+          "titulo": "Tempo livre com amigos ou em casa",
+          "hora": "16:30",
+          "fim": "18:30",
+          "local": "vila",
+          "presentes": [
+            "teuchi",
+            "naruto",
+            "airi",
+            "emi"
+          ],
+          "modo": "interativo",
+          "turnos": 3,
+          "fonte": "rotina",
+          "parada": false,
+          "editavel": true,
+          "local_nome": "Konoha — Rua comercial"
+        },
+        {
+          "id": "corpo_tarefa",
+          "titulo": "Arrumar o dojo para Kenshin",
+          "hora": "17:30",
+          "fim": "17:50",
+          "local": "dojo",
+          "presentes": [
+            "daichi",
+            "ren",
+            "hayate",
+            "kenshin"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "corpo",
+          "parada": false,
+          "editavel": false,
+          "acao": "tarefa",
+          "ate": "20:30",
+          "local_nome": "Território Akatsurugi — Dojo"
+        },
+        {
+          "id": "convite_ren",
+          "titulo": "Ren Akatsurugi quer falar com você",
+          "hora": "18:30",
+          "fim": "19:30",
+          "local": "casa",
+          "presentes": [
+            "ren"
+          ],
+          "modo": "interativo",
+          "turnos": 3,
+          "fonte": "convite",
+          "estado": "pendente",
+          "encaixe": "jantar",
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "jantar",
+          "titulo": "Jantar em família",
+          "hora": "18:30",
+          "fim": "19:30",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin",
+            "sora"
+          ],
+          "modo": "interativo",
+          "turnos": 3,
+          "fonte": "rotina",
+          "parada": true,
+          "editavel": true,
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "casa_noite",
+          "titulo": "Lição, conversa com Ren e tempo em casa",
+          "hora": "20:00",
+          "fim": "21:30",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin",
+            "sora"
+          ],
+          "modo": "interativo",
+          "turnos": 3,
+          "fonte": "rotina",
+          "parada": false,
+          "editavel": true,
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "corpo_estudar",
+          "titulo": "Estudar para a próxima prova",
+          "hora": "20:00",
+          "fim": "20:25",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin",
+            "sora"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "corpo",
+          "parada": false,
+          "editavel": false,
+          "acao": "estudar",
+          "ate": "23:30",
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "corpo_refletir",
+          "titulo": "Pensar no dia",
+          "hora": "21:20",
+          "fim": "21:30",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin",
+            "sora"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "corpo",
+          "parada": false,
+          "editavel": false,
+          "acao": "refletir",
+          "ate": "23:59",
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "sono",
+          "titulo": "Dormir",
+          "hora": "21:30",
+          "fim": "21:45",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin",
+            "sora"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "rotina",
+          "parada": true,
+          "editavel": false,
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "imprevisto",
+          "titulo": "Espaço para imprevisto",
+          "hora": null,
+          "fim": null,
+          "local": null,
+          "presentes": [],
+          "modo": "controle_jogador",
+          "turnos": null,
+          "fonte": "reserva",
+          "local_nome": null
+        }
+      ],
+      "edicao_ate": "08:00",
+      "resumo_anterior": null
+    },
     "proximos_7_dias": [],
     "missoes": [],
     "publico": [
@@ -2193,6 +3401,101 @@ dialog::backdrop{background:#000c}
       }
     ],
     "conquistas": []
+  },
+  "clas": {
+    "cla": "Akatsurugi",
+    "nos_veem": [
+      {
+        "grupo": "Uchiha",
+        "valor": -10
+      },
+      {
+        "grupo": "Senju",
+        "valor": 0
+      },
+      {
+        "grupo": "Hyūga",
+        "valor": -20
+      },
+      {
+        "grupo": "Nara",
+        "valor": 10
+      },
+      {
+        "grupo": "Yamanaka",
+        "valor": 10
+      },
+      {
+        "grupo": "Akimichi",
+        "valor": 40
+      },
+      {
+        "grupo": "Inuzuka",
+        "valor": 20
+      },
+      {
+        "grupo": "Aburame",
+        "valor": 0
+      },
+      {
+        "grupo": "Sarutobi",
+        "valor": 50
+      },
+      {
+        "grupo": "Vila comum",
+        "valor": -10
+      },
+      {
+        "grupo": "Conselho",
+        "valor": -30
+      },
+      {
+        "grupo": "Famílias que perderam gente para Kiri",
+        "valor": -40
+      }
+    ],
+    "vemos": [
+      {
+        "grupo": "Uchiha",
+        "valor": 0
+      },
+      {
+        "grupo": "Senju",
+        "valor": 10
+      },
+      {
+        "grupo": "Hyūga",
+        "valor": 0
+      },
+      {
+        "grupo": "Nara",
+        "valor": 10
+      },
+      {
+        "grupo": "Yamanaka",
+        "valor": 10
+      },
+      {
+        "grupo": "Akimichi",
+        "valor": 20
+      },
+      {
+        "grupo": "Inuzuka",
+        "valor": 10
+      },
+      {
+        "grupo": "Aburame",
+        "valor": 10
+      },
+      {
+        "grupo": "Sarutobi",
+        "valor": 70
+      },
+      {
+        "grupo": "Conselho",
+        "valor": -20
+      }
+    ]
   }
 }
 </script>
@@ -2336,19 +3639,24 @@ function mapa(){
  $('map').innerHTML=L.length?Object.entries(A).map(([a,ls])=>`<div class="frame" style="margin-bottom:14px"><p class="lbl">${esc(a)}</p><div class="places">${ls.map(l=>`<div class="place ${l.atual?'here':''}">${l.imagem?`<img src="${esc(l.imagem)}" alt="">`:''}<b>${esc(l.nome.includes(' — ')?l.nome.split(' — ')[1]:l.nome)}</b>${l.atual?'<span>Você está aqui</span>':''}</div>`).join('')}</div></div>`).join('')+'<p class="meta">Só aparecem os lugares por onde o Arekkusu já passou.</p>':'<div class="soon"><h2>Mapa em branco</h2><p>Os lugares aparecem conforme o Arekkusu for passando por eles.</p></div>';
 }
 function relbar(lbl,v,cor,dica){const x=Math.max(-100,Math.min(100,+v||0));const l=x<0?50+x/2:50,w=Math.abs(x)/2;return`<div class="rel"${dica?` title="${dica}"`:''}><span>${lbl}</span><div class="t"><b style="left:${l}%;width:${w}%;background:${x<0?'var(--neg)':cor}"></b></div><output>${x>0?'+':''}${x}</output></div>`}
+const TRACOS=[['sociabilidade','Sociabilidade'],['empatia','Empatia'],['orgulho','Orgulho'],['impulsividade','Impulsividade'],['coragem','Coragem'],['disciplina','Disciplina'],['ambicao','Ambição'],['determinacao','Determinação'],['lealdade_vila','Lealdade à vila'],['fofoca','Fofoca']];
+function tracobar(t){const v=Math.max(0,Math.min(100,+t.valor||0));return`<div class="rel"><span>${esc(t.nome)}</span><div class="t"><b style="left:0;width:${v}%;background:${v>70?'var(--gold)':v<30?'#7a8aa0':'#4a7fc1'}"></b></div><output>${v}</output></div>`}
+function tracos(o){return o?`<div class="trc">${TRACOS.filter(([k])=>k in o).map(([k,n])=>tracobar({nome:n,valor:o[k]})).join('')}</div>`:''}
+function crencas(l){return l&&l.length?`<ul class="crc">${l.map(c=>`<li class="${c.sinal==='-'?'neg':''}"><b>${c.sinal==='-'?'−':'+'}</b>${esc(c.texto)}</li>`).join('')}</ul>`:''}
 function pessoas(){
  $('fil').innerHTML=GRUPOS.map(([k,n])=>`<button class="chip" id="f-${k}" aria-pressed="${filtro===k}" data-f="${k}">${n}</button>`).join('');
- const L=P.pessoas.filter(p=>filtro==='todos'||p.grupo===filtro).sort((a,b)=>b.vinculo-a.vinculo);
- $('ppl').innerHTML=L.map(p=>`<button type="button" class="np" data-p="${esc(p.id)}">${av(p)}<div style="flex:1"><h3>${esc(p.nome)}</h3><p>${esc(p.sobre)}</p>
+ const L=P.pessoas.filter(p=>filtro==='todos'||p.grupo===filtro).sort((a,b)=>a.degrau||b.degrau?a.nome.localeCompare(b.nome):b.vinculo-a.vinculo);
+ const eu=P.ficha&&P.ficha.personalidade&&filtro==='todos'?`<details class="frame" style="margin-bottom:12px"><summary><b>Personalidade do ${esc(P.ficha.nome||'Arekkusu')}</b></summary>${tracos(P.ficha.personalidade)}<p class="meta">De 0 a 100. 50 é comum; acima de 70 é marcante.</p></details>`:'';
+ $('ppl').innerHTML=eu+L.map(p=>`<button type="button" class="np" data-p="${esc(p.id)}">${av(p)}<div style="flex:1"><h3>${esc(p.nome)}</h3><p>${esc(p.sobre)}</p>
  ${barras(p)}<span class="mais">Ver o que o Arekkusu sabe ›</span></div></button>`).join('')||'<p class="empty">Ninguém neste grupo ainda.</p>';
 }
-function barras(p){return relbar('Vínculo',p.vinculo,'var(--clan)')+relbar('Agora',p.sentimento,'#4a7fc1')+(p.atracao?relbar('Queda',p.atracao,'#c2557a','Sua queda por essa pessoa (só você sabe)'):'')}
+function barras(p){return (p.degrau?`<p>${esc(p.degrau)}${p.rival?' · Rival':''}</p>`:relbar('Vínculo',p.vinculo,'var(--clan)'))+relbar('Agora',p.sentimento,'#4a7fc1')+(p.atracao?relbar('Queda',p.atracao,'#c2557a','Sua queda por essa pessoa (só você sabe)'):'')}
 function pessoa(id){
  const p=P.pessoas.find(x=>x.id===id);if(!p)return;
  const g=(GRUPOS.find(([k])=>k===p.grupo)||[0,'Outros'])[1];
  const h=p.historico||[],c=(p.conversas||[]).slice().reverse(),v=+p.vinculo||0;
  const nivel=v>=70?'muito próximos':v>=40?'próximos':v>=15?'amigáveis':v>-15?'neutros':v>-40?'distantes':'hostis';
- const resumo=`Vocês são ${nivel}. `+(c.length?`Conversaram ${c.length===1?'uma vez':c.length+' vezes'} em cena, a última no Dia ${esc(c[0].dia)}${c[0].local?` (${esc(String(c[0].local).split(' — ').pop())})`:''}.`:'Ainda não conversaram em cena.');
+ const resumo=(p.degrau?(p.ja_foram_proximos?'Já foram próximos. ':''):`Vocês são ${nivel}. `)+(c.length?`Conversaram ${c.length===1?'uma vez':c.length+' vezes'} em cena, a última no Dia ${esc(c[0].dia)}${c[0].local?` (${esc(String(c[0].local).split(' — ').pop())})`:''}.`:'Ainda não conversaram em cena.');
  const marc=(p.falas||[]).slice().sort((x,y)=>(y.dia||0)-(x.dia||0)).slice(0,3);
  const tec=(p.tecnicas_vistas||[]).slice().reverse();
  const notas=(p.notas||[]),vistos=new Set(notas.map(x=>x.texto));
@@ -2367,6 +3675,9 @@ function pessoa(id){
  ${ape.length?`<div class="apel">${ape.map(a=>`<span title="${esc(a.momento||'')}">${a.direcao==='npc_para_arekkusu'?'Chama o Arekkusu de':'Ele chama de'} <b>${esc(a.texto)}</b></span>`).join('')}</div>`:''}
  ${p.primeira_impressao?`<h3>Primeira impressão</h3><blockquote class="pri">${esc(p.primeira_impressao)}</blockquote>`:''}
  <h3>Resumo</h3><p class="desc">${resumo}</p>
+ ${p.quimica||p.chama_atencao?`<p class="meta">${p.quimica?`Química com o Arekkusu: <b>${esc(p.quimica)}</b>`:''}${p.quimica&&p.chama_atencao?' · ':''}${p.chama_atencao?`Repara em ${p.chama_atencao.map(esc).join(' e ')}`:''}</p>`:''}
+ ${p.personalidade?`<h3>Personalidade</h3>${tracos(p.personalidade)}`:''}
+ ${p.crencas&&p.crencas.length?`<h3>O que pensa</h3>${crencas(p.crencas)}`:''}
  ${!imp&&c.length?`<h3>Impressão do Arekkusu</h3><p class="empty">Ele ainda não viu essa pessoa em ação.</p>`:''}
  ${imp?`<h3>Impressão do Arekkusu</h3><div class="imp">${radarNpc(imp)}<p class="meta">${imp.bloqueada?'Ele ainda não tem noção do nível dessa pessoa.':'Palpite dele pelo que viu em cena. "?" é o que ele ainda não viu.'}</p></div>`:''}
  ${tec.length?`<h3>Técnicas que ele viu</h3><ul class="tec">${tec.map(t=>`<li><b>${esc(t.nome)}</b><small>${t.tipo?esc(t.tipo)+' · ':''}Dia ${esc(t.dia)}</small><span>${esc(t.impressao||'')}</span></li>`).join('')}</ul>`:''}
@@ -2380,6 +3691,22 @@ function pessoa(id){
 }
 function agenda(){
  const g=P.agenda;
+ const pauta=g.pauta;
+ const modes={automatico:'Automático',interativo:'Interativo',controle_jogador:'Controle do jogador'};
+ const names=Object.fromEntries((P.pessoas||[]).map(n=>[n.id,n.nome]));
+ const last=pauta?.resumo_anterior;
+ $('pauta').innerHTML=pauta?'<div class="box" style="margin-bottom:16px"><h2>Pauta do dia</h2>'+
+  '<p>'+esc(pauta.orcamento)+' turnos previstos · referência de '+esc(pauta.meta[0])+' a '+esc(pauta.meta[1])+'</p>'+
+  '<ul>'+pauta.blocos.map(b=>{
+   const time=b.hora?(b.fim?b.hora+'–'+b.fim:b.hora):'';
+   const place=b.local_nome||'';
+   const people=(b.presentes||[]).map(id=>names[id]).filter(Boolean).join(', ');
+   const turns=b.encaixe?'Dentro do bloco previsto':b.turnos===null?'Sem limite':b.turnos+' turno(s)';
+   const info=[time,place,people,modes[b.modo],turns,b.estado].filter(Boolean);
+   return '<li><b>'+esc(b.titulo)+'</b><br><small>'+info.map(esc).join(' · ')+'</small></li>';
+  }).join('')+'</ul>'+
+  (last?'<p>Dia anterior · '+esc(last.turnos_cotidianos)+' turnos cotidianos de '+esc(last.orcamento)+
+    ' previstos · '+esc(last.turnos_importantes)+' importantes</p>':'')+'</div>':'';
  $('ag').innerHTML=`<div style="display:grid;gap:16px"><div class="box"><p class="lbl">Hoje</p>${g.hoje.length?g.hoje.map(h=>`<h2 style="font-size:22px">${esc(h)}</h2>`).join(''):'<p class="empty">Nada marcado.</p>'}
  <p class="lbl" style="margin-top:14px">Próximos 7 dias</p>${g.proximos_7_dias.length?`<ul>${g.proximos_7_dias.map(x=>`<li>${esc(x.data||'')} ${esc(x.titulo||x)}</li>`).join('')}</ul>`:'<p class="empty">Nenhum evento público na semana.</p>'}</div>
  <div class="box"><h2>Missões</h2>${g.missoes.length?`<ul>${g.missoes.map(m=>`<li><b>${esc(m.titulo)}</b> · ${esc(m.estado||'')}</li>`).join('')}</ul>`:'<p class="empty">Nenhuma missão ativa.</p>'}</div>
@@ -2388,10 +3715,15 @@ function agenda(){
 }
 function caderno(){
  const c=P.caderno;
+ const ecos=P.repercussao||[];
  $('cad').innerHTML=`<div style="display:grid;gap:16px"><div class="box"><h2>Pistas sem resposta</h2>${c.pistas.length?`<ul>${c.pistas.map(x=>`<li>${esc(x.texto||x)}</li>`).join('')}</ul>`:'<p class="empty">Nenhuma pista anotada ainda.</p>'}</div>
  <div class="box"><h2>Frases marcantes</h2>${c.frases.length?c.frases.map(x=>`<blockquote>${esc(x.texto||x)}<br><small>${esc(x.quem||'')}</small></blockquote>`).join(''):'<p class="empty">As falas que ficarem na memória vão aparecer aqui.</p>'}</div></div>
  <div class="box"><h2>Reputação</h2><p class="empty" style="margin-top:0">De −100 a +100, o que cada grupo pensa do Arekkusu.</p>${c.reputacao.map(r=>r.valor==null?`<div class="rel"><span>${esc(r.grupo)}</span><span class="empty">ainda não conhece</span><output></output></div>`:relbar(esc(r.grupo),r.valor,'var(--chakra)')).join('<div style="height:10px"></div>')}</div>`;
- document.querySelectorAll('#cad .rel').forEach(e=>e.style.gridTemplateColumns='10em minmax(0,1fr) 2.4em');
+ const cl=P.clas;
+ if(cl) $('cad').insertAdjacentHTML('beforeend',`<div class="box"><h2>Clãs</h2><p class="empty" style="margin-top:0">De −100 a +100. Muda com os feitos, as confusões e a história.</p><h3>Como veem os ${esc(cl.cla)}</h3>${cl.nos_veem.map(r=>relbar(esc(r.grupo),r.valor,'var(--chakra)')).join('<div style="height:8px"></div>')}<h3 style="margin-top:14px">Como os ${esc(cl.cla)} veem os outros</h3>${cl.vemos.map(r=>relbar(esc(r.grupo),r.valor,'var(--clan)')).join('<div style="height:8px"></div>')}</div>`);
+ if(ecos.length) $('cad').insertAdjacentHTML('beforeend','<div class="box"><h2>O que Arekkusu percebeu</h2><ul>'+
+  ecos.map(e=>'<li><b>Dia '+esc(e.dia)+'</b> · '+esc(e.texto)+'</li>').join('')+'</ul></div>');
+ document.querySelectorAll('#cad .rel').forEach(e=>e.style.gridTemplateColumns='14em minmax(0,1fr) 2.4em');
 }
 function album(){
  const a=P.album,K={capas:'Abertura',momentos:'Fim do dia',conquistas:'Jutsu aprendido'};
