@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000145",
-  "gerado_em": "2026-12-14T11:04:04Z",
+  "turno": "000146",
+  "gerado_em": "2026-12-14T11:05:15Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "07:40",
+    "hora": "07:50",
     "periodo": "manha",
     "clima": "brisa morna",
     "local": {
@@ -1087,11 +1087,11 @@
       "nome": "Kaori Senju",
       "grupo": "turma",
       "sobre": "Colega de um ramo menor Senju.",
-      "sentimento": 40,
+      "sentimento": 42,
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "3, 07:30 · Academia — Sala",
+      "ultimo_encontro": "3, 07:50 · Academia — Sala",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1179,6 +1179,14 @@
           "hora": "10:34",
           "local": "Academia — Raia de treino",
           "fala": "O Ren vai me ajudar com o controle de chakra nesta tarde. E você, tem dificuldade com algum fundamento ninja?",
+          "gesto": null
+        },
+        {
+          "turno": "000146",
+          "dia": 3,
+          "hora": "07:50",
+          "local": "Academia — Sala",
+          "fala": "Arekkusu convidou Daigo e Akira para o almoço de domingo em casa, ambos vão consultar os pais, e conversou com Kaori sobre seu treino de largada.",
           "gesto": null
         }
       ]
