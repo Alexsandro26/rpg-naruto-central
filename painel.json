@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000159",
-  "gerado_em": "2026-12-14T12:10:36Z",
+  "turno": "000160",
+  "gerado_em": "2026-12-14T12:11:22Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -2803,7 +2803,7 @@
           "modo": "interativo",
           "turnos": 3,
           "fonte": "convite",
-          "estado": "pendente",
+          "estado": "aceito",
           "encaixe": "intervalo",
           "local_nome": "Academia — Pátio"
         },
