@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000146",
-  "gerado_em": "2026-12-14T11:05:15Z",
+  "turno": "000147",
+  "gerado_em": "2026-12-14T11:06:27Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "07:50",
+    "hora": "08:00",
     "periodo": "manha",
     "clima": "brisa morna",
     "local": {
@@ -1087,11 +1087,11 @@
       "nome": "Kaori Senju",
       "grupo": "turma",
       "sobre": "Colega de um ramo menor Senju.",
-      "sentimento": 42,
+      "sentimento": 44,
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "3, 07:50 · Academia — Sala",
+      "ultimo_encontro": "3, 08:00 · Academia — Sala",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1187,6 +1187,14 @@
           "hora": "07:50",
           "local": "Academia — Sala",
           "fala": "Arekkusu convidou Daigo e Akira para o almoço de domingo em casa, ambos vão consultar os pais, e conversou com Kaori sobre seu treino de largada.",
+          "gesto": null
+        },
+        {
+          "turno": "000147",
+          "dia": 3,
+          "hora": "08:00",
+          "local": "Academia — Sala",
+          "fala": "Arekkusu brincou com Kaori sobre a rivalidade, combinou competir sem desculpas e convidou a colega para o almoço de domingo. Ela ficou de consultar a mãe.",
           "gesto": null
         }
       ]
@@ -2362,6 +2370,57 @@
       "chama_atencao": [
         "coragem",
         "gentileza"
+      ],
+      "conversas": []
+    },
+    {
+      "id": "masaru",
+      "nome": "Masaru",
+      "grupo": "academia",
+      "sobre": "Sensei de elite da Academia, 42 anos; comando e estratégia.",
+      "sentimento": -4,
+      "retrato": null,
+      "descricao": "Sensei de elite da Academia, 42 anos; comando e estratégia. Severo.",
+      "ultimo_encontro": "3, 08:00 · Academia — Sala",
+      "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
+      "falas": [],
+      "notas": [],
+      "impressao": {
+        "ninjutsu": null,
+        "taijutsu": null,
+        "genjutsu": null,
+        "inteligencia": null,
+        "forca": null,
+        "velocidade": null,
+        "stamina": null,
+        "selos_de_mao": null
+      },
+      "tecnicas_vistas": [],
+      "curiosidades": [],
+      "aniversario": null,
+      "primeira_impressao": null,
+      "ligacoes": [],
+      "apelidos": [],
+      "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 20,
+        "empatia": 25,
+        "orgulho": 80,
+        "impulsividade": 15,
+        "coragem": 85,
+        "disciplina": 95,
+        "ambicao": 60,
+        "determinacao": 85,
+        "lealdade_vila": 90,
+        "fofoca": 15
+      },
+      "crencas": [],
+      "quimica": "atrito",
+      "chama_atencao": [
+        "talento",
+        "inteligência"
       ],
       "conversas": []
     },
