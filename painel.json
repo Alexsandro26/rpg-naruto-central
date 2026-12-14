@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000160",
-  "gerado_em": "2026-12-14T12:11:22Z",
+  "turno": "000161",
+  "gerado_em": "2026-12-14T12:18:11Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:40",
+    "hora": "12:45",
     "periodo": "tarde",
     "clima": "brisa morna",
     "local": {
@@ -226,10 +226,10 @@
       "nome": "Ren Akatsurugi",
       "grupo": "familia",
       "sobre": "Irmão gêmeo.",
-      "sentimento": 89,
+      "sentimento": 91,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "3, 12:30 · Academia — Pátio",
+      "ultimo_encontro": "3, 12:45 · Academia — Pátio",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -346,6 +346,14 @@
           "hora": "06:45",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu perguntou o que Ren encontrou no arquivo, brincou com o irmão e pediu para ver melhor as anotações de selos durante o café.",
+          "gesto": null
+        },
+        {
+          "turno": "000161",
+          "dia": 3,
+          "hora": "12:45",
+          "local": "Academia — Pátio",
+          "fala": "Arekkusu admitiu a Ren que se frustra por ter dificuldades com técnicas que o irmão aprende facilmente. Ren ofereceu ajuda com o controle de chakra.",
           "gesto": null
         }
       ]
