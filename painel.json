@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000142",
-  "gerado_em": "2026-12-14T10:56:31Z",
+  "turno": "000143",
+  "gerado_em": "2026-12-14T11:00:47Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,16 +10,16 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "07:15",
+    "hora": "07:30",
     "periodo": "manha",
     "clima": "brisa morna",
     "local": {
-      "id": "casa",
-      "nome": "Casa Akatsurugi",
-      "imagem": "locais/casa.webp",
+      "id": "sala",
+      "nome": "Academia — Sala",
+      "imagem": "locais/sala.webp",
       "variantes": {}
     },
-    "cena": "A casa cheira a chá e a ferro da forja ao lado. Ren arruma a mochila da Academia; Sayuri procura as chaves do hospital."
+    "cena": "Tetsuya escreve no quadro. Kaori já está sentada na frente; Daigo guardou um lugar ao lado dele; Kazuki olha para você e desvia o rosto."
   },
   "estado": {
     "chakra": {
@@ -40,11 +40,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "casa",
-      "nome": "Casa Akatsurugi",
-      "area": "Casa Akatsurugi",
+      "id": "sala",
+      "nome": "Academia — Sala",
+      "area": "Academia",
       "atual": true,
-      "imagem": "locais/casa.webp"
+      "imagem": "locais/sala.webp"
     }
   ],
   "ficha": {
@@ -229,7 +229,7 @@
       "sentimento": 89,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "3, 06:45 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -971,7 +971,7 @@
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "2, 13:30 · Academia — Pátio",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1022,7 +1022,7 @@
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "2, 13:30 · Academia — Pátio",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1083,7 +1083,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "2, 13:30 · Academia — Pátio",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1183,7 +1183,7 @@
       "sentimento": 25,
       "retrato": null,
       "descricao": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
-      "ultimo_encontro": "2, 14:45 · Konoha — Rua comercial",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1247,7 +1247,7 @@
       "sentimento": 20,
       "retrato": null,
       "descricao": "Colega Nara, cínico, inteligente e sarcástico; questiona tudo.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1298,7 +1298,7 @@
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega Aburame, reservada, curiosa e meticulosa; fala pouco e observa muito.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
@@ -1349,7 +1349,7 @@
       "sentimento": -11,
       "retrato": null,
       "descricao": "Colega Hyūga do ramo secundário. Perfeccionista, fria e elegante; acha Arekkusu indisciplinado.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Desafeto",
       "rival": false,
@@ -1400,7 +1400,7 @@
       "sentimento": -40,
       "retrato": null,
       "descricao": "Colega cujo pai morreu lutando contra ninjas da Névoa. Odeia os gêmeos por serem de Kiri; o hostil mais complexo da turma.",
-      "ultimo_encontro": "2, 13:30 · Academia — Pátio",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Desafeto",
       "rival": false,
@@ -1451,7 +1451,7 @@
       "sentimento": -37,
       "retrato": null,
       "descricao": "Colega, filho de um Chūnin veterano. Lidera o grupinho que chama os gêmeos de estrangeiros de Kiri.",
-      "ultimo_encontro": "2, 10:30 · Academia — Sala",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Desafeto",
       "rival": false,
@@ -1864,7 +1864,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "2, 13:30 · Academia — Pátio",
+      "ultimo_encontro": "3, 07:30 · Academia — Sala",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
@@ -3203,5 +3203,11 @@
         "valor": -20
       }
     ]
-  }
+  },
+  "repercussao": [
+    {
+      "dia": 3,
+      "texto": "Kaori Senju e Akira Inuzuka discutiram por discordarem sobre uma largada no pátio."
+    }
+  ]
 }
