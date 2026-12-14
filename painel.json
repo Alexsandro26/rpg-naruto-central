@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000141",
-  "gerado_em": "2026-12-14T10:55:31Z",
+  "turno": "000142",
+  "gerado_em": "2026-12-14T10:56:31Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "07:00",
+    "hora": "07:15",
     "periodo": "manha",
     "clima": "brisa morna",
     "local": {
@@ -441,7 +441,7 @@
       "sentimento": 77,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "3, 07:00 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 07:15 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Aluno de confiança",
       "rival": false,
@@ -529,6 +529,14 @@
           "hora": "07:00",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu conversou com Sayuri e Kenshin sobre o trabalho no hospital e na forja, brincou com Ren e perguntou sobre uma espada para quando for Genin.",
+          "gesto": null
+        },
+        {
+          "turno": "000142",
+          "dia": 3,
+          "hora": "07:15",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu pediu ao pai que contasse uma vergonha da infância e depois perguntou aos pais como eles se conheceram.",
           "gesto": null
         }
       ]
