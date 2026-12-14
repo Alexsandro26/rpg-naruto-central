@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000144",
-  "gerado_em": "2026-12-14T11:02:22Z",
+  "turno": "000145",
+  "gerado_em": "2026-12-14T11:04:04Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "07:30",
+    "hora": "07:40",
     "periodo": "manha",
     "clima": "brisa morna",
     "local": {
@@ -968,7 +968,7 @@
       "nome": "Daigo Akimichi",
       "grupo": "turma",
       "sobre": "Colega Akimichi, leal, gentil, bem-humorado e humilde.",
-      "sentimento": 55,
+      "sentimento": 57,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
       "ultimo_encontro": "3, 07:30 · Academia — Sala",
@@ -1019,10 +1019,10 @@
       "nome": "Akira Inuzuka",
       "grupo": "turma",
       "sobre": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "sentimento": 50,
+      "sentimento": 52,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "3, 07:30 · Academia — Sala",
+      "ultimo_encontro": "3, 07:40 · Academia — Sala",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1070,6 +1070,14 @@
           "hora": "12:15",
           "local": "Academia — Sala",
           "fala": "Claro! Qualquer dia eu vou brincar com o Kuro.",
+          "gesto": null
+        },
+        {
+          "turno": "000145",
+          "dia": 3,
+          "hora": "07:40",
+          "local": "Academia — Sala",
+          "fala": "Arekkusu conversou com Akira, Daigo e Ren antes da aula sobre a travessura de Kuro com a sandália de Tetsuya e brincou com o filhote.",
           "gesto": null
         }
       ]
