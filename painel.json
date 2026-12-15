@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000176",
-  "gerado_em": "2026-12-15T05:58:59Z",
+  "turno": "000177",
+  "gerado_em": "2026-12-15T05:59:22Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,16 +10,16 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "16:03",
+    "hora": "16:05",
     "periodo": "tarde",
     "clima": "brisa morna",
     "local": {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "imagem": "locais/territorio.webp",
+      "id": "dojo",
+      "nome": "Território Akatsurugi — Dojo",
+      "imagem": "locais/dojo.webp",
       "variantes": {}
     },
-    "cena": "Um pequeno quarteirão de casas baixas em volta de um pátio. Do dojo vêm batidas de madeira; da forja, o som do martelo de Kenshin."
+    "cena": "Espadas de madeira na parede, marcas de pés gastas no chão. Daichi não tolera conversa durante o treino."
   },
   "estado": {
     "chakra": {
@@ -42,11 +42,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
+      "id": "dojo",
+      "nome": "Território Akatsurugi — Dojo",
       "area": "Território Akatsurugi",
       "atual": true,
-      "imagem": "locais/territorio.webp"
+      "imagem": "locais/dojo.webp"
     }
   ],
   "ficha": {
@@ -231,7 +231,7 @@
       "sentimento": 94,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "3, 16:01 · Casa Akatsurugi — Jardim",
+      "ultimo_encontro": "3, 16:05 · Território Akatsurugi — Dojo",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -684,7 +684,7 @@
       "sentimento": 35,
       "retrato": null,
       "descricao": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
-      "ultimo_encontro": "3, 16:03 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "3, 16:05 · Território Akatsurugi — Dojo",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -897,7 +897,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso. Comanda o dojo.",
-      "ultimo_encontro": "3, 16:03 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "3, 16:05 · Território Akatsurugi — Dojo",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
