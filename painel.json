@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000202",
-  "gerado_em": "2026-12-15T23:07:45Z",
+  "turno": "000203",
+  "gerado_em": "2026-12-15T23:08:51Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "20:00",
+    "hora": "20:25",
     "periodo": "noite",
     "clima": "brisa morna",
     "local": {
@@ -231,7 +231,7 @@
       "sentimento": 94,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "3, 19:55 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 20:25 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -409,7 +409,7 @@
       "sentimento": 88,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "3, 19:55 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 20:25 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -495,7 +495,7 @@
       "sentimento": 77,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "3, 19:55 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 20:25 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Aluno de confiança",
       "rival": false,
@@ -3424,7 +3424,7 @@
     "pauta": {
       "energia": "descansado",
       "dia": 3,
-      "orcamento": 23,
+      "orcamento": 22,
       "meta": [
         15,
         25
@@ -3737,28 +3737,6 @@
           "parada": false,
           "editavel": true,
           "minutos_por_turno": 30,
-          "local_nome": "Casa Akatsurugi"
-        },
-        {
-          "id": "corpo_estudar",
-          "titulo": "Estudar para a próxima prova",
-          "hora": "20:00",
-          "fim": "20:25",
-          "local": "casa",
-          "presentes": [
-            "ren",
-            "sayuri",
-            "kenshin",
-            "sora"
-          ],
-          "modo": "automatico",
-          "turnos": 1,
-          "fonte": "corpo",
-          "parada": false,
-          "editavel": false,
-          "acao": "estudar",
-          "ate": "23:30",
-          "minutos_por_turno": 25,
           "local_nome": "Casa Akatsurugi"
         },
         {
