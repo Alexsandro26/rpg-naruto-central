@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000190",
-  "gerado_em": "2026-12-15T11:51:15Z",
+  "turno": "000191",
+  "gerado_em": "2026-12-15T12:17:43Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "17:20",
+    "hora": "17:25",
     "periodo": "tarde",
     "clima": "brisa morna",
     "local": {
@@ -2711,7 +2711,7 @@
       "sentimento": 26,
       "retrato": "retratos/itachi.webp",
       "descricao": "Prodígio Uchiha, capitão ANBU aos 12–13 anos. Gentil com Sasuke, distante de todos.",
-      "ultimo_encontro": "3, 17:20 · Distrito Uchiha",
+      "ultimo_encontro": "3, 17:25 · Distrito Uchiha",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -2786,6 +2786,14 @@
           "hora": "17:20",
           "local": "Distrito Uchiha",
           "fala": "Quero construir um futuro em que ninguém mais possa ameaçar minha família.",
+          "gesto": null
+        },
+        {
+          "turno": "000191",
+          "dia": 3,
+          "hora": "17:25",
+          "local": "Distrito Uchiha",
+          "fala": "Arekkusu convidou Itachi e Sasuke para o almoço de domingo às 12h na casa dos Akatsurugi. Sasuke se interessou; Itachi precisa consultar a família e seus compromissos. Depois perguntou onde encontrar Hikaru. Os irmãos sugeriram perguntar na loja de senbei da avó dele, sem confirmar sua presença.",
           "gesto": null
         }
       ]
