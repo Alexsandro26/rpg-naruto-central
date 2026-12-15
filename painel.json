@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000189",
-  "gerado_em": "2026-12-15T11:45:49Z",
+  "turno": "000190",
+  "gerado_em": "2026-12-15T11:51:15Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "17:15",
+    "hora": "17:20",
     "periodo": "tarde",
     "clima": "brisa morna",
     "local": {
@@ -2711,7 +2711,7 @@
       "sentimento": 26,
       "retrato": "retratos/itachi.webp",
       "descricao": "Prodígio Uchiha, capitão ANBU aos 12–13 anos. Gentil com Sasuke, distante de todos.",
-      "ultimo_encontro": "3, 17:15 · Distrito Uchiha",
+      "ultimo_encontro": "3, 17:20 · Distrito Uchiha",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -2778,6 +2778,14 @@
           "hora": "17:15",
           "local": "Distrito Uchiha",
           "fala": "Arekkusu respondeu que quer recuperar o que seu clã perdeu. Contou a Itachi e Sasuke a história que conhece: origem dos Akatsurugi em Kirigakure, tradição de espadas e estudos de chakra, perseguição e fuga para Konoha quando os gêmeos tinham três anos, pessoas e patrimônio deixados para trás, registros incompletos e acolhimento em Konoha.",
+          "gesto": null
+        },
+        {
+          "turno": "000190",
+          "dia": 3,
+          "hora": "17:20",
+          "local": "Distrito Uchiha",
+          "fala": "Quero construir um futuro em que ninguém mais possa ameaçar minha família.",
           "gesto": null
         }
       ]
