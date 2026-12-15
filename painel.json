@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000186",
-  "gerado_em": "2026-12-15T11:30:31Z",
+  "turno": "000187",
+  "gerado_em": "2026-12-15T11:36:59Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "16:55",
+    "hora": "17:00",
     "periodo": "tarde",
     "clima": "brisa morna",
     "local": {
@@ -2708,10 +2708,10 @@
       "nome": "Itachi Uchiha",
       "grupo": "vila",
       "sobre": "Prodígio Uchiha, capitão ANBU aos 12–13 anos.",
-      "sentimento": 23,
+      "sentimento": 26,
       "retrato": "retratos/itachi.webp",
       "descricao": "Prodígio Uchiha, capitão ANBU aos 12–13 anos. Gentil com Sasuke, distante de todos.",
-      "ultimo_encontro": "3, 16:45 · Distrito Uchiha",
+      "ultimo_encontro": "3, 17:00 · Distrito Uchiha",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -2755,7 +2755,16 @@
       "ficha_npc": {
         "nivel": 82
       },
-      "conversas": []
+      "conversas": [
+        {
+          "turno": "000187",
+          "dia": 3,
+          "hora": "17:00",
+          "local": "Distrito Uchiha",
+          "fala": "Arekkusu perguntou a Itachi sobre sua trajetória precoce como shinobi e pediu conselhos para evoluir. Conversaram sobre aprender com os erros, autocontrole e cuidar dos companheiros, com Sasuke participando.",
+          "gesto": null
+        }
+      ]
     },
     {
       "id": "mikoto",
