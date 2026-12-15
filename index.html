@@ -295,8 +295,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000198",
-  "gerado_em": "2026-12-15T14:11:04Z",
+  "turno": "000199",
+  "gerado_em": "2026-12-15T23:05:04Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -305,7 +305,7 @@ dialog::backdrop{background:#000c}
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "18:30",
+    "hora": "19:00",
     "periodo": "noite",
     "clima": "brisa morna",
     "local": {
@@ -526,7 +526,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 94,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "3, 18:20 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 19:00 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -537,6 +537,13 @@ dialog::backdrop{background:#000c}
           "texto": "Organiza os exercícios dos gêmeos num caderno e reserva espaço para anotar dificuldades.",
           "dia": 2,
           "hora": "06:09",
+          "local": "Casa Akatsurugi"
+        },
+        {
+          "tipo": "nota",
+          "texto": "Ren contou que gostaria de criar seu próprio jutsu e trabalhar ao lado do irmão após a Academia.",
+          "dia": 3,
+          "hora": "18:30",
           "local": "Casa Akatsurugi"
         }
       ],
@@ -677,6 +684,14 @@ dialog::backdrop{background:#000c}
           "hora": "12:50",
           "local": "Academia — Pátio",
           "fala": "Arekkusu abraçou Ren e agradeceu pelo apoio e pela disposição de ajudá-lo a melhorar o controle de chakra.",
+          "gesto": null
+        },
+        {
+          "turno": "000199",
+          "dia": 3,
+          "hora": "19:00",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu brincou com Ren e Sora, conversou sobre Sasuke e Itachi e prometeu ao irmão recuperar o legado do clã juntos.",
           "gesto": null
         }
       ]
@@ -882,10 +897,10 @@ dialog::backdrop{background:#000c}
       "id": "sora",
       "nome": "Sora Akatsurugi",
       "grupo": "cla",
-      "sobre": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
+      "sobre": "Primo de 8 anos na Academia, curioso e investigador.",
       "sentimento": 50,
       "retrato": null,
-      "descricao": "Primo de 8 anos na Academia, curioso e investigador; segue os gêmeos por toda parte.",
+      "descricao": "Primo de 8 anos na Academia, curioso e investigador. Filho de Kaede, mora com ela no território Akatsurugi.",
       "ultimo_encontro": "3, 18:20 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Amigo",
@@ -1270,7 +1285,7 @@ dialog::backdrop{background:#000c}
       "sobre": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
       "sentimento": 30,
       "retrato": null,
-      "descricao": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada.",
+      "descricao": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada. Mãe de Sora, mora com ele no território Akatsurugi.",
       "ultimo_encontro": "1, 17:53 · Território Akatsurugi — Memorial e arquivo",
       "historico": [],
       "degrau": "Colega",
@@ -3719,14 +3734,14 @@ dialog::backdrop{background:#000c}
           "presentes": [
             "ren",
             "sayuri",
-            "kenshin",
-            "sora"
+            "kenshin"
           ],
           "modo": "automatico",
           "turnos": 1,
           "fonte": "rotina",
           "parada": false,
           "editavel": true,
+          "minutos_por_turno": 60,
           "local_nome": "Casa Akatsurugi"
         },
         {
@@ -3735,18 +3750,13 @@ dialog::backdrop{background:#000c}
           "hora": "07:30",
           "fim": "08:00",
           "local": "vila",
-          "presentes": [
-            "teuchi",
-            "naruto",
-            "airi",
-            "emi",
-            "ren"
-          ],
+          "presentes": [],
           "modo": "automatico",
           "turnos": 1,
           "fonte": "rotina",
           "parada": false,
           "editavel": true,
+          "minutos_por_turno": 30,
           "local_nome": "Konoha — Rua comercial"
         },
         {
@@ -3756,7 +3766,6 @@ dialog::backdrop{background:#000c}
           "fim": "10:00",
           "local": "sala",
           "presentes": [
-            "tetsuya",
             "kaori",
             "daigo",
             "akira",
@@ -3767,13 +3776,22 @@ dialog::backdrop{background:#000c}
             "suzune",
             "kazuki",
             "tatsuya",
-            "masaru"
+            "hikaru",
+            "emi",
+            "goro",
+            "haru",
+            "hinako",
+            "masaru",
+            "natsuki",
+            "shinji",
+            "yuna"
           ],
           "modo": "automatico",
           "turnos": 1,
           "fonte": "academia",
           "parada": true,
           "editavel": false,
+          "minutos_por_turno": 120,
           "local_nome": "Academia — Sala"
         },
         {
@@ -3793,13 +3811,22 @@ dialog::backdrop{background:#000c}
             "airi",
             "suzune",
             "kazuki",
-            "tatsuya"
+            "tatsuya",
+            "hikaru",
+            "emi",
+            "goro",
+            "haru",
+            "hinako",
+            "natsuki",
+            "shinji",
+            "yuna"
           ],
           "modo": "automatico",
           "turnos": 1,
           "fonte": "academia",
           "parada": true,
           "editavel": false,
+          "minutos_por_turno": 120,
           "local_nome": "Academia — Sala"
         },
         {
@@ -3816,6 +3843,7 @@ dialog::backdrop{background:#000c}
           "fonte": "convite",
           "estado": "aceito",
           "encaixe": "intervalo",
+          "minutos_por_turno": 20,
           "local_nome": "Academia — Pátio"
         },
         {
@@ -3826,19 +3854,32 @@ dialog::backdrop{background:#000c}
           "local": "patio",
           "presentes": [
             "tetsuya",
-            "iruka",
             "kaori",
             "daigo",
             "akira",
             "ren",
             "kazuki",
-            "shinji"
+            "shinji",
+            "sora",
+            "hikaru",
+            "airi",
+            "ayaka",
+            "emi",
+            "goro",
+            "haru",
+            "hinako",
+            "natsuki",
+            "shuhei",
+            "suzune",
+            "tatsuya",
+            "yuna"
           ],
           "modo": "interativo",
           "turnos": 3,
           "fonte": "rotina",
           "parada": false,
           "editavel": true,
+          "minutos_por_turno": 20,
           "local_nome": "Academia — Pátio"
         },
         {
@@ -3848,21 +3889,32 @@ dialog::backdrop{background:#000c}
           "fim": "14:30",
           "local": "patio",
           "presentes": [
-            "tetsuya",
-            "iruka",
             "kaori",
             "daigo",
             "akira",
             "ren",
             "kazuki",
             "shinji",
-            "renzo"
+            "hikaru",
+            "airi",
+            "ayaka",
+            "emi",
+            "goro",
+            "haru",
+            "hinako",
+            "natsuki",
+            "renzo",
+            "shuhei",
+            "suzune",
+            "tatsuya",
+            "yuna"
           ],
           "modo": "automatico",
           "turnos": 1,
           "fonte": "academia",
           "parada": true,
           "editavel": false,
+          "minutos_por_turno": 90,
           "local_nome": "Academia — Pátio"
         },
         {
@@ -3873,14 +3925,14 @@ dialog::backdrop{background:#000c}
           "local": "casa",
           "presentes": [
             "ren",
-            "kenshin",
-            "sora"
+            "kenshin"
           ],
           "modo": "automatico",
           "turnos": 1,
           "fonte": "rotina",
           "parada": false,
           "editavel": true,
+          "minutos_por_turno": 60,
           "local_nome": "Casa Akatsurugi"
         },
         {
@@ -3897,6 +3949,7 @@ dialog::backdrop{background:#000c}
           "fonte": "rotina",
           "parada": true,
           "editavel": true,
+          "minutos_por_turno": 60,
           "local_nome": "Casa Akatsurugi — Jardim"
         },
         {
@@ -3906,21 +3959,23 @@ dialog::backdrop{background:#000c}
           "fim": "18:30",
           "local": "vila",
           "presentes": [
-            "teuchi",
-            "naruto",
             "airi",
-            "emi"
+            "emi",
+            "goro",
+            "haru",
+            "tatsuya"
           ],
           "modo": "interativo",
           "turnos": 3,
           "fonte": "rotina",
           "parada": false,
           "editavel": true,
+          "minutos_por_turno": 40,
           "local_nome": "Konoha — Rua comercial"
         },
         {
-          "id": "jantar",
-          "titulo": "Jantar em família",
+          "id": "jantar_visita",
+          "titulo": "Jantar em família com Sora",
           "hora": "18:30",
           "fim": "19:30",
           "local": "casa",
@@ -3935,6 +3990,7 @@ dialog::backdrop{background:#000c}
           "fonte": "rotina",
           "parada": true,
           "editavel": true,
+          "minutos_por_turno": 20,
           "local_nome": "Casa Akatsurugi"
         },
         {
@@ -3956,6 +4012,7 @@ dialog::backdrop{background:#000c}
           "editavel": false,
           "acao": "licao",
           "ate": "23:30",
+          "minutos_por_turno": 25,
           "local_nome": "Casa Akatsurugi"
         },
         {
@@ -3967,14 +4024,14 @@ dialog::backdrop{background:#000c}
           "presentes": [
             "ren",
             "sayuri",
-            "kenshin",
-            "sora"
+            "kenshin"
           ],
           "modo": "interativo",
           "turnos": 3,
           "fonte": "rotina",
           "parada": false,
           "editavel": true,
+          "minutos_por_turno": 30,
           "local_nome": "Casa Akatsurugi"
         },
         {
@@ -3996,6 +4053,7 @@ dialog::backdrop{background:#000c}
           "editavel": false,
           "acao": "estudar",
           "ate": "23:30",
+          "minutos_por_turno": 25,
           "local_nome": "Casa Akatsurugi"
         },
         {
@@ -4007,8 +4065,7 @@ dialog::backdrop{background:#000c}
           "presentes": [
             "ren",
             "sayuri",
-            "kenshin",
-            "sora"
+            "kenshin"
           ],
           "modo": "automatico",
           "turnos": 1,
@@ -4017,6 +4074,7 @@ dialog::backdrop{background:#000c}
           "editavel": false,
           "acao": "refletir",
           "ate": "23:59",
+          "minutos_por_turno": 10,
           "local_nome": "Casa Akatsurugi"
         },
         {
@@ -4028,14 +4086,14 @@ dialog::backdrop{background:#000c}
           "presentes": [
             "ren",
             "sayuri",
-            "kenshin",
-            "sora"
+            "kenshin"
           ],
           "modo": "automatico",
           "turnos": 1,
           "fonte": "rotina",
           "parada": true,
           "editavel": false,
+          "minutos_por_turno": 15,
           "local_nome": "Casa Akatsurugi"
         },
         {
@@ -4048,6 +4106,7 @@ dialog::backdrop{background:#000c}
           "modo": "controle_jogador",
           "turnos": null,
           "fonte": "reserva",
+          "minutos_por_turno": null,
           "local_nome": null
         }
       ],
@@ -4524,6 +4583,7 @@ function pessoa(id){
  ${!imp&&c.length?`<h3>Impressão do Arekkusu</h3><p class="empty">Ele ainda não viu essa pessoa em ação.</p>`:''}
  ${imp?`<h3>Impressão do Arekkusu</h3><div class="imp">${radarNpc(imp)}<p class="meta">${imp.bloqueada?'Ele ainda não tem noção do nível dessa pessoa.':'Palpite dele pelo que viu em cena. "?" é o que ele ainda não viu.'}</p></div>`:''}
  ${fichaNpc(p.ficha_npc,NOMES)}
+ ${p.habitos?.length?`<h3>Hábitos conhecidos</h3><ul class="cur">${p.habitos.map(x=>`<li><em>${esc(x.hora)}–${esc(x.fim)}</em>${esc(x.titulo)}</li>`).join('')}</ul>`:''}
  ${p.projetos?.length?`<h3>Projetos concluídos</h3><ul class="cur">${p.projetos.slice().reverse().map(x=>`<li><em>Dia ${esc(x.dia)}</em>${esc(x.texto)}</li>`).join('')}</ul>`:''}
  ${tec.length?`<h3>Técnicas que ele viu</h3><ul class="tec">${tec.map(t=>`<li><b>${esc(t.nome)}</b><small>${t.tipo?esc(t.tipo)+' · ':''}Dia ${esc(t.dia)}</small><span>${esc(t.impressao||'')}</span></li>`).join('')}</ul>`:''}
  ${cur.length?`<h3>Curiosidades</h3><ul class="cur">${cur.slice(0,8).map(x=>`<li><em>${esc(TIPO[x.tipo]||'Notou')}</em>${esc(x.texto)}</li>`).join('')}</ul>`:''}
