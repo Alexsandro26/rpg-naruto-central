@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000196",
-  "gerado_em": "2026-12-15T13:07:49Z",
+  "turno": "000197",
+  "gerado_em": "2026-12-15T13:41:17Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -391,10 +391,10 @@
       "nome": "Sayuri Akatsurugi",
       "grupo": "familia",
       "sobre": "Mãe, nascida Yuki.",
-      "sentimento": 86,
+      "sentimento": 88,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "3, 18:20 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 18:30 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
