@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000193",
-  "gerado_em": "2026-12-15T12:44:02Z",
+  "turno": "000194",
+  "gerado_em": "2026-12-15T13:07:08Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,16 +10,16 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "17:55",
-    "periodo": "tarde",
+    "hora": "18:10",
+    "periodo": "noite",
     "clima": "brisa morna",
     "local": {
-      "id": "distrito_uchiha",
-      "nome": "Distrito Uchiha",
-      "imagem": "locais/distrito_uchiha.webp",
+      "id": "vila",
+      "nome": "Konoha — Rua comercial",
+      "imagem": "locais/vila.webp",
       "variantes": {}
     },
-    "cena": "Casas com o leque do clã, policiais Uchiha no portão, olhares longos para quem não é da família. Sasuke treina arremesso num muro."
+    "cena": "Barracas abrindo, cheiro de caldo do Ichiraku, crianças correndo. Uma senhora puxa o neto para longe quando um menino loiro passa sozinho."
   },
   "estado": {
     "chakra": {
@@ -42,11 +42,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "distrito_uchiha",
-      "nome": "Distrito Uchiha",
-      "area": "Distrito Uchiha",
+      "id": "vila",
+      "nome": "Konoha — Rua comercial",
+      "area": "Konoha",
       "atual": true,
-      "imagem": "locais/distrito_uchiha.webp"
+      "imagem": "locais/vila.webp"
     }
   ],
   "ficha": {
@@ -1391,7 +1391,7 @@
       "sentimento": 25,
       "retrato": null,
       "descricao": "Colega Yamanaka, comunicativa, popular e vaidosa; prima mais velha da pequena Ino.",
-      "ultimo_encontro": "3, 16:30 · Konoha — Rua comercial",
+      "ultimo_encontro": "3, 18:10 · Konoha — Rua comercial",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1895,7 +1895,7 @@
       "sentimento": -20,
       "retrato": null,
       "descricao": "Colega, filha de comerciantes; espalha rumores.",
-      "ultimo_encontro": "3, 16:30 · Konoha — Rua comercial",
+      "ultimo_encontro": "3, 18:10 · Konoha — Rua comercial",
       "historico": [],
       "degrau": "Desafeto",
       "rival": false,
@@ -2632,7 +2632,7 @@
       "sentimento": 30,
       "retrato": "retratos/naruto.webp",
       "descricao": "Menino de 7 anos que a vila evita sem explicar por quê. Barulhento, solitário e teimoso.",
-      "ultimo_encontro": "3, 16:30 · Konoha — Rua comercial",
+      "ultimo_encontro": "3, 18:10 · Konoha — Rua comercial",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -3238,7 +3238,7 @@
       "sentimento": 0,
       "retrato": "retratos/teuchi.webp",
       "descricao": "Dono do Ichiraku Ramen, que alimenta quem a vila esquece.",
-      "ultimo_encontro": "3, 16:30 · Konoha — Rua comercial",
+      "ultimo_encontro": "3, 18:10 · Konoha — Rua comercial",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
