@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000162",
-  "gerado_em": "2026-12-14T12:38:01Z",
+  "turno": "000163",
+  "gerado_em": "2026-12-15T05:38:27Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:50",
+    "hora": "13:00",
     "periodo": "tarde",
     "clima": "brisa morna",
     "local": {
@@ -291,6 +291,24 @@
         "inteligência",
         "gentileza"
       ],
+      "ficha_npc": {
+        "nivel": 27.0,
+        "atributos": {
+          "ninjutsu": 30,
+          "taijutsu": 28,
+          "genjutsu": 27,
+          "inteligencia": 27,
+          "forca": 12,
+          "velocidade": 26,
+          "stamina": 24,
+          "selos_de_mao": 42
+        },
+        "forte": "selos_de_mao",
+        "fraco": "forca",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 43.0
+      },
       "conversas": [
         {
           "turno": "000026",
@@ -422,6 +440,9 @@
         "humor",
         "gentileza"
       ],
+      "ficha_npc": {
+        "nivel": 72
+      },
       "conversas": [
         {
           "turno": "000070",
@@ -498,6 +519,9 @@
         "coragem",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 75
+      },
       "conversas": [
         {
           "turno": "000043",
@@ -613,6 +637,24 @@
         "coragem",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 10.0,
+        "atributos": {
+          "ninjutsu": 12,
+          "taijutsu": 10,
+          "genjutsu": 9,
+          "inteligencia": 25,
+          "forca": 2,
+          "velocidade": 9,
+          "stamina": 8,
+          "selos_de_mao": 5
+        },
+        "forte": "inteligencia",
+        "fraco": "forca",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 14.0
+      },
       "conversas": [
         {
           "turno": "000076",
@@ -681,6 +723,24 @@
         "força",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 50.0,
+        "atributos": {
+          "ninjutsu": 49,
+          "taijutsu": 65,
+          "genjutsu": 35,
+          "inteligencia": 47,
+          "forca": 53,
+          "velocidade": 51,
+          "stamina": 50,
+          "selos_de_mao": 50
+        },
+        "forte": "taijutsu",
+        "fraco": "genjutsu",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 53.0
+      },
       "conversas": []
     },
     {
@@ -732,6 +792,24 @@
         "mistério",
         "humor"
       ],
+      "ficha_npc": {
+        "nivel": 38.0,
+        "atributos": {
+          "ninjutsu": 53,
+          "taijutsu": 35,
+          "genjutsu": 41,
+          "inteligencia": 39,
+          "forca": 23,
+          "velocidade": 38,
+          "stamina": 38,
+          "selos_de_mao": 37
+        },
+        "forte": "ninjutsu",
+        "fraco": "forca",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 42.0
+      },
       "conversas": []
     },
     {
@@ -858,6 +936,9 @@
         "força",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 72
+      },
       "conversas": [
         {
           "turno": "000053",
@@ -1028,6 +1109,26 @@
         "gentileza",
         "coragem"
       ],
+      "ficha_npc": {
+        "nivel": 23.0,
+        "atributos": {
+          "ninjutsu": 20,
+          "taijutsu": 26,
+          "genjutsu": 24,
+          "inteligencia": 23,
+          "forca": 38,
+          "velocidade": 8,
+          "stamina": 23,
+          "selos_de_mao": 22
+        },
+        "forte": "forca",
+        "fraco": "velocidade",
+        "jutsus": {
+          "expansao_akimichi": 20
+        },
+        "mudanca_mes": 0.0,
+        "formatura": 36.0
+      },
       "conversas": []
     },
     {
@@ -1079,6 +1180,26 @@
         "coragem",
         "humor"
       ],
+      "ficha_npc": {
+        "nivel": 24.0,
+        "atributos": {
+          "ninjutsu": 24,
+          "taijutsu": 24,
+          "genjutsu": 23,
+          "inteligencia": 9,
+          "forca": 21,
+          "velocidade": 39,
+          "stamina": 27,
+          "selos_de_mao": 25
+        },
+        "forte": "velocidade",
+        "fraco": "inteligencia",
+        "jutsus": {
+          "shikyaku_kuro": 20
+        },
+        "mudanca_mes": 0.0,
+        "formatura": 38.0
+      },
       "conversas": [
         {
           "turno": "000032",
@@ -1148,6 +1269,26 @@
         "talento",
         "força"
       ],
+      "ficha_npc": {
+        "nivel": 26.0,
+        "atributos": {
+          "ninjutsu": 41,
+          "taijutsu": 25,
+          "genjutsu": 11,
+          "inteligencia": 23,
+          "forca": 29,
+          "velocidade": 27,
+          "stamina": 26,
+          "selos_de_mao": 26
+        },
+        "forte": "ninjutsu",
+        "fraco": "genjutsu",
+        "jutsus": {
+          "doton_estilhacos": 25
+        },
+        "mudanca_mes": 0.0,
+        "formatura": 41.0
+      },
       "conversas": [
         {
           "turno": "000011",
@@ -1277,6 +1418,26 @@
         "aparência",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 21.0,
+        "atributos": {
+          "ninjutsu": 36,
+          "taijutsu": 21,
+          "genjutsu": 20,
+          "inteligencia": 18,
+          "forca": 6,
+          "velocidade": 24,
+          "stamina": 22,
+          "selos_de_mao": 21
+        },
+        "forte": "ninjutsu",
+        "fraco": "forca",
+        "jutsus": {
+          "shintenshin": 18
+        },
+        "mudanca_mes": 0.0,
+        "formatura": 34.0
+      },
       "conversas": []
     },
     {
@@ -1328,6 +1489,26 @@
         "inteligência",
         "mistério"
       ],
+      "ficha_npc": {
+        "nivel": 23.0,
+        "atributos": {
+          "ninjutsu": 24,
+          "taijutsu": 23,
+          "genjutsu": 23,
+          "inteligencia": 38,
+          "forca": 22,
+          "velocidade": 20,
+          "stamina": 8,
+          "selos_de_mao": 26
+        },
+        "forte": "inteligencia",
+        "fraco": "stamina",
+        "jutsus": {
+          "kagemane": 22
+        },
+        "mudanca_mes": 0.0,
+        "formatura": 37.0
+      },
       "conversas": []
     },
     {
@@ -1379,6 +1560,26 @@
         "inteligência",
         "mistério"
       ],
+      "ficha_npc": {
+        "nivel": 23.0,
+        "atributos": {
+          "ninjutsu": 38,
+          "taijutsu": 26,
+          "genjutsu": 24,
+          "inteligencia": 23,
+          "forca": 23,
+          "velocidade": 8,
+          "stamina": 22,
+          "selos_de_mao": 20
+        },
+        "forte": "ninjutsu",
+        "fraco": "velocidade",
+        "jutsus": {
+          "kikaichu": 23
+        },
+        "mudanca_mes": 0.0,
+        "formatura": 37.0
+      },
       "conversas": []
     },
     {
@@ -1430,6 +1631,26 @@
         "talento",
         "inteligência"
       ],
+      "ficha_npc": {
+        "nivel": 27.0,
+        "atributos": {
+          "ninjutsu": 12,
+          "taijutsu": 42,
+          "genjutsu": 24,
+          "inteligencia": 30,
+          "forca": 28,
+          "velocidade": 27,
+          "stamina": 27,
+          "selos_de_mao": 26
+        },
+        "forte": "taijutsu",
+        "fraco": "ninjutsu",
+        "jutsus": {
+          "juken": 26
+        },
+        "mudanca_mes": 0.0,
+        "formatura": 42.0
+      },
       "conversas": []
     },
     {
@@ -1481,6 +1702,24 @@
         "força",
         "coragem"
       ],
+      "ficha_npc": {
+        "nivel": 22.0,
+        "atributos": {
+          "ninjutsu": 21,
+          "taijutsu": 37,
+          "genjutsu": 7,
+          "inteligencia": 19,
+          "forca": 25,
+          "velocidade": 23,
+          "stamina": 22,
+          "selos_de_mao": 22
+        },
+        "forte": "taijutsu",
+        "fraco": "genjutsu",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 36.0
+      },
       "conversas": []
     },
     {
@@ -1532,6 +1771,24 @@
         "força",
         "aparência"
       ],
+      "ficha_npc": {
+        "nivel": 22.0,
+        "atributos": {
+          "ninjutsu": 22,
+          "taijutsu": 37,
+          "genjutsu": 22,
+          "inteligencia": 7,
+          "forca": 21,
+          "velocidade": 19,
+          "stamina": 25,
+          "selos_de_mao": 23
+        },
+        "forte": "taijutsu",
+        "fraco": "inteligencia",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 34.0
+      },
       "conversas": []
     },
     {
@@ -1583,6 +1840,24 @@
         "força",
         "humor"
       ],
+      "ficha_npc": {
+        "nivel": 20.0,
+        "atributos": {
+          "ninjutsu": 20,
+          "taijutsu": 19,
+          "genjutsu": 17,
+          "inteligencia": 23,
+          "forca": 35,
+          "velocidade": 5,
+          "stamina": 21,
+          "selos_de_mao": 20
+        },
+        "forte": "forca",
+        "fraco": "velocidade",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 30.0
+      },
       "conversas": []
     },
     {
@@ -1639,6 +1914,24 @@
         "aparência",
         "mistério"
       ],
+      "ficha_npc": {
+        "nivel": 17.0,
+        "atributos": {
+          "ninjutsu": 18,
+          "taijutsu": 2,
+          "genjutsu": 17,
+          "inteligencia": 32,
+          "forca": 17,
+          "velocidade": 16,
+          "stamina": 14,
+          "selos_de_mao": 20
+        },
+        "forte": "inteligencia",
+        "fraco": "taijutsu",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 27.0
+      },
       "conversas": []
     },
     {
@@ -1690,6 +1983,24 @@
         "talento",
         "força"
       ],
+      "ficha_npc": {
+        "nivel": 21.0,
+        "atributos": {
+          "ninjutsu": 22,
+          "taijutsu": 21,
+          "genjutsu": 21,
+          "inteligencia": 20,
+          "forca": 18,
+          "velocidade": 36,
+          "stamina": 24,
+          "selos_de_mao": 6
+        },
+        "forte": "velocidade",
+        "fraco": "selos_de_mao",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 33.0
+      },
       "conversas": []
     },
     {
@@ -1741,6 +2052,24 @@
         "humor",
         "gentileza"
       ],
+      "ficha_npc": {
+        "nivel": 18.0,
+        "atributos": {
+          "ninjutsu": 18,
+          "taijutsu": 18,
+          "genjutsu": 17,
+          "inteligencia": 3,
+          "forca": 15,
+          "velocidade": 21,
+          "stamina": 33,
+          "selos_de_mao": 19
+        },
+        "forte": "stamina",
+        "fraco": "inteligencia",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 28.0
+      },
       "conversas": []
     },
     {
@@ -1792,6 +2121,24 @@
         "gentileza",
         "inteligência"
       ],
+      "ficha_npc": {
+        "nivel": 19.0,
+        "atributos": {
+          "ninjutsu": 16,
+          "taijutsu": 22,
+          "genjutsu": 20,
+          "inteligencia": 19,
+          "forca": 4,
+          "velocidade": 19,
+          "stamina": 18,
+          "selos_de_mao": 34
+        },
+        "forte": "selos_de_mao",
+        "fraco": "forca",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 31.0
+      },
       "conversas": []
     },
     {
@@ -1843,6 +2190,24 @@
         "inteligência",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 19.0,
+        "atributos": {
+          "ninjutsu": 18,
+          "taijutsu": 4,
+          "genjutsu": 16,
+          "inteligencia": 34,
+          "forca": 22,
+          "velocidade": 20,
+          "stamina": 19,
+          "selos_de_mao": 19
+        },
+        "forte": "inteligencia",
+        "fraco": "taijutsu",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 31.0
+      },
       "conversas": []
     },
     {
@@ -1894,6 +2259,24 @@
         "gentileza",
         "coragem"
       ],
+      "ficha_npc": {
+        "nivel": 20.0,
+        "atributos": {
+          "ninjutsu": 23,
+          "taijutsu": 21,
+          "genjutsu": 20,
+          "inteligencia": 20,
+          "forca": 5,
+          "velocidade": 35,
+          "stamina": 19,
+          "selos_de_mao": 17
+        },
+        "forte": "velocidade",
+        "fraco": "forca",
+        "jutsus": {},
+        "mudanca_mes": 0.0,
+        "formatura": 32.0
+      },
       "conversas": []
     },
     {
@@ -1945,6 +2328,9 @@
         "gentileza",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 52
+      },
       "conversas": [
         {
           "turno": "000019",
@@ -2013,6 +2399,9 @@
         "gentileza",
         "coragem"
       ],
+      "ficha_npc": {
+        "nivel": 48
+      },
       "conversas": []
     },
     {
@@ -2064,6 +2453,9 @@
         "mistério",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 62
+      },
       "conversas": []
     },
     {
@@ -2115,6 +2507,9 @@
         "gentileza",
         "talento"
       ],
+      "ficha_npc": {
+        "nivel": 82
+      },
       "conversas": []
     },
     {
@@ -2166,6 +2561,9 @@
         "talento",
         "força"
       ],
+      "ficha_npc": {
+        "nivel": 15
+      },
       "conversas": []
     },
     {
@@ -2217,6 +2615,9 @@
         "coragem",
         "força"
       ],
+      "ficha_npc": {
+        "nivel": 12
+      },
       "conversas": [
         {
           "turno": "000035",
@@ -2293,6 +2694,9 @@
         "gentileza",
         "inteligência"
       ],
+      "ficha_npc": {
+        "nivel": 82
+      },
       "conversas": []
     },
     {
@@ -2395,6 +2799,9 @@
         "coragem",
         "gentileza"
       ],
+      "ficha_npc": {
+        "nivel": 84
+      },
       "conversas": []
     },
     {
@@ -2446,6 +2853,63 @@
         "talento",
         "inteligência"
       ],
+      "ficha_npc": {
+        "nivel": 70
+      },
+      "conversas": []
+    },
+    {
+      "id": "renzo",
+      "nome": "Renzō",
+      "grupo": "academia",
+      "sobre": "Espadachim viajante, 36 anos.",
+      "sentimento": 1,
+      "retrato": null,
+      "descricao": "Espadachim viajante, 36 anos. Ensina defesa contra armas na Academia, com lâminas de treino, desvios e desarmes.",
+      "ultimo_encontro": "3, 13:00 · Academia — Pátio",
+      "historico": [],
+      "degrau": "Conhecido",
+      "rival": false,
+      "falas": [],
+      "notas": [],
+      "impressao": {
+        "ninjutsu": null,
+        "taijutsu": null,
+        "genjutsu": null,
+        "inteligencia": null,
+        "forca": null,
+        "velocidade": null,
+        "stamina": null,
+        "selos_de_mao": null
+      },
+      "tecnicas_vistas": [],
+      "curiosidades": [],
+      "aniversario": null,
+      "primeira_impressao": null,
+      "ligacoes": [],
+      "apelidos": [],
+      "impressao_indefinida": "?",
+      "personalidade": {
+        "sociabilidade": 50,
+        "empatia": 50,
+        "orgulho": 40,
+        "impulsividade": 60,
+        "coragem": 80,
+        "disciplina": 45,
+        "ambicao": 40,
+        "determinacao": 65,
+        "lealdade_vila": 30,
+        "fofoca": 40
+      },
+      "crencas": [],
+      "quimica": "neutros",
+      "chama_atencao": [
+        "talento",
+        "coragem"
+      ],
+      "ficha_npc": {
+        "nivel": 65
+      },
       "conversas": []
     },
     {
@@ -2497,6 +2961,9 @@
         "coragem",
         "humor"
       ],
+      "ficha_npc": {
+        "nivel": 72
+      },
       "conversas": []
     },
     {
@@ -2701,6 +3168,26 @@
         "coragem",
         "humor"
       ],
+      "ficha_npc": {
+        "nivel": 25.0,
+        "atributos": {
+          "ninjutsu": 25,
+          "taijutsu": 24,
+          "genjutsu": 22,
+          "inteligencia": 28,
+          "forca": 10,
+          "velocidade": 40,
+          "stamina": 26,
+          "selos_de_mao": 25
+        },
+        "forte": "velocidade",
+        "fraco": "forca",
+        "jutsus": {
+          "katon_gokakyu": 24
+        },
+        "mudanca_mes": 0.0,
+        "formatura": 40.0
+      },
       "conversas": []
     }
   ],
@@ -2848,7 +3335,7 @@
         },
         {
           "id": "aula_1300",
-          "titulo": "Kenjutsu",
+          "titulo": "Defesa contra armas",
           "hora": "13:00",
           "fim": "14:30",
           "local": "patio",
