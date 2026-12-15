@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000201",
-  "gerado_em": "2026-12-15T23:07:00Z",
+  "turno": "000202",
+  "gerado_em": "2026-12-15T23:07:45Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "19:55",
+    "hora": "20:00",
     "periodo": "noite",
     "clima": "brisa morna",
     "local": {
