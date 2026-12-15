@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000200",
-  "gerado_em": "2026-12-15T23:05:46Z",
+  "turno": "000201",
+  "gerado_em": "2026-12-15T23:07:00Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "19:30",
+    "hora": "19:55",
     "periodo": "noite",
     "clima": "brisa morna",
     "local": {
@@ -231,7 +231,7 @@
       "sentimento": 94,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "3, 19:00 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 19:55 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -409,7 +409,7 @@
       "sentimento": 88,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "3, 18:30 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 19:55 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -495,7 +495,7 @@
       "sentimento": 77,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "3, 18:20 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 19:55 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Aluno de confiança",
       "rival": false,
@@ -3699,10 +3699,10 @@
           "local_nome": "Casa Akatsurugi"
         },
         {
-          "id": "corpo_licao",
-          "titulo": "Fazer a lição de casa",
+          "id": "corpo_tarefa",
+          "titulo": "Tomar conta do Sora",
           "hora": "19:30",
-          "fim": "19:55",
+          "fim": "19:50",
           "local": "casa",
           "presentes": [
             "ren",
@@ -3715,9 +3715,9 @@
           "fonte": "corpo",
           "parada": false,
           "editavel": false,
-          "acao": "licao",
-          "ate": "23:30",
-          "minutos_por_turno": 25,
+          "acao": "tarefa",
+          "ate": "20:30",
+          "minutos_por_turno": 20,
           "local_nome": "Casa Akatsurugi"
         },
         {
