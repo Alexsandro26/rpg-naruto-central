@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000203",
-  "gerado_em": "2026-12-15T23:08:51Z",
+  "turno": "000204",
+  "gerado_em": "2026-12-15T23:32:35Z",
   "capitulo": 1,
   "agora": {
     "dia": 3,
@@ -10,7 +10,7 @@
     "data_texto": "3 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "20:25",
+    "hora": "21:20",
     "periodo": "noite",
     "clima": "brisa morna",
     "local": {
@@ -409,7 +409,7 @@
       "sentimento": 88,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "3, 20:25 · Casa Akatsurugi",
+      "ultimo_encontro": "3, 21:20 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -483,6 +483,14 @@
           "hora": "16:08",
           "local": "Hospital de Konoha",
           "fala": "Mãe, posso treinar Kenjutsu regularmente no dojo com o Daichi depois das aulas?",
+          "gesto": null
+        },
+        {
+          "turno": "000204",
+          "dia": 3,
+          "hora": "21:20",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu brincou de imitações com Ren e Sora, conversou com os pais sobre o carinho entre eles, abraçou os pais e disse que os ama.",
           "gesto": null
         }
       ]
@@ -3424,7 +3432,7 @@
     "pauta": {
       "energia": "descansado",
       "dia": 3,
-      "orcamento": 22,
+      "orcamento": 21,
       "meta": [
         15,
         25
@@ -3695,28 +3703,6 @@
           "fonte": "rotina",
           "parada": true,
           "editavel": true,
-          "minutos_por_turno": 20,
-          "local_nome": "Casa Akatsurugi"
-        },
-        {
-          "id": "corpo_tarefa",
-          "titulo": "Tomar conta do Sora",
-          "hora": "19:30",
-          "fim": "19:50",
-          "local": "casa",
-          "presentes": [
-            "ren",
-            "sayuri",
-            "kenshin",
-            "sora"
-          ],
-          "modo": "automatico",
-          "turnos": 1,
-          "fonte": "corpo",
-          "parada": false,
-          "editavel": false,
-          "acao": "tarefa",
-          "ate": "20:30",
           "minutos_por_turno": 20,
           "local_nome": "Casa Akatsurugi"
         },
