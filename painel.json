@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000231",
-  "gerado_em": "2026-12-16T04:29:51Z",
+  "turno": "000232",
+  "gerado_em": "2026-12-16T04:32:35Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:00",
+    "hora": "15:05",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
@@ -3425,7 +3425,7 @@
       "sentimento": 12,
       "retrato": null,
       "descricao": "Colega Uchiha, filho de um policial da Polícia Militar e neto da dona da loja de senbei do distrito. Alegre, competitivo e provocador, ótimo com shuriken. Trata Sasuke como irmão mais novo.",
-      "ultimo_encontro": "4, 12:45 · Academia — Pátio",
+      "ultimo_encontro": "4, 15:05 · Konoha — Rua comercial",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
@@ -3493,6 +3493,14 @@
           "hora": "12:45",
           "local": "Academia — Pátio",
           "fala": "No almoço, os amigos conversaram sobre missões e equipes Genin. Arekkusu escolheu Ren e Daigo, mas valorizou todos, brincou com Akira e desafiou Kaori amistosamente. Disse a Hikaru que confiaria nele como líder, mas também deseja liderar uma equipe.",
+          "gesto": null
+        },
+        {
+          "turno": "000232",
+          "dia": 4,
+          "hora": "15:05",
+          "local": "Konoha — Rua comercial",
+          "fala": "Arekkusu provoca Hikaru amistosamente sobre a futura revanche de shuriken, lembrando o empate anterior.",
           "gesto": null
         }
       ]
