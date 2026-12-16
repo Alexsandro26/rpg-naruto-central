@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000216",
-  "gerado_em": "2026-12-16T01:35:38Z",
+  "turno": "000217",
+  "gerado_em": "2026-12-16T02:31:21Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:30",
+    "hora": "11:10",
     "periodo": "manha",
     "clima": "céu limpo",
     "local": {
@@ -35,29 +35,7 @@
   },
   "foco": null,
   "carta": null,
-  "teste": {
-    "turno": "000216",
-    "acao": "Academia teste",
-    "parametro": "Ninjutsu",
-    "dados": [
-      3,
-      3
-    ],
-    "bonus": {
-      "parametro": 3,
-      "preparo": 0,
-      "trunfo": 0
-    },
-    "total": 9,
-    "alvo": 10,
-    "contra": "Dificuldade",
-    "sucesso": false,
-    "chance": 58.33,
-    "porque": [
-      "Atributo usado: ninjutsu",
-      "Dificuldade: 10"
-    ]
-  },
+  "teste": null,
   "momentos": [],
   "missoes": [],
   "locais": [
@@ -2395,7 +2373,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "4, 10:30 · Academia — Sala",
+      "ultimo_encontro": "4, 11:10 · Academia — Sala",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
@@ -2454,6 +2432,14 @@
           "hora": "10:55",
           "local": "Academia — Sala",
           "fala": "Arekkusu pediu orientação a Tetsuya para melhorar o controle de chakra e a liberação de Genjutsu após a falha no exercício.",
+          "gesto": null
+        },
+        {
+          "turno": "000217",
+          "dia": 4,
+          "hora": "11:10",
+          "local": "Academia — Sala",
+          "fala": "Arekkusu conversou com Tetsuya sobre controle de chakra, redução de selos, selos com uma mão e combinação de Kenjutsu e Ninjutsu; anotou possibilidades para explorar futuramente. Conversou com amigos sobre equilibrar treino e lazer e propôs esconde-esconde no domingo.",
           "gesto": null
         }
       ]
