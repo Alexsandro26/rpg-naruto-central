@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000246",
-  "gerado_em": "2026-12-16T10:04:01Z",
+  "turno": "000247",
+  "gerado_em": "2026-12-16T10:10:48Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "17:10",
+    "hora": "17:15",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
@@ -229,7 +229,7 @@
       "sentimento": 89,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "4, 17:10 · Casa Akatsurugi",
+      "ultimo_encontro": "4, 17:15 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -419,6 +419,14 @@
           "hora": "17:10",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu mostra a Ren o planejamento de longo prazo sugerido por Daichi para integrar Kenjutsu e Ninjutsu, compara com os estudos de selos do irmão, agradece o elogio pela prova e pergunta com carinho se está tudo bem, pois o percebeu quieto.",
+          "gesto": null
+        },
+        {
+          "turno": "000247",
+          "dia": 4,
+          "hora": "17:15",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu tranquiliza Ren, dizendo que não precisa descobrir seu futuro agora e que ambos têm tempo para crescer juntos. Abraça o irmão de lado e brinca que serão uma dupla incrível.",
           "gesto": null
         }
       ]
