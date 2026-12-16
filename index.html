@@ -296,8 +296,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000264",
-  "gerado_em": "2026-12-16T11:32:53Z",
+  "turno": "000265",
+  "gerado_em": "2026-12-16T11:43:58Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -306,7 +306,7 @@ dialog::backdrop{background:#000c}
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "06:30",
+    "hora": "06:40",
     "periodo": "manha",
     "clima": "céu limpo",
     "local": {
@@ -332,29 +332,7 @@ dialog::backdrop{background:#000c}
   "foco": null,
   "carta": null,
   "teste": null,
-  "momentos": [
-    {
-      "tipo": "fim_do_dia",
-      "turno": "000264",
-      "dia": 4,
-      "titulo": "Fim do dia 4",
-      "mudancas": [
-        {
-          "quem": "Selos de mão",
-          "texto": "+2 marcas"
-        },
-        {
-          "quem": "Ninjutsu",
-          "texto": "+2 marcas"
-        },
-        {
-          "quem": "Taijutsu",
-          "texto": "+2 marcas"
-        }
-      ],
-      "frase": null
-    }
-  ],
+  "momentos": [],
   "missoes": [],
   "locais": [
     {
@@ -809,7 +787,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 86,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "5, 06:30 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 06:40 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -923,6 +901,14 @@ dialog::backdrop{background:#000c}
           "hora": "19:10",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu pergunta a Sayuri e Kenshin quais são os planos deles para o fim de semana e se terão algum tempo livre para descansar ou fazer algo de que gostem.",
+          "gesto": null
+        },
+        {
+          "turno": "000265",
+          "dia": 5,
+          "hora": "06:40",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu agradeceu à mãe pelo elogio, falou sobre sua evolução, a vontade de melhorar nos testes e brincou com Ren durante o café.",
           "gesto": null
         }
       ]
@@ -4088,13 +4074,13 @@ dialog::backdrop{background:#000c}
           "local_nome": "Academia — Pátio"
         },
         {
-          "id": "convite_shuhei",
-          "titulo": "Shūhei Nara quer falar com você",
+          "id": "convite_daigo",
+          "titulo": "Daigo Akimichi quer falar com você",
           "hora": "12:00",
           "fim": "13:00",
           "local": "patio",
           "presentes": [
-            "shuhei"
+            "daigo"
           ],
           "modo": "interativo",
           "turnos": 3,
@@ -4194,23 +4180,6 @@ dialog::backdrop{background:#000c}
           "local_nome": "Casa Akatsurugi"
         },
         {
-          "id": "convite_yuna",
-          "titulo": "Yūna Ishida quer falar com você",
-          "hora": "15:00",
-          "fim": "15:20",
-          "local": "rio",
-          "presentes": [
-            "yuna"
-          ],
-          "modo": "interativo",
-          "turnos": 3,
-          "fonte": "convite",
-          "estado": "pendente",
-          "encaixe": "habito_yuna_900",
-          "minutos_por_turno": 6,
-          "local_nome": "Konoha — Margem do rio"
-        },
-        {
           "id": "tecnicas_sexta",
           "titulo": "Prática de Kai, Katon e selos",
           "hora": "15:30",
@@ -4226,6 +4195,23 @@ dialog::backdrop{background:#000c}
           "editavel": true,
           "minutos_por_turno": 60,
           "local_nome": "Casa Akatsurugi — Jardim"
+        },
+        {
+          "id": "convite_kazuki",
+          "titulo": "Kazuki Moriyama quer falar com você",
+          "hora": "16:30",
+          "fim": "18:30",
+          "local": "vila",
+          "presentes": [
+            "kazuki"
+          ],
+          "modo": "interativo",
+          "turnos": 3,
+          "fonte": "convite",
+          "estado": "pendente",
+          "encaixe": "livre",
+          "minutos_por_turno": 40,
+          "local_nome": "Konoha — Rua comercial"
         },
         {
           "id": "livre",
