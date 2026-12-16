@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000242",
-  "gerado_em": "2026-12-16T10:00:09Z",
+  "turno": "000243",
+  "gerado_em": "2026-12-16T10:00:56Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,16 +10,16 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "16:57",
+    "hora": "17:00",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "imagem": "locais/territorio.webp",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "imagem": "locais/casa.webp",
       "variantes": {}
     },
-    "cena": "Um pequeno quarteirão de casas baixas em volta de um pátio, com o dojo e a forja do clã de um lado."
+    "cena": "A casa cheira a chá e a ferro da forja ao lado. Mochilas, sandálias e rolos de estudo se espalham pela entrada."
   },
   "estado": {
     "chakra": {
@@ -40,11 +40,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "territorio",
-      "nome": "Território Akatsurugi — Pátio do clã",
-      "area": "Território Akatsurugi",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "area": "Casa Akatsurugi",
       "atual": true,
-      "imagem": "locais/territorio.webp"
+      "imagem": "locais/casa.webp"
     }
   ],
   "ficha": {
@@ -229,7 +229,7 @@
       "sentimento": 89,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "4, 16:35 · Território Akatsurugi — Dojo",
+      "ultimo_encontro": "4, 17:00 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -423,7 +423,7 @@
       "sentimento": 86,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "4, 15:25 · Casa Akatsurugi",
+      "ultimo_encontro": "4, 17:00 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -517,7 +517,7 @@
       "sentimento": 76,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "4, 16:57 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "4, 17:00 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Aluno de confiança",
       "rival": false,
