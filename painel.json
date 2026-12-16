@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000232",
-  "gerado_em": "2026-12-16T04:32:35Z",
+  "turno": "000233",
+  "gerado_em": "2026-12-16T04:37:59Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:05",
+    "hora": "15:10",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
@@ -1123,7 +1123,7 @@
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "4, 13:10 · Academia — Pátio",
+      "ultimo_encontro": "4, 15:10 · Konoha — Rua comercial",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1191,6 +1191,14 @@
           "hora": "14:40",
           "local": "Academia — Pátio",
           "fala": "Arekkusu conversou com os amigos e sugeriu visitar a churrascaria da família de Daigo no sábado após a Academia. Daigo ficou de consultar o pai antes de confirmar.",
+          "gesto": null
+        },
+        {
+          "turno": "000233",
+          "dia": 4,
+          "hora": "15:10",
+          "local": "Konoha — Rua comercial",
+          "fala": "Arekkusu conversa com Daigo sobre o churrasco de sábado na churrascaria Akimichi, lembra que ainda precisam confirmar os detalhes e pergunta como serão os preparativos.",
           "gesto": null
         }
       ]
