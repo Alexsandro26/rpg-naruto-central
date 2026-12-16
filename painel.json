@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000240",
-  "gerado_em": "2026-12-16T09:57:04Z",
+  "turno": "000241",
+  "gerado_em": "2026-12-16T09:58:33Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "16:50",
+    "hora": "16:55",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
@@ -942,7 +942,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso. Comanda o dojo.",
-      "ultimo_encontro": "4, 16:50 · Território Akatsurugi — Dojo",
+      "ultimo_encontro": "4, 16:55 · Território Akatsurugi — Dojo",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
@@ -1025,6 +1025,14 @@
           "hora": "16:50",
           "local": "Território Akatsurugi — Dojo",
           "fala": "Arekkusu declara que quer desenvolver um estilo próprio de espada reconhecido em todo o mundo shinobi e pergunta se esse projeto levará muitos anos.",
+          "gesto": null
+        },
+        {
+          "turno": "000241",
+          "dia": 4,
+          "hora": "16:55",
+          "local": "Território Akatsurugi — Dojo",
+          "fala": "Arekkusu pergunta a Daichi como era seu estilo de combate quando atuava como Jōnin, quais fundamentos privilegiava e como adaptava sua espada às missões.",
           "gesto": null
         }
       ]
