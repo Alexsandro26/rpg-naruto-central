@@ -157,7 +157,7 @@ dialog::backdrop{background:#000c}
 .pf .foto{background:radial-gradient(circle at 50% 30%,#3a1018,#120709 75%);display:grid;place-items:center;min-height:320px;position:relative}
 .pf .foto img{width:100%;height:100%;object-fit:cover;object-position:50% 15%;position:absolute;inset:0}
 .pf .foto .ini{font-family:"Dela Gothic One",sans-serif;font-size:64px;color:#ffffff55}
-.pf .corpo{padding:22px 24px;overflow:auto}
+.pf .corpo{padding:22px 24px;overflow:auto;max-height:92vh}
 .pf h2{font-size:30px;margin:0}
 .pf .grp{display:inline-block;margin:6px 0 12px;border:1px solid var(--gold);color:var(--gold);border-radius:999px;padding:2px 12px;font-size:13px}
 .pf h3{color:var(--gold);font-size:15px;letter-spacing:.03em;margin:20px 0 8px;border-bottom:1px solid #c8a66a44;padding-bottom:4px}
@@ -180,7 +180,7 @@ dialog::backdrop{background:#000c}
 .talk small{color:var(--mut);display:block;font-size:12px}
 .talk q{font-family:"Shippori Mincho B1",serif}
 .pf .x{position:absolute;right:10px;left:auto;top:10px;z-index:2;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:#000a;color:#fff;font-size:22px;cursor:pointer}
-@media(max-width:700px){.pf{grid-template-columns:1fr;overflow:auto}.pf .corpo{overflow:visible}.pf .foto{min-height:260px}}
+@media(max-width:700px){.pf{grid-template-columns:1fr;overflow:auto}.pf .corpo{overflow:visible;max-height:none}.pf .foto{min-height:260px}}
 .dlg-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:12px}
 .abre{aspect-ratio:16/9;width:100%;border-radius:16px;overflow:hidden;position:relative;background:#0b0b0f;color:#fff;display:grid;place-items:center;text-align:center}
 .abre .sun{position:absolute;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#c2253b 0 55%,#8e1b2b 56% 100%);left:50%;top:50%;transform:translate(-50%,-50%) scale(.2);opacity:0;transition:transform 1.4s cubic-bezier(.2,.8,.2,1),opacity 1s}
@@ -295,8 +295,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000221",
-  "gerado_em": "2026-12-16T02:52:54Z",
+  "turno": "000222",
+  "gerado_em": "2026-12-16T03:12:47Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -305,7 +305,7 @@ dialog::backdrop{background:#000c}
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:30",
+    "hora": "12:45",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
@@ -3696,7 +3696,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 12,
       "retrato": null,
       "descricao": "Colega Uchiha, filho de um policial da Polícia Militar e neto da dona da loja de senbei do distrito. Alegre, competitivo e provocador, ótimo com shuriken. Trata Sasuke como irmão mais novo.",
-      "ultimo_encontro": "3, 12:30 · Academia — Pátio",
+      "ultimo_encontro": "4, 12:45 · Academia — Pátio",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
@@ -3757,7 +3757,16 @@ dialog::backdrop{background:#000c}
         "mudanca_mes": 0.12,
         "formatura": 40.0
       },
-      "conversas": []
+      "conversas": [
+        {
+          "turno": "000222",
+          "dia": 4,
+          "hora": "12:45",
+          "local": "Academia — Pátio",
+          "fala": "No almoço, os amigos conversaram sobre missões e equipes Genin. Arekkusu escolheu Ren e Daigo, mas valorizou todos, brincou com Akira e desafiou Kaori amistosamente. Disse a Hikaru que confiaria nele como líder, mas também deseja liderar uma equipe.",
+          "gesto": null
+        }
+      ]
     }
   ],
   "agenda": {
