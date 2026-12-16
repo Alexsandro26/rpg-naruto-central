@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000248",
-  "gerado_em": "2026-12-16T10:29:49Z",
+  "turno": "000249",
+  "gerado_em": "2026-12-16T10:44:11Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "18:00",
+    "hora": "18:05",
     "periodo": "noite",
     "clima": "céu limpo",
     "local": {
@@ -229,7 +229,7 @@
       "sentimento": 89,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "4, 17:15 · Casa Akatsurugi",
+      "ultimo_encontro": "4, 18:05 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -427,6 +427,14 @@
           "hora": "17:15",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu tranquiliza Ren, dizendo que não precisa descobrir seu futuro agora e que ambos têm tempo para crescer juntos. Abraça o irmão de lado e brinca que serão uma dupla incrível.",
+          "gesto": null
+        },
+        {
+          "turno": "000249",
+          "dia": 4,
+          "hora": "18:05",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu pondera que a vila pode separar os gêmeos em equipes para desenvolver a individualidade de ambos como shinobi completos ou mantê-los juntos para aproveitar a força da dupla. Pergunta com quem Ren gostaria de formar equipe caso não fosse com ele.",
           "gesto": null
         }
       ]
