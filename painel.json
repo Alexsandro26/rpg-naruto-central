@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000250",
-  "gerado_em": "2026-12-16T10:46:24Z",
+  "turno": "000251",
+  "gerado_em": "2026-12-16T10:48:13Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "18:10",
+    "hora": "18:20",
     "periodo": "noite",
     "clima": "céu limpo",
     "local": {
@@ -229,7 +229,7 @@
       "sentimento": 89,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "4, 18:10 · Casa Akatsurugi",
+      "ultimo_encontro": "4, 18:20 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -443,6 +443,14 @@
           "hora": "18:10",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu escolhe Akira Inuzuka e Hikaru Uchiha como colegas de uma equipe Genin hipotética sem Ren e Daigo.",
+          "gesto": null
+        },
+        {
+          "turno": "000251",
+          "dia": 4,
+          "hora": "18:20",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu ajuda Ren a organizar a mesa do jantar, colocando os copos enquanto brinca com o irmão sobre as equipes imaginárias e os afazeres de casa.",
           "gesto": null
         }
       ]
