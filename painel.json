@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000254",
-  "gerado_em": "2026-12-16T10:51:58Z",
+  "turno": "000255",
+  "gerado_em": "2026-12-16T10:52:28Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "18:30",
+    "hora": "18:50",
     "periodo": "noite",
     "clima": "céu limpo",
     "local": {
@@ -471,7 +471,7 @@
       "sentimento": 86,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "4, 17:00 · Casa Akatsurugi",
+      "ultimo_encontro": "4, 18:50 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -561,6 +561,14 @@
           "hora": "21:20",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu brincou de imitações com Ren e Sora, conversou com os pais sobre o carinho entre eles, abraçou os pais e disse que os ama.",
+          "gesto": null
+        },
+        {
+          "turno": "000255",
+          "dia": 4,
+          "hora": "18:50",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu agradece o apoio da mãe e participa naturalmente do jantar, ouvindo como foi o dia de Sayuri e Kenshin e brincando com Ren. A família conversa sobre o cotidiano enquanto come.",
           "gesto": null
         }
       ]
