@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000225",
-  "gerado_em": "2026-12-16T03:24:15Z",
+  "turno": "000226",
+  "gerado_em": "2026-12-16T03:37:36Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "13:10",
+    "hora": "14:30",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
@@ -35,30 +35,7 @@
   },
   "foco": null,
   "carta": null,
-  "teste": {
-    "turno": "000225",
-    "acao": "Academia teste",
-    "parametro": "Ninjutsu",
-    "dados": [
-      5,
-      1
-    ],
-    "bonus": {
-      "parametro": 3,
-      "preparo": 0,
-      "trunfo": 0
-    },
-    "total": 10,
-    "alvo": 10,
-    "contra": "Dificuldade",
-    "sucesso": true,
-    "chance": 72.22,
-    "porque": [
-      "Atributo usado: ninjutsu",
-      "Cansaço e condições da cena",
-      "Dificuldade: 10"
-    ]
-  },
+  "teste": null,
   "momentos": [],
   "missoes": [],
   "locais": [
