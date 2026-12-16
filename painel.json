@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000260",
-  "gerado_em": "2026-12-16T11:05:27Z",
+  "turno": "000261",
+  "gerado_em": "2026-12-16T11:06:14Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "20:25",
+    "hora": "20:45",
     "periodo": "noite",
     "clima": "céu limpo",
     "local": {
@@ -229,7 +229,7 @@
       "sentimento": 89,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "4, 20:25 · Casa Akatsurugi",
+      "ultimo_encontro": "4, 20:45 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -465,6 +465,14 @@
           "hora": "18:20",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu ajuda Ren a organizar a mesa do jantar, colocando os copos enquanto brinca com o irmão sobre as equipes imaginárias e os afazeres de casa.",
+          "gesto": null
+        },
+        {
+          "turno": "000261",
+          "dia": 4,
+          "hora": "20:45",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu reconhece a amizade de Hikaru, ouve o conselho de Ren e aproveita o tempo livre para brincar com o irmão no quarto, fazendo piadas e inventando sombras de animais na parede com as mãos, sem treinamento nem competição.",
           "gesto": null
         }
       ]
