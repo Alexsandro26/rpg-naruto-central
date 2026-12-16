@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000251",
-  "gerado_em": "2026-12-16T10:48:13Z",
+  "turno": "000252",
+  "gerado_em": "2026-12-16T10:49:13Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "18:20",
+    "hora": "18:30",
     "periodo": "noite",
     "clima": "céu limpo",
     "local": {
@@ -298,6 +298,14 @@
         "inteligência",
         "gentileza"
       ],
+      "habitos": [
+        {
+          "titulo": "Jantar em família",
+          "local": "casa",
+          "hora": "18:30",
+          "fim": "19:30"
+        }
+      ],
       "ficha_npc": {
         "nivel": 27.12,
         "atributos": {
@@ -511,6 +519,14 @@
         "humor",
         "gentileza"
       ],
+      "habitos": [
+        {
+          "titulo": "Jantar em família",
+          "local": "casa",
+          "hora": "18:30",
+          "fim": "19:30"
+        }
+      ],
       "ficha_npc": {
         "nivel": 72
       },
@@ -597,6 +613,14 @@
       "chama_atencao": [
         "coragem",
         "talento"
+      ],
+      "habitos": [
+        {
+          "titulo": "Jantar em família",
+          "local": "casa",
+          "hora": "18:30",
+          "fim": "19:30"
+        }
       ],
       "ficha_npc": {
         "nivel": 75
