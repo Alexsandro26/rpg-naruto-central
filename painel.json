@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000247",
-  "gerado_em": "2026-12-16T10:10:48Z",
+  "turno": "000248",
+  "gerado_em": "2026-12-16T10:29:49Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,8 +10,8 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "17:15",
-    "periodo": "tarde",
+    "hora": "18:00",
+    "periodo": "noite",
     "clima": "céu limpo",
     "local": {
       "id": "casa",
