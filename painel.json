@@ -1,17 +1,17 @@
 {
   "versao": 1,
-  "turno": "000263",
-  "gerado_em": "2026-12-16T11:31:21Z",
+  "turno": "000264",
+  "gerado_em": "2026-12-16T11:32:53Z",
   "capitulo": 1,
   "agora": {
-    "dia": 4,
-    "dia_semana": "quinta",
-    "data": "2000-03-04",
-    "data_texto": "4 de março",
+    "dia": 5,
+    "dia_semana": "sexta",
+    "data": "2000-03-05",
+    "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "21:30",
-    "periodo": "noite",
+    "hora": "06:30",
+    "periodo": "manha",
     "clima": "céu limpo",
     "local": {
       "id": "casa",
@@ -36,7 +36,29 @@
   "foco": null,
   "carta": null,
   "teste": null,
-  "momentos": [],
+  "momentos": [
+    {
+      "tipo": "fim_do_dia",
+      "turno": "000264",
+      "dia": 4,
+      "titulo": "Fim do dia 4",
+      "mudancas": [
+        {
+          "quem": "Selos de mão",
+          "texto": "+2 marcas"
+        },
+        {
+          "quem": "Ninjutsu",
+          "texto": "+2 marcas"
+        },
+        {
+          "quem": "Taijutsu",
+          "texto": "+2 marcas"
+        }
+      ],
+      "frase": null
+    }
+  ],
   "missoes": [],
   "locais": [
     {
@@ -226,10 +248,10 @@
       "nome": "Ren Akatsurugi",
       "grupo": "familia",
       "sobre": "Irmão gêmeo.",
-      "sentimento": 89,
+      "sentimento": 87,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "4, 21:30 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 06:30 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -310,6 +332,12 @@
           "local": "casa",
           "hora": "20:00",
           "fim": "21:00"
+        },
+        {
+          "titulo": "Café com Arekkusu",
+          "local": "casa",
+          "hora": "06:30",
+          "fim": "07:30"
         }
       ],
       "ficha_npc": {
@@ -485,7 +513,7 @@
       "sentimento": 86,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "4, 21:30 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 06:30 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -608,10 +636,10 @@
       "nome": "Kenshin Akatsurugi",
       "grupo": "familia",
       "sobre": "Pai e líder do clã.",
-      "sentimento": 76,
+      "sentimento": 75,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "4, 21:30 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 06:30 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Aluno de confiança",
       "rival": false,
@@ -966,7 +994,7 @@
       "nome": "Takamori Akatsurugi",
       "grupo": "cla",
       "sobre": "Ancião historiador e conselheiro do clã, 67 anos.",
-      "sentimento": 24,
+      "sentimento": 23,
       "retrato": null,
       "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
       "ultimo_encontro": "4, 16:57 · Território Akatsurugi — Pátio do clã",
@@ -1446,7 +1474,7 @@
       "nome": "Kaori Senju",
       "grupo": "turma",
       "sobre": "Colega de um ramo menor Senju.",
-      "sentimento": 43,
+      "sentimento": 42,
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
@@ -1833,7 +1861,7 @@
       "nome": "Ayaka Hyūga",
       "grupo": "turma",
       "sobre": "Colega Hyūga do ramo secundário.",
-      "sentimento": -12,
+      "sentimento": -13,
       "retrato": null,
       "descricao": "Colega Hyūga do ramo secundário. Perfeccionista, fria e elegante; acha Arekkusu indisciplinado.",
       "ultimo_encontro": "4, 10:30 · Academia — Sala",
@@ -2793,7 +2821,7 @@
       "nome": "Sasuke Uchiha",
       "grupo": "vila",
       "sobre": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
-      "sentimento": 47,
+      "sentimento": 45,
       "retrato": "retratos/sasuke.webp",
       "descricao": "Menino Uchiha de 7 anos, admira o irmão Itachi e vê Arekkusu como irmão mais velho de treino.",
       "ultimo_encontro": "3, 17:55 · Distrito Uchiha",
@@ -2935,7 +2963,7 @@
       "nome": "Itachi Uchiha",
       "grupo": "vila",
       "sobre": "Prodígio Uchiha, capitão ANBU aos 12–13 anos.",
-      "sentimento": 21,
+      "sentimento": 20,
       "retrato": "retratos/itachi.webp",
       "descricao": "Prodígio Uchiha, capitão ANBU aos 12–13 anos. Gentil com Sasuke, distante de todos.",
       "ultimo_encontro": "3, 17:55 · Distrito Uchiha",
@@ -3135,7 +3163,7 @@
       "nome": "Masaru",
       "grupo": "academia",
       "sobre": "Sensei de elite da Academia, 42 anos; comando e estratégia.",
-      "sentimento": -5,
+      "sentimento": 0,
       "retrato": null,
       "descricao": "Sensei de elite da Academia, 42 anos; comando e estratégia. Severo.",
       "ultimo_encontro": "3, 08:20 · Academia — Sala",
@@ -3303,7 +3331,7 @@
       "nome": "Fugaku Uchiha",
       "grupo": "vila",
       "sobre": "Líder do clã Uchiha e chefe da Polícia Militar.",
-      "sentimento": -6,
+      "sentimento": -1,
       "retrato": "retratos/fugaku.webp",
       "descricao": "Líder do clã Uchiha e chefe da Polícia Militar. Duro e orgulhoso.",
       "ultimo_encontro": "3, 17:55 · Distrito Uchiha",
@@ -3652,8 +3680,8 @@
     "hoje": [],
     "pauta": {
       "energia": "descansado",
-      "dia": 4,
-      "orcamento": 20,
+      "dia": 5,
+      "orcamento": 23,
       "meta": [
         15,
         25
@@ -3684,9 +3712,7 @@
           "hora": "07:30",
           "fim": "08:00",
           "local": "vila",
-          "presentes": [
-            "ren"
-          ],
+          "presentes": [],
           "modo": "automatico",
           "turnos": 1,
           "fonte": "rotina",
@@ -3697,29 +3723,29 @@
         },
         {
           "id": "aula_0800",
-          "titulo": "Selos de mão: velocidade e precisão",
+          "titulo": "Controle de chakra: prática orientada",
           "hora": "08:00",
           "fim": "10:00",
-          "local": "sala",
+          "local": "patio",
           "presentes": [
             "kaori",
             "daigo",
             "akira",
             "ren",
-            "ayaka",
-            "shuhei",
-            "airi",
-            "suzune",
             "kazuki",
-            "tatsuya",
+            "shinji",
             "hikaru",
+            "airi",
+            "ayaka",
+            "chisato",
             "emi",
             "goro",
             "haru",
             "hinako",
-            "iruka",
             "natsuki",
-            "shinji",
+            "shuhei",
+            "suzune",
+            "tatsuya",
             "yuna"
           ],
           "modo": "automatico",
@@ -3728,33 +3754,33 @@
           "parada": true,
           "editavel": false,
           "minutos_por_turno": 120,
-          "local_nome": "Academia — Sala"
+          "local_nome": "Academia — Pátio"
         },
         {
           "id": "aula_1000",
-          "titulo": "Ninjutsu",
+          "titulo": "Taijutsu: sparring",
           "hora": "10:00",
           "fim": "12:00",
-          "local": "sala",
+          "local": "patio",
           "presentes": [
             "tetsuya",
             "kaori",
             "daigo",
             "akira",
             "ren",
-            "ayaka",
-            "shuhei",
-            "airi",
-            "suzune",
             "kazuki",
-            "tatsuya",
+            "shinji",
             "hikaru",
+            "airi",
+            "ayaka",
             "emi",
             "goro",
             "haru",
             "hinako",
             "natsuki",
-            "shinji",
+            "shuhei",
+            "suzune",
+            "tatsuya",
             "yuna"
           ],
           "modo": "automatico",
@@ -3763,16 +3789,16 @@
           "parada": true,
           "editavel": false,
           "minutos_por_turno": 120,
-          "local_nome": "Academia — Sala"
+          "local_nome": "Academia — Pátio"
         },
         {
-          "id": "convite_ren",
-          "titulo": "Ren Akatsurugi quer falar com você",
+          "id": "convite_shuhei",
+          "titulo": "Shūhei Nara quer falar com você",
           "hora": "12:00",
           "fim": "13:00",
           "local": "patio",
           "presentes": [
-            "ren"
+            "shuhei"
           ],
           "modo": "interativo",
           "turnos": 3,
@@ -3820,18 +3846,15 @@
         },
         {
           "id": "aula_1300",
-          "titulo": "Prova prática semanal",
+          "titulo": "Exercício em trios",
           "hora": "13:00",
           "fim": "14:30",
-          "local": "patio",
+          "local": "campo_treino",
           "presentes": [
-            "tetsuya",
-            "kaori",
-            "daigo",
             "akira",
+            "daigo",
+            "kaori",
             "ren",
-            "kazuki",
-            "shinji",
             "hikaru",
             "airi",
             "ayaka",
@@ -3839,7 +3862,10 @@
             "goro",
             "haru",
             "hinako",
+            "kazuki",
+            "masaru",
             "natsuki",
+            "shinji",
             "shuhei",
             "suzune",
             "tatsuya",
@@ -3851,7 +3877,7 @@
           "parada": true,
           "editavel": false,
           "minutos_por_turno": 90,
-          "local_nome": "Academia — Pátio"
+          "local_nome": "Campos de treino — Beira do rio"
         },
         {
           "id": "volta",
@@ -3860,7 +3886,8 @@
           "fim": "15:30",
           "local": "casa",
           "presentes": [
-            "ren"
+            "ren",
+            "sayuri"
           ],
           "modo": "automatico",
           "turnos": 1,
@@ -3871,13 +3898,30 @@
           "local_nome": "Casa Akatsurugi"
         },
         {
-          "id": "kenjutsu_quinta",
-          "titulo": "Kenjutsu com Daichi: posturas",
+          "id": "convite_yuna",
+          "titulo": "Yūna Ishida quer falar com você",
+          "hora": "15:00",
+          "fim": "15:20",
+          "local": "rio",
+          "presentes": [
+            "yuna"
+          ],
+          "modo": "interativo",
+          "turnos": 3,
+          "fonte": "convite",
+          "estado": "pendente",
+          "encaixe": "habito_yuna_900",
+          "minutos_por_turno": 6,
+          "local_nome": "Konoha — Margem do rio"
+        },
+        {
+          "id": "tecnicas_sexta",
+          "titulo": "Prática de Kai, Katon e selos",
           "hora": "15:30",
           "fim": "16:30",
-          "local": "dojo",
+          "local": "jardim",
           "presentes": [
-            "daichi"
+            "ren"
           ],
           "modo": "automatico",
           "turnos": 1,
@@ -3885,7 +3929,7 @@
           "parada": true,
           "editavel": true,
           "minutos_por_turno": 60,
-          "local_nome": "Território Akatsurugi — Dojo"
+          "local_nome": "Casa Akatsurugi — Jardim"
         },
         {
           "id": "livre",
@@ -3894,8 +3938,10 @@
           "fim": "18:30",
           "local": "vila",
           "presentes": [
-            "goro",
-            "haru"
+            "airi",
+            "daigo",
+            "haru",
+            "kazuki"
           ],
           "modo": "interativo",
           "turnos": 3,
@@ -3906,21 +3952,23 @@
           "local_nome": "Konoha — Rua comercial"
         },
         {
-          "id": "convite_sayuri",
-          "titulo": "Sayuri Akatsurugi quer falar com você",
-          "hora": "18:30",
-          "fim": "19:30",
-          "local": "casa",
+          "id": "corpo_tarefa",
+          "titulo": "Arrumar o dojo para Kenshin",
+          "hora": "17:30",
+          "fim": "17:50",
+          "local": "dojo",
           "presentes": [
-            "sayuri"
+            "kenshin"
           ],
-          "modo": "interativo",
-          "turnos": 3,
-          "fonte": "convite",
-          "estado": "aceito",
-          "encaixe": "jantar",
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "corpo",
+          "parada": false,
+          "editavel": false,
+          "acao": "tarefa",
+          "ate": "20:30",
           "minutos_por_turno": 20,
-          "local_nome": "Casa Akatsurugi"
+          "local_nome": "Território Akatsurugi — Dojo"
         },
         {
           "id": "jantar",
@@ -3961,6 +4009,48 @@
           "local_nome": "Casa Akatsurugi"
         },
         {
+          "id": "corpo_estudar",
+          "titulo": "Estudar para a próxima prova",
+          "hora": "20:00",
+          "fim": "20:25",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "corpo",
+          "parada": false,
+          "editavel": false,
+          "acao": "estudar",
+          "ate": "23:30",
+          "minutos_por_turno": 25,
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
+          "id": "corpo_refletir",
+          "titulo": "Pensar no dia",
+          "hora": "21:20",
+          "fim": "21:30",
+          "local": "casa",
+          "presentes": [
+            "ren",
+            "sayuri",
+            "kenshin"
+          ],
+          "modo": "automatico",
+          "turnos": 1,
+          "fonte": "corpo",
+          "parada": false,
+          "editavel": false,
+          "acao": "refletir",
+          "ate": "23:59",
+          "minutos_por_turno": 10,
+          "local_nome": "Casa Akatsurugi"
+        },
+        {
           "id": "sono",
           "titulo": "Dormir",
           "hora": "21:30",
@@ -3996,11 +4086,11 @@
       "edicao_ate": "08:00",
       "resumo_anterior": {
         "orcamento": 20,
-        "turnos_gastos": 65,
+        "turnos_gastos": 57,
         "turnos_importantes": 3,
-        "turnos_cotidianos": 62,
-        "diferenca": 42,
-        "minutos_conversa": 260
+        "turnos_cotidianos": 54,
+        "diferenca": 34,
+        "minutos_conversa": 285
       }
     },
     "proximos_7_dias": [],
@@ -4161,6 +4251,12 @@
       {
         "titulo": "Fim do dia 3",
         "data": "Dia 3",
+        "imagem": null,
+        "tipo": "fim_do_dia"
+      },
+      {
+        "titulo": "Fim do dia 4",
+        "data": "Dia 4",
         "imagem": null,
         "tipo": "fim_do_dia"
       }
