@@ -285,6 +285,7 @@ dialog::backdrop{background:#000c}
 <section id="s-pessoas" hidden><div class="wrap pg"><h2>Pessoas</h2><div class="chips" id="fil"></div><div class="people" id="ppl"></div></div></section>
 <section id="s-agenda" hidden><div class="wrap pg"><h2>Agenda</h2><div id="pauta"></div><div class="grid2" id="ag"></div></div></section>
 <section id="s-missoes" hidden><div class="wrap pg"><h2>Missões</h2><div id="mis"></div></div></section>
+<section id="s-turma" hidden><div class="wrap pg"><h2>Turma</h2><div class="grid2" id="tur"></div></div></section>
 <section id="s-caderno" hidden><div class="wrap pg"><h2>Caderno</h2><div class="grid2" id="cad"></div></div></section>
 <section id="s-album" hidden><div class="wrap pg"><h2>Álbum</h2><div id="alb"></div></div></section>
 <section id="s-mapa" hidden><div class="wrap pg"><h2>Mapa</h2><div id="map"></div></div></section>
@@ -295,8 +296,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000230",
-  "gerado_em": "2026-12-16T04:23:51Z",
+  "turno": "000231",
+  "gerado_em": "2026-12-16T04:29:51Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -305,7 +306,7 @@ dialog::backdrop{background:#000c}
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "14:55",
+    "hora": "15:00",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
@@ -1498,7 +1499,7 @@ dialog::backdrop{background:#000c}
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "4, 13:10 · Academia — Pátio",
+      "ultimo_encontro": "4, 15:00 · Konoha — Rua comercial",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1582,6 +1583,14 @@ dialog::backdrop{background:#000c}
           "hora": "14:50",
           "local": "Academia — Pátio",
           "fala": "Arekkusu lembrou Ren, Daigo, Kaori e Akira do almoço de domingo às 12h em casa. Depois perguntou a Akira sobre diversão fora da Academia; ela sugeriu explorar caminhos da vila com Kuro.",
+          "gesto": null
+        },
+        {
+          "turno": "000231",
+          "dia": 4,
+          "hora": "15:00",
+          "local": "Konoha — Rua comercial",
+          "fala": "Arekkusu pergunta sobre o truque de Kuro, deseja bom treino a Akira e Kaori e provoca Kaori amistosamente sobre a próxima avaliação. Despede-se das duas e pretende continuar conversando com Daigo e Hikaru.",
           "gesto": null
         }
       ]
@@ -4474,19 +4483,288 @@ dialog::backdrop{background:#000c}
       "dia": 4,
       "texto": "Arekkusu passou no teste da Academia."
     }
-  ]
+  ],
+  "turma": {
+    "panelas": [
+      {
+        "id": "amigos",
+        "nome": "os amigos de Arekkusu",
+        "jeito": "Costumam apoiar Arekkusu e Ren nas aulas.",
+        "membros": [
+          "Ren Akatsurugi",
+          "Hikaru Uchiha",
+          "Akira Inuzuka",
+          "Daigo Akimichi"
+        ]
+      },
+      {
+        "id": "elite_cla",
+        "nome": "a elite dos clãs",
+        "jeito": "Valorizam o status dos clãs e se acham acima dos demais. Ayaka e Shūhei se desentendem dentro do grupo.",
+        "membros": [
+          "Ayaka Hyūga",
+          "Kaori Senju",
+          "Shūhei Nara",
+          "Suzune Aburame",
+          "Airi Yamanaka"
+        ]
+      },
+      {
+        "id": "anti_kiri",
+        "nome": "o grupo anti-Kiri",
+        "jeito": "Provocam os gêmeos e repassam boatos entre si.",
+        "membros": [
+          "Tatsuya Ōkubo",
+          "Gorō Hanabusa",
+          "Emi Saitō"
+        ]
+      },
+      {
+        "id": "quietos",
+        "nome": "as colegas que estudam juntas",
+        "jeito": "Natsuki, Yūna e Hinako costumam estudar juntas.",
+        "membros": [
+          "Hinako Tsuji",
+          "Natsuki Arai",
+          "Yūna Ishida"
+        ]
+      },
+      {
+        "id": "soltos",
+        "nome": "os colegas sem grupo fixo",
+        "jeito": "Kazuki evita grupos, Shinji procura quem acompanhe seu ritmo e Haru circula entre as panelas levando notícias.",
+        "membros": [
+          "Kazuki Moriyama",
+          "Shinji Kanzaki",
+          "Haru Kotobuki"
+        ]
+      }
+    ],
+    "pares": [
+      {
+        "a": "Akira Inuzuka",
+        "b": "Daigo Akimichi",
+        "rotulo": "melhores amigos"
+      },
+      {
+        "a": "Daigo Akimichi",
+        "b": "Haru Kotobuki",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Haru Kotobuki",
+        "b": "Emi Saitō",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Akira Inuzuka",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Daigo Akimichi",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Hinako Tsuji",
+        "b": "Natsuki Arai",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Hinako Tsuji",
+        "b": "Yūna Ishida",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Kaori Senju",
+        "b": "Airi Yamanaka",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Kaori Senju",
+        "b": "Daigo Akimichi",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Kaori Senju",
+        "b": "Suzune Aburame",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Natsuki Arai",
+        "b": "Yūna Ishida",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Ayaka Hyūga",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Shūhei Nara",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Suzune Aburame",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Tatsuya Ōkubo",
+        "b": "Emi Saitō",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Tatsuya Ōkubo",
+        "b": "Gorō Hanabusa",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Airi Yamanaka",
+        "b": "Emi Saitō",
+        "rotulo": "rivais"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Shinji Kanzaki",
+        "rotulo": "rivais"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Kaori Senju",
+        "rotulo": "rivais"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Kaori Senju",
+        "rotulo": "rivais"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Emi Saitō",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Gorō Hanabusa",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Natsuki Arai",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Suzune Aburame",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Tatsuya Ōkubo",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Airi Yamanaka",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Akira Inuzuka",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Haru Kotobuki",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Shūhei Nara",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Daigo Akimichi",
+        "b": "Emi Saitō",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Daigo Akimichi",
+        "b": "Gorō Hanabusa",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Emi Saitō",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Gorō Hanabusa",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Kaori Senju",
+        "b": "Akira Inuzuka",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Akira Inuzuka",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Emi Saitō",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Gorō Hanabusa",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Tatsuya Ōkubo",
+        "b": "Shinji Kanzaki",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Daigo Akimichi",
+        "b": "Tatsuya Ōkubo",
+        "rotulo": "não se suportam"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Tatsuya Ōkubo",
+        "rotulo": "não se suportam"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Kazuki Moriyama",
+        "rotulo": "não se suportam"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Tatsuya Ōkubo",
+        "rotulo": "não se suportam"
+      }
+    ]
+  }
 }
 </script>
 <script>
 {
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-const ICON={inicio:'<path d="M3 10 12 4l9 6M5 9v11h14V9M2 12h20M10 20v-5h4v5"/>',ficha:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6M9 5l-2-2M15 5l2-2M12 4V2"/>',pessoas:'<circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c.6-3 3-5 6-5s5.4 2 6 5M12 20c.6-3 2-5 4-5 3 0 5.4 2 6 5"/>',agenda:'<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/>',caderno:'<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/>',jutsus:'<path d="M6 3h11a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6M6 3a2 2 0 0 0-2 2v1h4V5a2 2 0 0 0-2-2zM6 21a2 2 0 0 1-2-2v-1h4v1a2 2 0 0 1-2 2zM10 8h6M10 12h6M10 16h4"/>',inventario:'<path d="M6 8h12l1 13H5zM9 8V6a3 3 0 0 1 6 0v2M9 13h6"/>',missoes:'<path d="M4 4l9 9M4 4h4M4 4v4M20 4l-9 9M20 4h-4M20 4v4M7 17l-3 3M17 17l3 3M9 15l6 0"/><circle cx="12" cy="17" r="2.5"/>',mapa:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',album:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="m3 17 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/>'};
+const ICON={inicio:'<path d="M3 10 12 4l9 6M5 9v11h14V9M2 12h20M10 20v-5h4v5"/>',ficha:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6M9 5l-2-2M15 5l2-2M12 4V2"/>',pessoas:'<circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c.6-3 3-5 6-5s5.4 2 6 5M12 20c.6-3 2-5 4-5 3 0 5.4 2 6 5"/>',agenda:'<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4M7 14h2M11 14h2M15 14h2M7 17h2M11 17h2"/>',caderno:'<path d="M3 5c3-1 6-1 9 1 3-2 6-2 9-1v14c-3-1-6-1-9 1-3-2-6-2-9-1zM12 6v14"/>',jutsus:'<path d="M6 3h11a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6M6 3a2 2 0 0 0-2 2v1h4V5a2 2 0 0 0-2-2zM6 21a2 2 0 0 1-2-2v-1h4v1a2 2 0 0 1-2 2zM10 8h6M10 12h6M10 16h4"/>',inventario:'<path d="M6 8h12l1 13H5zM9 8V6a3 3 0 0 1 6 0v2M9 13h6"/>',missoes:'<path d="M4 4l9 9M4 4h4M4 4v4M20 4l-9 9M20 4h-4M20 4v4M7 17l-3 3M17 17l3 3M9 15l6 0"/><circle cx="12" cy="17" r="2.5"/>',turma:'<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="16" r="2.5"/><path d="M8 8.5l2.5 5.5M16 8.5l-2.5 5.5M8.5 7h7"/>',mapa:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',album:'<rect x="3" y="4" width="18" height="16" rx="1"/><path d="m3 17 5-5 4 4 3-3 6 6"/><circle cx="16" cy="9" r="1.6"/>'};
 const CLAN=`<svg viewBox="0 0 200 260" aria-hidden="true"><path d="M14 0h172v236l-21-14-22 14-21-14-22 14-21-14-22 14-21-14-22 14z" fill="#e9dfc8" opacity=".9"/><g fill="none" stroke="#9E2339" stroke-width="8"><circle cx="100" cy="86" r="36"/><circle cx="69" cy="140" r="36"/><circle cx="131" cy="140" r="36"/></g><path d="M100 26l10 24v116l-10 20-10-20V50z" fill="#9E2339" stroke="#e9dfc8" stroke-width="3"/><rect x="76" y="176" width="48" height="9" fill="#9E2339"/><rect x="95" y="185" width="10" height="28" fill="#9E2339"/><circle cx="100" cy="218" r="7" fill="#9E2339"/></svg>`;
 const SIL=`<svg viewBox="0 0 200 220" aria-hidden="true"><path d="M52 96 30 70l30 6-8-34 30 22 8-34 18 30 22-28 4 34 30-18-12 32 30-2-26 26c4 30-14 56-46 58-34-2-52-30-38-72z" fill="#a3242f"/><path d="M70 100c0-26 14-40 32-40s32 14 32 40c0 24-14 44-32 44S70 124 70 100z" fill="#0d0d11"/><rect x="88" y="140" width="24" height="20" fill="#0d0d11"/><path d="M18 220c4-40 34-62 82-64 48 2 78 24 82 64z" fill="#0d0d11"/><path d="M66 160l34 34 34-34" stroke="#9E2339" stroke-width="7" fill="none"/></svg>`;
 const NAT={Fogo:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 2-7 1 1 2 2 2 4 1-3 2-5 2-8z" fill="#fff"/>',Vento:'<path d="M3 9h12a3 3 0 1 0-3-3M3 14h16a3 3 0 1 1-3 3" stroke="#fff" stroke-width="2" fill="none"/>',Relâmpago:'<path d="M13 2 5 14h6l-1 8 8-12h-6z" fill="#fff"/>',Terra:'<path d="M3 20 9 8l4 6 3-4 5 10z" fill="#fff"/>',Água:'<path d="M12 3s7 8 7 12a7 7 0 0 1-14 0c0-4 7-12 7-12z" fill="#fff"/>'};
 const ARTE_JUTSU=['kai'];
-const TABS=[['inicio','Início'],['ficha','Ficha'],['jutsus','Jutsus'],['inventario','Inventário'],['pessoas','Pessoas'],['agenda','Agenda'],['missoes','Missões'],['caderno','Caderno'],['album','Álbum'],['mapa','Mapa']];
+const TABS=[['inicio','Início'],['ficha','Ficha'],['jutsus','Jutsus'],['inventario','Inventário'],['pessoas','Pessoas'],['agenda','Agenda'],['missoes','Missões'],['turma','Turma'],['caderno','Caderno'],['album','Álbum'],['mapa','Mapa']];
 const GRUPOS=[['todos','Todos'],['familia','Família'],['cla','Clã'],['turma','Turma'],['academia','Academia'],['vila','Vila']];
 const PER={manha:'Manhã',tarde:'Tarde',noite:'Noite',madrugada:'Madrugada'};
 let P=null,filtro='todos';
@@ -4724,6 +5002,13 @@ function caderno(){
   ecos.map(e=>'<li><b>Dia '+esc(e.dia)+'</b> · '+esc(e.texto)+'</li>').join('')+'</ul></div>');
  document.querySelectorAll('#cad .rel').forEach(e=>e.style.gridTemplateColumns='14em minmax(0,1fr) 2.4em');
 }
+function turma(){
+ const T=P.turma;
+ if(!T){$('tur').innerHTML='<p class="empty">A turma aparece aqui quando Arekkusu estiver na Academia.</p>';return}
+ const cor={'melhores amigos':'var(--chakra)','amigos':'var(--chakra)','rivais':'var(--gold)','vivem se bicando':'var(--clan)','não se suportam':'var(--neg)'};
+ $('tur').innerHTML=`<div class="box"><h2>Panelas</h2><p class="empty" style="margin-top:0">Quem anda com quem, do jeito que o Arekkusu vê.</p>${T.panelas.map(g=>`<h3>${esc(g.nome)}</h3><p>${g.membros.map(esc).join(', ')}</p>${g.jeito?`<p class="empty" style="margin-top:0">${esc(g.jeito)}</p>`:''}`).join('')}</div>
+ <div class="box"><h2>Quem se dá com quem</h2>${T.pares.length?`<ul>${T.pares.map(r=>`<li>${esc(r.a)} e ${esc(r.b)} · <b style="color:${cor[r.rotulo]||'inherit'}">${esc(r.rotulo)}</b></li>`).join('')}</ul>`:'<p class="empty">Ainda sem nada marcante.</p>'}</div>`;
+}
 function album(){
  const a=P.album,K={capas:'Abertura',momentos:'Fim do dia',conquistas:'Jutsu aprendido'};
  const rows=['capas','conquistas','momentos'].flatMap(k=>a[k].map(x=>({...x,k}))).reverse();
@@ -4779,7 +5064,7 @@ function show(id){
  TABS.forEach(([k])=>{$('s-'+k).hidden=k!==id;$('t-'+k).setAttribute('aria-selected',k===id)});
 }
 function render(){
- inicio();teste();ficha();jutsus();inventario();pessoas();agenda();missoes();caderno();album();mapa();
+ inicio();teste();ficha();jutsus();inventario();pessoas();agenda();missoes();turma();caderno();album();mapa();
  $('upd').textContent=`Turno ${P.turno}`;
  const d=new Date(P.gerado_em);
  $('foot').textContent=`Atualizada pelo motor em ${isNaN(d)?P.gerado_em:d.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})}. Só mostra o que o Arekkusu sabe.`;

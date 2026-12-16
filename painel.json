@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000230",
-  "gerado_em": "2026-12-16T04:23:51Z",
+  "turno": "000231",
+  "gerado_em": "2026-12-16T04:29:51Z",
   "capitulo": 1,
   "agora": {
     "dia": 4,
@@ -10,7 +10,7 @@
     "data_texto": "4 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "14:55",
+    "hora": "15:00",
     "periodo": "tarde",
     "clima": "céu limpo",
     "local": {
@@ -1203,7 +1203,7 @@
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "4, 13:10 · Academia — Pátio",
+      "ultimo_encontro": "4, 15:00 · Konoha — Rua comercial",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1287,6 +1287,14 @@
           "hora": "14:50",
           "local": "Academia — Pátio",
           "fala": "Arekkusu lembrou Ren, Daigo, Kaori e Akira do almoço de domingo às 12h em casa. Depois perguntou a Akira sobre diversão fora da Academia; ela sugeriu explorar caminhos da vila com Kuro.",
+          "gesto": null
+        },
+        {
+          "turno": "000231",
+          "dia": 4,
+          "hora": "15:00",
+          "local": "Konoha — Rua comercial",
+          "fala": "Arekkusu pergunta sobre o truque de Kuro, deseja bom treino a Akira e Kaori e provoca Kaori amistosamente sobre a próxima avaliação. Despede-se das duas e pretende continuar conversando com Daigo e Hikaru.",
           "gesto": null
         }
       ]
@@ -4179,5 +4187,274 @@
       "dia": 4,
       "texto": "Arekkusu passou no teste da Academia."
     }
-  ]
+  ],
+  "turma": {
+    "panelas": [
+      {
+        "id": "amigos",
+        "nome": "os amigos de Arekkusu",
+        "jeito": "Costumam apoiar Arekkusu e Ren nas aulas.",
+        "membros": [
+          "Ren Akatsurugi",
+          "Hikaru Uchiha",
+          "Akira Inuzuka",
+          "Daigo Akimichi"
+        ]
+      },
+      {
+        "id": "elite_cla",
+        "nome": "a elite dos clãs",
+        "jeito": "Valorizam o status dos clãs e se acham acima dos demais. Ayaka e Shūhei se desentendem dentro do grupo.",
+        "membros": [
+          "Ayaka Hyūga",
+          "Kaori Senju",
+          "Shūhei Nara",
+          "Suzune Aburame",
+          "Airi Yamanaka"
+        ]
+      },
+      {
+        "id": "anti_kiri",
+        "nome": "o grupo anti-Kiri",
+        "jeito": "Provocam os gêmeos e repassam boatos entre si.",
+        "membros": [
+          "Tatsuya Ōkubo",
+          "Gorō Hanabusa",
+          "Emi Saitō"
+        ]
+      },
+      {
+        "id": "quietos",
+        "nome": "as colegas que estudam juntas",
+        "jeito": "Natsuki, Yūna e Hinako costumam estudar juntas.",
+        "membros": [
+          "Hinako Tsuji",
+          "Natsuki Arai",
+          "Yūna Ishida"
+        ]
+      },
+      {
+        "id": "soltos",
+        "nome": "os colegas sem grupo fixo",
+        "jeito": "Kazuki evita grupos, Shinji procura quem acompanhe seu ritmo e Haru circula entre as panelas levando notícias.",
+        "membros": [
+          "Kazuki Moriyama",
+          "Shinji Kanzaki",
+          "Haru Kotobuki"
+        ]
+      }
+    ],
+    "pares": [
+      {
+        "a": "Akira Inuzuka",
+        "b": "Daigo Akimichi",
+        "rotulo": "melhores amigos"
+      },
+      {
+        "a": "Daigo Akimichi",
+        "b": "Haru Kotobuki",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Haru Kotobuki",
+        "b": "Emi Saitō",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Akira Inuzuka",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Daigo Akimichi",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Hinako Tsuji",
+        "b": "Natsuki Arai",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Hinako Tsuji",
+        "b": "Yūna Ishida",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Kaori Senju",
+        "b": "Airi Yamanaka",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Kaori Senju",
+        "b": "Daigo Akimichi",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Kaori Senju",
+        "b": "Suzune Aburame",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Natsuki Arai",
+        "b": "Yūna Ishida",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Ayaka Hyūga",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Shūhei Nara",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Suzune Aburame",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Tatsuya Ōkubo",
+        "b": "Emi Saitō",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Tatsuya Ōkubo",
+        "b": "Gorō Hanabusa",
+        "rotulo": "amigos"
+      },
+      {
+        "a": "Airi Yamanaka",
+        "b": "Emi Saitō",
+        "rotulo": "rivais"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Shinji Kanzaki",
+        "rotulo": "rivais"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Kaori Senju",
+        "rotulo": "rivais"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Kaori Senju",
+        "rotulo": "rivais"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Emi Saitō",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Gorō Hanabusa",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Natsuki Arai",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Suzune Aburame",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Akira Inuzuka",
+        "b": "Tatsuya Ōkubo",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Airi Yamanaka",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Akira Inuzuka",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Haru Kotobuki",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ayaka Hyūga",
+        "b": "Shūhei Nara",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Daigo Akimichi",
+        "b": "Emi Saitō",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Daigo Akimichi",
+        "b": "Gorō Hanabusa",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Emi Saitō",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Gorō Hanabusa",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Kaori Senju",
+        "b": "Akira Inuzuka",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Akira Inuzuka",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Emi Saitō",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Gorō Hanabusa",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Tatsuya Ōkubo",
+        "b": "Shinji Kanzaki",
+        "rotulo": "vivem se bicando"
+      },
+      {
+        "a": "Daigo Akimichi",
+        "b": "Tatsuya Ōkubo",
+        "rotulo": "não se suportam"
+      },
+      {
+        "a": "Hikaru Uchiha",
+        "b": "Tatsuya Ōkubo",
+        "rotulo": "não se suportam"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Kazuki Moriyama",
+        "rotulo": "não se suportam"
+      },
+      {
+        "a": "Ren Akatsurugi",
+        "b": "Tatsuya Ōkubo",
+        "rotulo": "não se suportam"
+      }
+    ]
+  }
 }
