@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000266",
-  "gerado_em": "2026-12-16T12:13:57Z",
+  "turno": "000267",
+  "gerado_em": "2026-12-16T15:03:15Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "07:30",
+    "hora": "07:35",
     "periodo": "manha",
     "clima": "céu limpo",
     "local": {
@@ -491,7 +491,7 @@
       "sentimento": 86,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "5, 06:40 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 07:35 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -613,6 +613,14 @@
           "hora": "06:40",
           "local": "Casa Akatsurugi",
           "fala": "Arekkusu agradeceu à mãe pelo elogio, falou sobre sua evolução, a vontade de melhorar nos testes e brincou com Ren durante o café.",
+          "gesto": null
+        },
+        {
+          "turno": "000267",
+          "dia": 5,
+          "hora": "07:35",
+          "local": "Casa Akatsurugi",
+          "fala": "Arekkusu comenta com Sayuri que gosta da amizade com Hikaru, que se diverte competindo com ele e que é legal poder dividir o lanche sem levar a disputa tão a sério.",
           "gesto": null
         }
       ]
