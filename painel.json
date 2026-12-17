@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000287",
-  "gerado_em": "2026-12-17T04:26:15Z",
+  "turno": "000288",
+  "gerado_em": "2026-12-17T04:32:25Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:20",
+    "hora": "10:30",
     "periodo": "manha",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -36,7 +36,29 @@
   },
   "foco": null,
   "carta": null,
-  "teste": null,
+  "teste": {
+    "turno": "000288",
+    "acao": "Academia teste",
+    "parametro": "Taijutsu",
+    "dados": [
+      2,
+      3
+    ],
+    "bonus": {
+      "parametro": 3,
+      "preparo": 0,
+      "trunfo": 0
+    },
+    "total": 8,
+    "alvo": 10,
+    "contra": "Dificuldade",
+    "sucesso": false,
+    "chance": 58.33,
+    "porque": [
+      "Atributo usado: taijutsu",
+      "Dificuldade: 10"
+    ]
+  },
   "momentos": [],
   "missoes": [],
   "locais": [
@@ -230,7 +252,7 @@
       "sentimento": 87,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "5, 10:20 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -1288,7 +1310,7 @@
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "5, 10:20 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1384,7 +1406,7 @@
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "5, 10:20 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1489,7 +1511,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "5, 10:20 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1954,7 +1976,7 @@
       "sentimento": -40,
       "retrato": null,
       "descricao": "Colega cujo pai morreu lutando contra ninjas da Névoa. Odeia os gêmeos por serem de Kiri; o hostil mais complexo da turma.",
-      "ultimo_encontro": "5, 10:20 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
       "historico": [],
       "degrau": "Desafeto",
       "rival": false,
@@ -2235,7 +2257,7 @@
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
-      "ultimo_encontro": "5, 10:20 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
@@ -2602,7 +2624,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "5, 10:20 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
@@ -2681,7 +2703,7 @@
       "sentimento": 15,
       "retrato": "retratos/iruka.webp",
       "descricao": "Jovem Chūnin assistente na Academia, órfão do ataque da Kyūbi. Ainda aprendendo a ensinar.",
-      "ultimo_encontro": "5, 10:20 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
       "historico": [],
       "degrau": "Desconfiança",
       "rival": false,
@@ -4393,10 +4415,6 @@
     {
       "dia": 3,
       "texto": "Kaori Senju e Akira Inuzuka discutiram por discordarem sobre uma largada no pátio."
-    },
-    {
-      "dia": 3,
-      "texto": "Arekkusu não passou no teste da Academia."
     },
     {
       "dia": 3,
