@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000284",
-  "gerado_em": "2026-12-17T04:17:46Z",
+  "turno": "000285",
+  "gerado_em": "2026-12-17T04:18:39Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "08:40",
+    "hora": "09:00",
     "periodo": "manha",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -1489,7 +1489,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "5, 08:40 · Academia — Pátio",
+      "ultimo_encontro": "5, 09:00 · Academia — Pátio",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1637,6 +1637,14 @@
           "hora": "14:55",
           "local": "Konoha — Rua comercial",
           "fala": "Arekkusu pergunta sobre as aulas Senju e explica que se dedica ao Kenjutsu enquanto Ren prefere estudar Ninjutsu e controle de chakra, embora ambos pratiquem os fundamentos.",
+          "gesto": null
+        },
+        {
+          "turno": "000285",
+          "dia": 5,
+          "hora": "09:00",
+          "local": "Academia — Pátio",
+          "fala": "Arekkusu observa Kaori e Ren, conversa sobre controle de chakra e agradece o conselho de Kaori.",
           "gesto": null
         }
       ]
@@ -2727,7 +2735,7 @@
       "sentimento": 10,
       "retrato": null,
       "descricao": "Sensei de teoria do chakra, pesquisa e linhagens, 29 anos. Curiosa demais sobre a Trama.",
-      "ultimo_encontro": "5, 08:40 · Academia — Pátio",
+      "ultimo_encontro": "5, 09:00 · Academia — Pátio",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
