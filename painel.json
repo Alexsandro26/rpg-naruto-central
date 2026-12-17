@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000277",
-  "gerado_em": "2026-12-17T00:10:51Z",
+  "turno": "000278",
+  "gerado_em": "2026-12-17T03:02:49Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -13,6 +13,7 @@
     "hora": "08:10",
     "periodo": "manha",
     "clima": "céu limpo",
+    "previsao": "céu limpo",
     "local": {
       "id": "patio",
       "nome": "Academia — Pátio",
@@ -4382,20 +4383,12 @@
       "texto": "Cinco shuriken cada. Empate em quatro. Hikaru exige desempate, erra de propósito o último e divide o lanche mesmo assim: 'Na próxima eu gan…"
     },
     {
-      "dia": 3,
-      "texto": "Arekkusu não passou no teste da Academia."
-    },
-    {
       "dia": 4,
       "texto": "Uma tarefa de casa ficou sem fazer."
     },
     {
       "dia": 4,
       "texto": "Ren Akatsurugi e Akira Inuzuka discutiram por discordarem sobre seguir as regras."
-    },
-    {
-      "dia": 4,
-      "texto": "Arekkusu não passou no teste da Academia."
     },
     {
       "dia": 4,

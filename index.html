@@ -296,8 +296,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000277",
-  "gerado_em": "2026-12-17T00:10:51Z",
+  "turno": "000278",
+  "gerado_em": "2026-12-17T03:02:49Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -309,6 +309,7 @@ dialog::backdrop{background:#000c}
     "hora": "08:10",
     "periodo": "manha",
     "clima": "céu limpo",
+    "previsao": "céu limpo",
     "local": {
       "id": "patio",
       "nome": "Academia — Pátio",
@@ -4678,20 +4679,12 @@ dialog::backdrop{background:#000c}
       "texto": "Cinco shuriken cada. Empate em quatro. Hikaru exige desempate, erra de propósito o último e divide o lanche mesmo assim: 'Na próxima eu gan…"
     },
     {
-      "dia": 3,
-      "texto": "Arekkusu não passou no teste da Academia."
-    },
-    {
       "dia": 4,
       "texto": "Uma tarefa de casa ficou sem fazer."
     },
     {
       "dia": 4,
       "texto": "Ren Akatsurugi e Akira Inuzuka discutiram por discordarem sobre seguir as regras."
-    },
-    {
-      "dia": 4,
-      "texto": "Arekkusu não passou no teste da Academia."
     },
     {
       "dia": 4,
@@ -5029,7 +5022,7 @@ const pips=(o,c)=>`<div class="pips ${c||''}">`+Array.from({length:o.max},(_,i)=
 function inicio(){
  const a=P.agora,e=P.estado,h=hm(a.hora),night=h<5||h>=19,dusk=h>=17&&h<19,rain=/chuva/.test(a.clima||'');
  const weekday = a.dia_semana ? `${esc(a.dia_semana)}, ` : '';
- $('when').innerHTML=`<span class="chip2">Dia ${esc(a.dia)}</span> ${weekday}${esc(a.data_texto)}, Ano ${esc(a.ano)} <span class="chip2">${esc(a.clima)}</span>`;
+ $('when').innerHTML=`<span class="chip2">Dia ${esc(a.dia)}</span> ${weekday}${esc(a.data_texto)}, Ano ${esc(a.ano)} <span class="chip2">${esc(a.clima)}</span>${a.previsao ? ` <span>Amanhã: ${esc(a.previsao)}</span>` : ''}`;
  $('local').textContent=a.local.nome;
  $('cena').textContent=a.cena||'';
  const v=a.local.variantes||{},img=(night&&v.noite)||(rain&&v.chuva)||a.local.imagem;
