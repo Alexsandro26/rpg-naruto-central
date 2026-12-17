@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000285",
-  "gerado_em": "2026-12-17T04:18:39Z",
+  "turno": "000286",
+  "gerado_em": "2026-12-17T04:20:05Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "09:00",
+    "hora": "10:00",
     "periodo": "manha",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -2602,7 +2602,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "5, 08:40 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:00 · Academia — Pátio",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
