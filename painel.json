@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000281",
-  "gerado_em": "2026-12-17T03:09:55Z",
+  "turno": "000282",
+  "gerado_em": "2026-12-17T03:33:00Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -3687,6 +3687,14 @@
       ]
     }
   ],
+  "vila": {
+    "fama": "estranho",
+    "extrato": [],
+    "saldo": 0,
+    "meta": null,
+    "companheiro": null
+  },
+  "cartas": null,
   "agenda": {
     "hoje": [],
     "pauta": {
@@ -4241,6 +4249,10 @@
       {
         "grupo": "Kiri",
         "valor": null
+      },
+      {
+        "grupo": "Moradores da vila",
+        "valor": -5
       }
     ]
   },

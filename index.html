@@ -296,8 +296,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000281",
-  "gerado_em": "2026-12-17T03:09:55Z",
+  "turno": "000282",
+  "gerado_em": "2026-12-17T03:33:00Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -3983,6 +3983,14 @@ dialog::backdrop{background:#000c}
       ]
     }
   ],
+  "vila": {
+    "fama": "estranho",
+    "extrato": [],
+    "saldo": 0,
+    "meta": null,
+    "companheiro": null
+  },
+  "cartas": null,
   "agenda": {
     "hoje": [],
     "pauta": {
@@ -4537,6 +4545,10 @@ dialog::backdrop{background:#000c}
       {
         "grupo": "Kiri",
         "valor": null
+      },
+      {
+        "grupo": "Moradores da vila",
+        "valor": -5
       }
     ]
   },
@@ -5085,8 +5097,29 @@ function ficha(){
   <div class="mid"><div class="frame">${radar(f.parametros)}<div class="lvl"><strong>${esc(f.nivel_geral)}</strong><span>nível geral</span></div></div>
    <div class="frame"><div class="params">${f.parametros.map(p=>`<div class="param"><span>${esc(p.nome)}${p.destaque?`<em class="${p.destaque==='fraco'?'weak':''}">${p.destaque==='forte'?'ponto forte':'ponto fraco'}</em>`:''}</span>${seg(+p.valor,10)}<output>${esc(p.valor)}</output>${p.marcas?`<span class="mk">${esc(p.marcas)} marca${p.marcas>1?'s':''} de treino</span>`:''}</div>`).join('')}</div></div></div>
   <div class="natures"><span class="lbl" style="margin:0;color:var(--gold)">Naturezas</span>${f.naturezas.map(n=>`<span class="nat"><i>${NAT[n]?`<svg viewBox="0 0 24 24">${NAT[n]}</svg>`:''}</i>${esc(n)}</span>`).join('')}</div>
+  ${vilaFicha()}${cartasFicha()}
   <div class="frame"><p class="lbl">Jutsus</p><p class="meta" style="margin:0">${f.jutsus.length} técnicas aprendidas · <a href="#jutsus" style="color:var(--gold)">abrir a biblioteca</a></p></div>
  </div>`;
+}
+const FAMA={mal_visto:'mal visto',estranho:'estranho',conhecido:'conhecido',querido:'querido'};
+function vilaFicha(){
+ const v=P.vila;if(!v)return '';
+ const c=v.companheiro;
+ return `<div class="frame"><p class="lbl">A vila te vê como</p><p class="meta" style="margin:0"><b style="color:var(--gold)">${esc(FAMA[v.fama]||v.fama||'?')}</b></p></div>`+
+ (c?`<div class="frame"><p class="lbl">Companheiro</p><p class="meta" style="margin:0"><b>${esc(c.nome)}</b> · falcão${c.estado==='fugiu'?' · fugiu':''}</p><p class="meta">Fome ${esc(c.fome)} · Saúde ${esc(c.saude)} · Humor ${esc(c.humor)} · Laço ${esc(c.vinculo)}</p>${c.truques.length?`<p class="meta">Truques: ${c.truques.map(esc).join(', ')}</p>`:''}</div>`:'');
+}
+function cartasFicha(){
+ const c=P.cartas;if(!c)return '';
+ const fora=c.enquanto_voce_estava_fora||[];
+ const box=fora.length?`<div class="frame"><p class="lbl">Enquanto você estava fora</p><ul class="meta">${fora.map(i=>`<li>${esc(i.texto)}</li>`).join('')}</ul></div>`:'';
+ const L=c.cartas||[];
+ return box+(L.length?`<div class="frame"><p class="lbl">Cartas</p><ul class="meta">${L.slice().reverse().map(l=>`<li>Dia ${esc(l.dia)} · ${l.de==='protagonista'?'para '+esc(l.para):'de '+esc(l.de)}${l.texto?': '+esc(l.texto):' ('+esc(l.assunto)+')'}</li>`).join('')}</ul></div>`:'');
+}
+function vilaDinheiro(){
+ const v=P.vila;if(!v)return '';
+ const m=v.meta,pct=m?Math.min(100,Math.round(100*v.saldo/m.preco)):0;
+ const ex=v.extrato.length?`<ul class="meta">${v.extrato.slice().reverse().map(l=>`<li>Dia ${esc(l.dia)}: ${l.valor>0?'+':''}${esc(l.valor)} ryō · ${esc(l.motivo)}</li>`).join('')}</ul>`:'<p class="meta">Nenhum movimento nesta semana.</p>';
+ return `<div class="frame" style="margin-top:12px"><p class="lbl">Extrato da semana</p>${ex}${m?`<p class="lbl">Guardando para: ${esc(m.item)} (${esc(m.preco)} ryō)</p><div style="background:#2a2a33;height:8px;border-radius:4px"><div style="width:${pct}%;height:8px;border-radius:4px;background:var(--gold)"></div></div>`:''}</div>`;
 }
 function jutsus(){
  const f=P.ficha;
@@ -5095,7 +5128,7 @@ function jutsus(){
 }
 function inventario(){
  const it=P.ficha.inventario,n=Math.max(16,Math.ceil(it.length/4)*4);
- $('inv').innerHTML=`<div class="slots">${Array.from({length:n},(_,i)=>it[i]?`<div class="slot on"><span>${esc(it[i])}</span></div>`:'<div class="slot"></div>').join('')}</div>${it.length?'':'<p class="empty">A mochila está vazia. Itens que o Arekkusu ganhar ou comprar no jogo aparecem nos espaços.</p>'}<p class="meta">${esc(P.estado.ryo)} ryō no bolso</p>`;
+ $('inv').innerHTML=`<div class="slots">${Array.from({length:n},(_,i)=>it[i]?`<div class="slot on"><span>${esc(it[i])}</span></div>`:'<div class="slot"></div>').join('')}</div>${it.length?'':'<p class="empty">A mochila está vazia. Itens que o Arekkusu ganhar ou comprar no jogo aparecem nos espaços.</p>'}<p class="meta">${esc(P.estado.ryo)} ryō no bolso</p>${vilaDinheiro()}`;
 }
 function missoes(){
  const L=P.missoes||[],E={designada:'Em andamento',concluida:'Concluída',falhou:'Falhou',expirada:'Expirou'};
