@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000280",
-  "gerado_em": "2026-12-17T03:07:48Z",
+  "turno": "000281",
+  "gerado_em": "2026-12-17T03:09:55Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -36,29 +36,7 @@
   },
   "foco": null,
   "carta": null,
-  "teste": {
-    "turno": "000280",
-    "acao": "Academia teste",
-    "parametro": "Stamina",
-    "dados": [
-      1,
-      6
-    ],
-    "bonus": {
-      "parametro": 2,
-      "preparo": 0,
-      "trunfo": 0
-    },
-    "total": 9,
-    "alvo": 10,
-    "contra": "Dificuldade",
-    "sucesso": false,
-    "chance": 41.67,
-    "porque": [
-      "Atributo usado: stamina",
-      "Dificuldade: 10"
-    ]
-  },
+  "teste": null,
   "momentos": [],
   "missoes": [],
   "locais": [
