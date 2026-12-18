@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000289",
-  "gerado_em": "2026-12-18T00:00:35Z",
+  "turno": "000290",
+  "gerado_em": "2026-12-18T00:10:39Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:30",
+    "hora": "10:35",
     "periodo": "manha",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -2373,7 +2373,7 @@
       "sentimento": 0,
       "retrato": null,
       "descricao": "Colega tímida, ótima em selos de mão.",
-      "ultimo_encontro": "3, 13:25 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:35 · Academia — Pátio",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
@@ -2452,6 +2452,14 @@
           "hora": "13:25",
           "local": "Academia — Pátio",
           "fala": "Arekkusu ajudou Natsuki na prática de defesa, conversou sobre Ninjutsu, elogiou sua habilidade com selos e tentou acompanhar a sequência que ela mostrou.",
+          "gesto": null
+        },
+        {
+          "turno": "000290",
+          "dia": 5,
+          "hora": "10:35",
+          "local": "Academia — Pátio",
+          "fala": "Arekkusu ajuda Natsuki a ajustar a guarda e a alternância da base, preparando-se para o sparring.",
           "gesto": null
         }
       ]
@@ -2602,7 +2610,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:35 · Academia — Pátio",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
