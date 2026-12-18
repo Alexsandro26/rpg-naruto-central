@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000309",
-  "gerado_em": "2026-12-18T17:14:11Z",
+  "turno": "000310",
+  "gerado_em": "2026-12-18T17:18:22Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,17 +10,17 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:10",
+    "hora": "15:20",
     "periodo": "tarde",
     "clima": "céu limpo",
     "previsao": "céu limpo",
     "local": {
-      "id": "vila",
-      "nome": "Konoha — Rua comercial",
-      "imagem": "locais/vila.webp",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "imagem": "locais/casa.webp",
       "variantes": {}
     },
-    "cena": "Barracas, cheiro de caldo do Ichiraku e gente indo e vindo entre as lojas."
+    "cena": "A casa cheira a chá e a ferro da forja ao lado. Mochilas, sandálias e rolos de estudo se espalham pela entrada."
   },
   "estado": {
     "chakra": {
@@ -41,11 +41,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "vila",
-      "nome": "Konoha — Rua comercial",
-      "area": "Konoha",
+      "id": "casa",
+      "nome": "Casa Akatsurugi",
+      "area": "Casa Akatsurugi",
       "atual": true,
-      "imagem": "locais/vila.webp"
+      "imagem": "locais/casa.webp"
     }
   ],
   "ficha": {
@@ -230,7 +230,7 @@
       "sentimento": 87,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "5, 13:30 · Campos de treino — Beira do rio",
+      "ultimo_encontro": "5, 15:20 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -317,6 +317,12 @@
           "local": "casa",
           "hora": "06:30",
           "fim": "07:30"
+        },
+        {
+          "titulo": "Lanche em casa",
+          "local": "casa",
+          "hora": "14:30",
+          "fim": "15:30"
         }
       ],
       "ficha_npc": {
@@ -508,7 +514,7 @@
       "sentimento": 86,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "5, 07:35 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 15:20 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -650,7 +656,7 @@
       "sentimento": 75,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "5, 06:30 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 15:20 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Aluno de confiança",
       "rival": false,
