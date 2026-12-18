@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000301",
-  "gerado_em": "2026-12-18T15:34:33Z",
+  "turno": "000302",
+  "gerado_em": "2026-12-18T15:38:47Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "12:10",
+    "hora": "12:35",
     "periodo": "tarde",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -1288,7 +1288,7 @@
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "5, 11:05 · Academia — Pátio",
+      "ultimo_encontro": "5, 12:35 · Academia — Pátio",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1380,6 +1380,14 @@
           "hora": "11:05",
           "local": "Academia — Pátio",
           "fala": "Arekkusu brinca com Daigo e Kaori para descontrair e aliviar a tensão entre os dois, dizendo que não vai trocar o melhor parceiro por nenhuma corrida e que dá para competir sem brigar.",
+          "gesto": null
+        },
+        {
+          "turno": "000302",
+          "dia": 5,
+          "hora": "12:35",
+          "local": "Academia — Pátio",
+          "fala": "Arekkusu deixou Ren no tempo dele na mesa do almoço e virou para ouvir o que Daigo queria conversar sobre o teste de hoje.",
           "gesto": null
         }
       ]
