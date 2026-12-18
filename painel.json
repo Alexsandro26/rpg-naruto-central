@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000303",
-  "gerado_em": "2026-12-18T15:42:36Z",
+  "turno": "000304",
+  "gerado_em": "2026-12-18T16:33:41Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,17 +10,17 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "13:00",
+    "hora": "13:05",
     "periodo": "tarde",
     "clima": "céu limpo",
     "previsao": "céu limpo",
     "local": {
-      "id": "patio",
-      "nome": "Academia — Pátio",
-      "imagem": "locais/patio.webp",
+      "id": "campo_treino",
+      "nome": "Campos de treino — Beira do rio",
+      "imagem": "locais/campo_treino.webp",
       "variantes": {}
     },
-    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço."
+    "cena": "Postes de madeira, um rio largo e raso, e além das cercas a mata onde as crianças são proibidas de entrar."
   },
   "estado": {
     "chakra": {
@@ -41,11 +41,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "patio",
-      "nome": "Academia — Pátio",
-      "area": "Academia",
+      "id": "campo_treino",
+      "nome": "Campos de treino — Beira do rio",
+      "area": "Campos de treino",
       "atual": true,
-      "imagem": "locais/patio.webp"
+      "imagem": "locais/campo_treino.webp"
     }
   ],
   "ficha": {
@@ -1288,7 +1288,7 @@
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "5, 12:35 · Academia — Pátio",
+      "ultimo_encontro": "5, 13:05 · Campos de treino — Beira do rio",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1400,7 +1400,7 @@
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "5, 10:39 · Academia — Pátio",
+      "ultimo_encontro": "5, 13:05 · Campos de treino — Beira do rio",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1505,7 +1505,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "5, 10:55 · Academia — Pátio",
+      "ultimo_encontro": "5, 13:05 · Campos de treino — Beira do rio",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -3262,7 +3262,7 @@
       "sentimento": 0,
       "retrato": null,
       "descricao": "Sensei de elite da Academia, 42 anos; comando e estratégia. Severo.",
-      "ultimo_encontro": "3, 08:20 · Academia — Sala",
+      "ultimo_encontro": "5, 13:05 · Campos de treino — Beira do rio",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
