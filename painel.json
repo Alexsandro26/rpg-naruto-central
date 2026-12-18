@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000295",
-  "gerado_em": "2026-12-18T02:15:08Z",
+  "turno": "000296",
+  "gerado_em": "2026-12-18T02:35:24Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:39",
+    "hora": "10:43",
     "periodo": "manha",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -2445,6 +2445,19 @@
         "mudanca_mes": 0.12,
         "formatura": 31.12
       },
+      "diario_lutas": {
+        "totais": {
+          "vitoria": 0,
+          "derrota": 0,
+          "empate": 0
+        },
+        "lutas": [],
+        "leitura": [
+          "Costuma fechar a guarda e esperar a abertura. Atacar à distância funciona contra esse hábito."
+        ],
+        "preparado": null,
+        "treino": null
+      },
       "conversas": [
         {
           "turno": "000165",
@@ -2461,6 +2474,14 @@
           "local": "Academia — Pátio",
           "fala": "Arekkusu ajuda Natsuki a ajustar a guarda e a alternância da base, preparando-se para o sparring.",
           "gesto": null
+        },
+        {
+          "turno": "000296",
+          "dia": 5,
+          "hora": "10:43",
+          "local": "Academia — Pátio",
+          "fala": null,
+          "gesto": "Atacar à distância"
         }
       ]
     },
@@ -2610,7 +2631,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "5, 10:39 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:43 · Academia — Pátio",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
