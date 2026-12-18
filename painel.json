@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000304",
-  "gerado_em": "2026-12-18T16:33:41Z",
+  "turno": "000305",
+  "gerado_em": "2026-12-18T16:46:32Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "13:05",
+    "hora": "13:25",
     "periodo": "tarde",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -76,7 +76,7 @@
         "id": "genjutsu",
         "nome": "Genjutsu",
         "valor": 10,
-        "marcas": 2,
+        "marcas": 4,
         "destaque": "fraco"
       },
       {
@@ -1288,7 +1288,7 @@
       "sentimento": 55,
       "retrato": "retratos/daigo.webp",
       "descricao": "Colega Akimichi, leal, gentil, bem-humorado e humilde. Melhor amigo de Arekkusu na turma.",
-      "ultimo_encontro": "5, 13:05 · Campos de treino — Beira do rio",
+      "ultimo_encontro": "5, 13:25 · Campos de treino — Beira do rio",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1400,7 +1400,7 @@
       "sentimento": 50,
       "retrato": "retratos/akira.webp",
       "descricao": "Colega Inuzuka, espontânea, rebelde e aventureira, sempre com seu filhote de ninken, Kuro.",
-      "ultimo_encontro": "5, 13:05 · Campos de treino — Beira do rio",
+      "ultimo_encontro": "5, 13:25 · Campos de treino — Beira do rio",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -1505,7 +1505,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "5, 13:05 · Campos de treino — Beira do rio",
+      "ultimo_encontro": "5, 13:25 · Campos de treino — Beira do rio",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -2232,11 +2232,11 @@
         "mistério"
       ],
       "ficha_npc": {
-        "nivel": 17.0,
+        "nivel": 17.12,
         "atributos": {
           "ninjutsu": 18,
           "taijutsu": 2,
-          "genjutsu": 17,
+          "genjutsu": 18,
           "inteligencia": 32,
           "forca": 17,
           "velocidade": 16,
@@ -2246,8 +2246,8 @@
         "forte": "inteligencia",
         "fraco": "taijutsu",
         "jutsus": {},
-        "mudanca_mes": 0.0,
-        "formatura": 27.0
+        "mudanca_mes": 0.12,
+        "formatura": 27.12
       },
       "conversas": []
     },
@@ -2583,11 +2583,11 @@
         "talento"
       ],
       "ficha_npc": {
-        "nivel": 19.0,
+        "nivel": 19.12,
         "atributos": {
           "ninjutsu": 18,
           "taijutsu": 4,
-          "genjutsu": 16,
+          "genjutsu": 17,
           "inteligencia": 34,
           "forca": 22,
           "velocidade": 20,
@@ -2597,8 +2597,8 @@
         "forte": "inteligencia",
         "fraco": "taijutsu",
         "jutsus": {},
-        "mudanca_mes": 0.0,
-        "formatura": 31.0
+        "mudanca_mes": 0.12,
+        "formatura": 31.12
       },
       "conversas": []
     },
@@ -3262,7 +3262,7 @@
       "sentimento": 0,
       "retrato": null,
       "descricao": "Sensei de elite da Academia, 42 anos; comando e estratégia. Severo.",
-      "ultimo_encontro": "5, 13:05 · Campos de treino — Beira do rio",
+      "ultimo_encontro": "5, 13:25 · Campos de treino — Beira do rio",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
