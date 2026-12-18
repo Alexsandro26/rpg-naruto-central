@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000297",
-  "gerado_em": "2026-12-18T11:12:04Z",
+  "turno": "000298",
+  "gerado_em": "2026-12-18T11:16:11Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:45",
+    "hora": "10:55",
     "periodo": "manha",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -1489,7 +1489,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "5, 10:39 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:55 · Academia — Pátio",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1645,6 +1645,14 @@
           "hora": "09:00",
           "local": "Academia — Pátio",
           "fala": "Arekkusu observa Kaori e Ren, conversa sobre controle de chakra e agradece o conselho de Kaori.",
+          "gesto": null
+        },
+        {
+          "turno": "000298",
+          "dia": 5,
+          "hora": "10:55",
+          "local": "Academia — Pátio",
+          "fala": "Arekkusu cumprimenta Natsuki e elogia a velocidade dos selos dela; em seguida, responde à provocação de Kaori na frente da turma, aceitando o desafio para quando ela quiser testar esse ritmo.",
           "gesto": null
         }
       ]
@@ -2370,7 +2378,7 @@
       "nome": "Natsuki Arai",
       "grupo": "turma",
       "sobre": "Colega tímida, ótima em selos de mão.",
-      "sentimento": 0,
+      "sentimento": 3,
       "retrato": null,
       "descricao": "Colega tímida, ótima em selos de mão.",
       "ultimo_encontro": "5, 10:35 · Academia — Pátio",
@@ -2384,6 +2392,13 @@
           "texto": "Gosta de Ninjutsu e pratica selos de mão em casa.",
           "dia": 3,
           "hora": "13:20",
+          "local": "Academia — Pátio"
+        },
+        {
+          "tipo": "nota",
+          "texto": "Forma selos de mão numa velocidade impressionante, muito acima da média.",
+          "dia": 5,
+          "hora": "10:45",
           "local": "Academia — Pátio"
         }
       ],
@@ -2648,7 +2663,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "5, 10:45 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:55 · Academia — Pátio",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
