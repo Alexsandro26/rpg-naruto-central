@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000296",
-  "gerado_em": "2026-12-18T02:35:24Z",
+  "turno": "000297",
+  "gerado_em": "2026-12-18T11:12:04Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,7 +10,7 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:43",
+    "hora": "10:45",
     "periodo": "manha",
     "clima": "céu limpo",
     "previsao": "céu limpo",
@@ -2447,15 +2447,24 @@
       },
       "diario_lutas": {
         "totais": {
-          "vitoria": 0,
+          "vitoria": 1,
           "derrota": 0,
           "empate": 0
         },
-        "lutas": [],
-        "leitura": [
-          "Costuma fechar a guarda e esperar a abertura. Atacar à distância funciona contra esse hábito."
+        "lutas": [
+          {
+            "dia": 5,
+            "tipo": "sparring",
+            "local": "patio",
+            "resultado": "vitoria",
+            "data": "2000-03-05"
+          }
         ],
-        "preparado": null,
+        "leitura": [
+          "Costuma fechar a guarda e esperar a abertura. Atacar à distância funciona contra esse hábito.",
+          "Selos de mão: muito acima de você."
+        ],
+        "preparado": "Atacar à distância",
         "treino": null
       },
       "conversas": [
@@ -2479,6 +2488,14 @@
           "turno": "000296",
           "dia": 5,
           "hora": "10:43",
+          "local": "Academia — Pátio",
+          "fala": null,
+          "gesto": "Atacar à distância"
+        },
+        {
+          "turno": "000297",
+          "dia": 5,
+          "hora": "10:45",
           "local": "Academia — Pátio",
           "fala": null,
           "gesto": "Atacar à distância"
@@ -2631,7 +2648,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "5, 10:43 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:45 · Academia — Pátio",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
@@ -4273,7 +4290,7 @@
       },
       {
         "grupo": "Academia",
-        "valor": 11
+        "valor": 13
       },
       {
         "grupo": "Clã Uchiha",
@@ -4482,6 +4499,10 @@
     {
       "dia": 5,
       "texto": "Arekkusu não passou no teste da Academia."
+    },
+    {
+      "dia": 5,
+      "texto": "Arekkusu venceu o confronto."
     }
   ],
   "turma": {
