@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000291",
-  "gerado_em": "2026-12-18T00:11:18Z",
+  "turno": "000292",
+  "gerado_em": "2026-12-18T00:39:55Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,17 +10,17 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "10:35",
+    "hora": "10:37",
     "periodo": "manha",
     "clima": "céu limpo",
     "previsao": "céu limpo",
     "local": {
-      "id": "patio",
-      "nome": "Academia — Pátio",
-      "imagem": "locais/patio.webp",
+      "id": "raia",
+      "nome": "Academia — Raia de treino",
+      "imagem": "locais/raia.webp",
       "variantes": {}
     },
-    "cena": "Alvos de madeira, uma raia de areia, a árvore do balanço."
+    "cena": "A areia marcada por pegadas, com linhas de largada riscadas no chão."
   },
   "estado": {
     "chakra": {
@@ -41,11 +41,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "patio",
-      "nome": "Academia — Pátio",
+      "id": "raia",
+      "nome": "Academia — Raia de treino",
       "area": "Academia",
       "atual": true,
-      "imagem": "locais/patio.webp"
+      "imagem": "locais/raia.webp"
     }
   ],
   "ficha": {
@@ -230,7 +230,7 @@
       "sentimento": 87,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:37 · Academia — Raia de treino",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -1489,7 +1489,7 @@
       "atracao": 15,
       "retrato": "retratos/kaori.webp",
       "descricao": "Colega de um ramo menor Senju. Competitiva, orgulhosa e ambiciosa; Ninjutsu e Taijutsu ofensivos. Rival declarada de Arekkusu.",
-      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:37 · Academia — Raia de treino",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -2235,7 +2235,7 @@
       "sentimento": 5,
       "retrato": null,
       "descricao": "Colega atleta, rival de velocidade; respeita quem ganha dele.",
-      "ultimo_encontro": "5, 10:30 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:37 · Academia — Raia de treino",
       "historico": [],
       "degrau": "Conhecido",
       "rival": false,
@@ -2610,7 +2610,7 @@
       "sentimento": 30,
       "retrato": "retratos/tetsuya.webp",
       "descricao": "Professor titular da turma, Chūnin de 32 anos. Paciente, bem-humorado e firme.",
-      "ultimo_encontro": "5, 10:35 · Academia — Pátio",
+      "ultimo_encontro": "5, 10:37 · Academia — Raia de treino",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
