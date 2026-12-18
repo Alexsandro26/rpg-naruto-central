@@ -285,6 +285,7 @@ dialog::backdrop{background:#000c}
 <section id="s-pessoas" hidden><div class="wrap pg"><h2>Pessoas</h2><div class="chips" id="fil"></div><div class="people" id="ppl"></div></div></section>
 <section id="s-agenda" hidden><div class="wrap pg"><h2>Agenda</h2><div id="pauta"></div><div class="grid2" id="ag"></div></div></section>
 <section id="s-missoes" hidden><div class="wrap pg"><h2>Missões</h2><div id="mis"></div></div></section>
+<section id="s-academia" hidden><div class="wrap pg"><h2>Academia</h2><div class="grid2" id="aca"></div></div></section>
 <section id="s-turma" hidden><div class="wrap pg"><h2>Turma</h2><div class="grid2" id="tur"></div></div></section>
 <section id="s-caderno" hidden><div class="wrap pg"><h2>Caderno</h2><div class="grid2" id="cad"></div></div></section>
 <section id="s-album" hidden><div class="wrap pg"><h2>Álbum</h2><div id="alb"></div></div></section>
@@ -296,8 +297,8 @@ dialog::backdrop{background:#000c}
 
 <script type="application/json" id="painel">{
   "versao": 1,
-  "turno": "000288",
-  "gerado_em": "2026-12-17T04:32:25Z",
+  "turno": "000289",
+  "gerado_em": "2026-12-18T00:00:35Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -332,29 +333,7 @@ dialog::backdrop{background:#000c}
   },
   "foco": null,
   "carta": null,
-  "teste": {
-    "turno": "000288",
-    "acao": "Academia teste",
-    "parametro": "Taijutsu",
-    "dados": [
-      2,
-      3
-    ],
-    "bonus": {
-      "parametro": 3,
-      "preparo": 0,
-      "trunfo": 0
-    },
-    "total": 8,
-    "alvo": 10,
-    "contra": "Dificuldade",
-    "sucesso": false,
-    "chance": 58.33,
-    "porque": [
-      "Atributo usado: taijutsu",
-      "Dificuldade: 10"
-    ]
-  },
+  "teste": null,
   "momentos": [],
   "missoes": [],
   "locais": [
@@ -4707,6 +4686,46 @@ dialog::backdrop{background:#000c}
       }
     ]
   },
+  "academia": {
+    "boletim": {
+      "disciplinas": {},
+      "medias": {},
+      "media_geral": null,
+      "media_formatura": null
+    },
+    "top_5": [
+      {
+        "id": "ayaka",
+        "nome": "Ayaka Hyūga",
+        "valor": 27.12,
+        "posicao": 1
+      },
+      {
+        "id": "ren",
+        "nome": "Ren Akatsurugi",
+        "valor": 27.12,
+        "posicao": 2
+      },
+      {
+        "id": "kaori",
+        "nome": "Kaori Senju",
+        "valor": 26.12,
+        "posicao": 3
+      },
+      {
+        "id": "protagonista",
+        "nome": "Arekkusu",
+        "valor": 26,
+        "posicao": 4
+      },
+      {
+        "id": "hikaru",
+        "nome": "Hikaru Uchiha",
+        "valor": 25.12,
+        "posicao": 5
+      }
+    ]
+  },
   "repercussao": [
     {
       "dia": 3,
@@ -5013,7 +5032,7 @@ const CLAN=`<svg viewBox="0 0 200 260" aria-hidden="true"><path d="M14 0h172v236
 const SIL=`<svg viewBox="0 0 200 220" aria-hidden="true"><path d="M52 96 30 70l30 6-8-34 30 22 8-34 18 30 22-28 4 34 30-18-12 32 30-2-26 26c4 30-14 56-46 58-34-2-52-30-38-72z" fill="#a3242f"/><path d="M70 100c0-26 14-40 32-40s32 14 32 40c0 24-14 44-32 44S70 124 70 100z" fill="#0d0d11"/><rect x="88" y="140" width="24" height="20" fill="#0d0d11"/><path d="M18 220c4-40 34-62 82-64 48 2 78 24 82 64z" fill="#0d0d11"/><path d="M66 160l34 34 34-34" stroke="#9E2339" stroke-width="7" fill="none"/></svg>`;
 const NAT={Fogo:'<path d="M12 3c1 4 6 6 6 11a6 6 0 0 1-12 0c0-3 2-4 2-7 1 1 2 2 2 4 1-3 2-5 2-8z" fill="#fff"/>',Vento:'<path d="M3 9h12a3 3 0 1 0-3-3M3 14h16a3 3 0 1 1-3 3" stroke="#fff" stroke-width="2" fill="none"/>',Relâmpago:'<path d="M13 2 5 14h6l-1 8 8-12h-6z" fill="#fff"/>',Terra:'<path d="M3 20 9 8l4 6 3-4 5 10z" fill="#fff"/>',Água:'<path d="M12 3s7 8 7 12a7 7 0 0 1-14 0c0-4 7-12 7-12z" fill="#fff"/>'};
 const ARTE_JUTSU=['kai'];
-const TABS=[['inicio','Início'],['ficha','Ficha'],['jutsus','Jutsus'],['inventario','Inventário'],['pessoas','Pessoas'],['agenda','Agenda'],['missoes','Missões'],['turma','Turma'],['caderno','Caderno'],['album','Álbum'],['mapa','Mapa']];
+const TABS=[['inicio','Início'],['ficha','Ficha'],['jutsus','Jutsus'],['inventario','Inventário'],['pessoas','Pessoas'],['agenda','Agenda'],['missoes','Missões'],['turma','Turma'],['academia','Academia'],['caderno','Caderno'],['album','Álbum'],['mapa','Mapa']];
 const GRUPOS=[['todos','Todos'],['familia','Família'],['cla','Clã'],['turma','Turma'],['academia','Academia'],['vila','Vila']];
 const PER={manha:'Manhã',tarde:'Tarde',noite:'Noite',madrugada:'Madrugada'};
 let P=null,filtro='todos';
@@ -5272,6 +5291,18 @@ function caderno(){
   ecos.map(e=>'<li><b>Dia '+esc(e.dia)+'</b> · '+esc(e.texto)+'</li>').join('')+'</ul></div>');
  document.querySelectorAll('#cad .rel').forEach(e=>e.style.gridTemplateColumns='14em minmax(0,1fr) 2.4em');
 }
+function academia(){
+ const school=P.academia;
+ if(!school){$('aca').innerHTML='<p class="empty">Sem boletim da Academia.</p>';return}
+ const boletim=school.boletim;
+ const subjects=Object.entries(boletim.disciplinas).map(([subject, rows])=>
+  `<h3>${esc(subject)}</h3><p>Média ${esc(boletim.medias[subject])}</p><ul>${Object.entries(rows).map(([when, row])=>
+   `<li>${esc(when.replace('T',' '))} · ${esc(row.nota)} · ${esc(row.tipo)}</li>`).join('')}</ul>`).join('');
+ $('aca').innerHTML=`<div class="box"><h2>Boletim</h2>${boletim.media_geral!=null?`<p>Média geral ${esc(boletim.media_geral)}</p>`:''}
+ ${boletim.media_formatura!=null?`<p>Média de formatura ${esc(boletim.media_formatura)}</p>`:''}
+ ${subjects||'<p class="empty">Nenhuma nota registrada.</p>'}</div>
+ <div class="box"><h2>Os cinco primeiros</h2><ol>${school.top_5.map(row=>`<li>${esc(row.nome)}</li>`).join('')}</ol></div>`;
+}
 function turma(){
  const T=P.turma;
  if(!T){$('tur').innerHTML='<p class="empty">A turma aparece aqui quando Arekkusu estiver na Academia.</p>';return}
@@ -5292,6 +5323,10 @@ function teste(){
  if(!x||x.turno!==P.turno){$('teste').innerHTML='';return}
  const odds=x.chance==null?'':`<p>Chance de sucesso: ${typeof x.chance==='object'?`${esc(x.chance.min)}% a ${esc(x.chance.max)}%`:`${esc(x.chance)}%`}</p>
  <ul>${(x.porque||[]).map(reason=>`<li>${esc(reason)}</li>`).join('')}</ul>`;
+ if(typeof x.rolagem==='number'){
+  $('teste').innerHTML=`<div class="roll"><h2>Teste d100</h2>${odds}<p>Rolagem ${esc(x.rolagem)} · Margem ${esc(x.margem)} · ${esc(x.grau)}</p></div>`;
+  return;
+ }
  if(!x.bonus){$('teste').innerHTML=`<div class="roll">${odds}</div>`;return}
  const bonus=x.bonus.parametro+x.bonus.preparo+x.bonus.trunfo,max=Math.max(x.total,x.alvo,12)+2;
  $('teste').innerHTML=`<div class="roll"><p class="lbl">Teste de ${esc(x.parametro)}${x.acao?' · '+esc(x.acao):''}</p><h2>${x.contra==='Dificuldade'?'Contra a dificuldade':'Contra '+esc(x.contra)}</h2>
@@ -5334,14 +5369,14 @@ function show(id){
  TABS.forEach(([k])=>{$('s-'+k).hidden=k!==id;$('t-'+k).setAttribute('aria-selected',k===id)});
 }
 function render(){
- inicio();teste();ficha();jutsus();inventario();pessoas();agenda();missoes();turma();caderno();album();mapa();
+ inicio();teste();ficha();jutsus();inventario();pessoas();agenda();missoes();turma();academia();caderno();album();mapa();
  $('upd').textContent=`Turno ${P.turno}`;
  const d=new Date(P.gerado_em);
  $('foot').textContent=`Atualizada pelo motor em ${isNaN(d)?P.gerado_em:d.toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'})}. Só mostra o que o Arekkusu sabe.`;
  show(location.hash.slice(1));
  momentos();
 }
-$('tabs').innerHTML=TABS.map(([k,n])=>`<button role="tab" id="t-${k}" data-t="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ICON[k]}</svg>${n}</button>`).join('');
+$('tabs').innerHTML=TABS.map(([k,n])=>`<button role="tab" id="t-${k}" data-t="${k}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ICON[k]||ICON.ficha}</svg>${n}</button>`).join('');
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.t);show(b.dataset.t);scrollTo({top:0})}});
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 $('ppl').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)pessoa(b.dataset.p)});
