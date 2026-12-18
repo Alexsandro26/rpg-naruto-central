@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000311",
-  "gerado_em": "2026-12-18T17:21:12Z",
+  "turno": "000313",
+  "gerado_em": "2026-12-18T17:25:30Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,17 +10,17 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "15:20",
+    "hora": "16:11",
     "periodo": "tarde",
     "clima": "céu limpo",
     "previsao": "céu limpo",
     "local": {
-      "id": "casa",
-      "nome": "Casa Akatsurugi",
-      "imagem": "locais/casa.webp",
+      "id": "jardim",
+      "nome": "Casa Akatsurugi — Jardim",
+      "imagem": null,
       "variantes": {}
     },
-    "cena": "A casa cheira a chá e a ferro da forja ao lado. Mochilas, sandálias e rolos de estudo se espalham pela entrada."
+    "cena": "Uma pedra lisa sob a árvore, folhas espalhadas pelo chão e, depois da cerca baixa, o pátio do clã."
   },
   "estado": {
     "chakra": {
@@ -31,7 +31,9 @@
       "atual": 4,
       "max": 4
     },
-    "ferimentos": [],
+    "ferimentos": [
+      "Dor muscular"
+    ],
     "ryo": 0
   },
   "foco": null,
@@ -41,11 +43,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "casa",
-      "nome": "Casa Akatsurugi",
+      "id": "jardim",
+      "nome": "Casa Akatsurugi — Jardim",
       "area": "Casa Akatsurugi",
       "atual": true,
-      "imagem": "locais/casa.webp"
+      "imagem": null
     }
   ],
   "ficha": {
@@ -111,7 +113,7 @@
         "id": "selos_de_mao",
         "nome": "Selos de mão",
         "valor": 23,
-        "marcas": 4,
+        "marcas": 6,
         "destaque": null
       }
     ],
@@ -230,7 +232,7 @@
       "sentimento": 87,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "5, 15:20 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 16:11 · Casa Akatsurugi — Jardim",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -514,7 +516,7 @@
       "sentimento": 86,
       "retrato": "retratos/sayuri.webp",
       "descricao": "Mãe, nascida Yuki. Médica do hospital de Konoha, ex-Jōnin com Hyōton. Energética, brincalhona, protetora e de pavio curto.",
-      "ultimo_encontro": "5, 15:20 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 15:30 · Casa Akatsurugi",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -3797,7 +3799,7 @@
   "agenda": {
     "hoje": [],
     "pauta": {
-      "energia": "descansado",
+      "energia": "normal",
       "dia": 5,
       "orcamento": 23,
       "meta": [
