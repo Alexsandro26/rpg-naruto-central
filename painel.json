@@ -1,7 +1,7 @@
 {
   "versao": 1,
-  "turno": "000319",
-  "gerado_em": "2026-12-18T18:58:35Z",
+  "turno": "000320",
+  "gerado_em": "2026-12-18T19:12:09Z",
   "capitulo": 1,
   "agora": {
     "dia": 5,
@@ -10,17 +10,17 @@
     "data_texto": "5 de março",
     "ano": 1,
     "estacao": "primavera",
-    "hora": "19:30",
+    "hora": "19:55",
     "periodo": "noite",
     "clima": "céu limpo",
     "previsao": "céu limpo",
     "local": {
-      "id": "casa",
-      "nome": "Casa Akatsurugi",
-      "imagem": "locais/casa.webp",
+      "id": "dojo",
+      "nome": "Território Akatsurugi — Dojo",
+      "imagem": "locais/dojo.webp",
       "variantes": {}
     },
-    "cena": "A casa cheira a chá e a ferro da forja ao lado. Mochilas, sandálias e rolos de estudo se espalham pela entrada."
+    "cena": "Espadas de madeira na parede, marcas de pés gastas no chão. Daichi não tolera conversa durante o treino."
   },
   "estado": {
     "chakra": {
@@ -43,11 +43,11 @@
   "missoes": [],
   "locais": [
     {
-      "id": "casa",
-      "nome": "Casa Akatsurugi",
-      "area": "Casa Akatsurugi",
+      "id": "dojo",
+      "nome": "Território Akatsurugi — Dojo",
+      "area": "Território Akatsurugi",
       "atual": true,
-      "imagem": "locais/casa.webp"
+      "imagem": "locais/dojo.webp"
     }
   ],
   "ficha": {
@@ -232,7 +232,7 @@
       "sentimento": 87,
       "retrato": "retratos/ren.webp",
       "descricao": "Irmão gêmeo. Cabelo carmesim liso, olhos âmbar. Sério, sereno e disciplinado; fala pouco e com cuidado, e só de vez em quando solta um humor seco. Quem faz as piadas da dupla é Arekkusu; Ren é a voz da razão. Protege em público e confronta em particular. Melhor que Arekkusu em controle, Suiton e Genjutsu.",
-      "ultimo_encontro": "5, 18:33 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 19:55 · Território Akatsurugi — Dojo",
       "historico": [],
       "degrau": "Melhor amigo",
       "rival": false,
@@ -666,7 +666,7 @@
       "sentimento": 75,
       "retrato": "retratos/kenshin.webp",
       "descricao": "Pai e líder do clã. Ferreiro renomado, antigo Jōnin de elite aposentado por um dano interno de chakra. Calmo e exigente com Arekkusu.",
-      "ultimo_encontro": "5, 18:33 · Casa Akatsurugi",
+      "ultimo_encontro": "5, 19:33 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "degrau": "Aluno de confiança",
       "rival": false,
@@ -793,7 +793,7 @@
       "sentimento": 50,
       "retrato": null,
       "descricao": "Primo de 8 anos na Academia, curioso e investigador. Filho de Kaede, mora com ela no território Akatsurugi.",
-      "ultimo_encontro": "5, 18:28 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "5, 19:33 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "degrau": "Amigo",
       "rival": false,
@@ -886,7 +886,7 @@
       "sentimento": 35,
       "retrato": null,
       "descricao": "Primo Chūnin de 16 anos, ambicioso e intenso; Taijutsu e Doton.",
-      "ultimo_encontro": "5, 18:28 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "5, 19:55 · Território Akatsurugi — Dojo",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -955,7 +955,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Prima Genin de 12 anos, sarcástica e independente; infiltração e Suiton.",
-      "ultimo_encontro": "5, 18:28 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "5, 19:33 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1024,7 +1024,7 @@
       "sentimento": 23,
       "retrato": null,
       "descricao": "Ancião historiador e conselheiro do clã, 67 anos. Tradicionalista; acha Arekkusu pouco sério.",
-      "ultimo_encontro": "5, 18:28 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "5, 19:33 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -1099,7 +1099,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Instrutor de Kenjutsu do clã, ex-Jōnin, rigoroso. Comanda o dojo.",
-      "ultimo_encontro": "5, 18:28 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "5, 19:55 · Território Akatsurugi — Dojo",
       "historico": [],
       "degrau": "Aprovação",
       "rival": false,
@@ -1202,7 +1202,7 @@
       "sentimento": 30,
       "retrato": null,
       "descricao": "Pesquisadora de chakra e Fūinjutsu do clã, analítica e reservada. Mãe de Sora, mora com ele no território Akatsurugi.",
-      "ultimo_encontro": "5, 18:28 · Território Akatsurugi — Pátio do clã",
+      "ultimo_encontro": "5, 19:33 · Território Akatsurugi — Pátio do clã",
       "historico": [],
       "degrau": "Colega",
       "rival": false,
@@ -3809,7 +3809,7 @@
     "pauta": {
       "energia": "descansado",
       "dia": 5,
-      "orcamento": 23,
+      "orcamento": 22,
       "meta": [
         15,
         25
@@ -4078,25 +4078,6 @@
           "editavel": true,
           "minutos_por_turno": 40,
           "local_nome": "Konoha — Rua comercial"
-        },
-        {
-          "id": "corpo_tarefa",
-          "titulo": "Arrumar o dojo para Kenshin",
-          "hora": "17:30",
-          "fim": "17:50",
-          "local": "dojo",
-          "presentes": [
-            "kenshin"
-          ],
-          "modo": "automatico",
-          "turnos": 1,
-          "fonte": "corpo",
-          "parada": false,
-          "editavel": false,
-          "acao": "tarefa",
-          "ate": "20:30",
-          "minutos_por_turno": 20,
-          "local_nome": "Território Akatsurugi — Dojo"
         },
         {
           "id": "jantar",
